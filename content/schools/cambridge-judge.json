@@ -56,6 +56,53 @@
     "cost_feel": "Caro para un año: matrícula 2027 de £86,250 (incluye materiales y cuota de college) más ~£20k de vida [doc]. Comparado con dos años en EE. UU. el total es menor, pero la intensidad de gasto por mes es alta y Cambridge no es una ciudad barata de alquiler. Hay descuento de £10,000 para graduados de Cambridge (no aplica) y becas \"highly competitive\" sin nombres en la página [doc]. Préstamos disponibles para todos con oferta condicional [doc].",
     "weather": "Clima británico del este de Inglaterra: húmedo, gris de noviembre a febrero, con días cortos en invierno y primaveras/veranos agradables. [inferido] Relevante para el ritmo: el trimestre más duro (Michaelmas) coincide con el peor clima.",
     "week_rhythm": "Cuatro trimestres cortos y densos. Un alumno del blog oficial: se elige entre académico, social y dormir, \"you can usually manage only two at a time\" [doc]. Los treks (Londres, Singapur, Silicon Valley, Japón, Ruanda) ocurren fuera de término [doc]. El GCP en Lent implica varias semanas con el cliente, a veces viajando [doc].",
+    "connectivity": "[inferido] Cambridge no tiene aeropuerto comercial propio, pero tiene algo mejor: tren directo a Stansted en ~35 min, que es base de Ryanair y por tanto la puerta barata a Europa. A Londres, King's Cross en 50 min - 1 h 15 según el servicio; desde ahí, Eurostar a París o Heathrow y Gatwick con transbordo (a Heathrow también hay autocar directo National Express, pero son 2 h 30-3 h). Luton queda a ~1 h 30. Todo esto se hace sin coche, y dentro de la ciudad la bici resuelve el 100%. El punto flojo: cada salida internacional implica primero salir de Cambridge, y eso se paga en tiempo y en billetes.",
+    "day_trips": [
+      {
+        "place": "Londres",
+        "time": "50 min - 1 h 15 en tren a King's Cross",
+        "what": "Museos, entrevistas y eventos de industria; buena parte del networking con empleadores pasa por bajar a Londres. [doc]"
+      },
+      {
+        "place": "Ely",
+        "time": "~15-20 min en tren",
+        "what": "Catedral gótica sobre los Fens; el escape más barato y corto que existe. [inferido]"
+      },
+      {
+        "place": "Grantchester",
+        "time": "~45 min caminando o en punt río arriba",
+        "what": "El paseo de domingo por los Meadows con té en el jardín; tradición local, no turística. [inferido]"
+      },
+      {
+        "place": "Costa de Norfolk (Holkham, Wells-next-the-Sea)",
+        "time": "~1 h 45 - 2 h en coche",
+        "what": "Playas enormes y vacías; requiere coche o rentar entre varios. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Ámsterdam, Dublín, Barcelona, Milán",
+        "how": "vuelo low-cost de 1 h 30 - 2 h 30 desde Stansted, a 35 min en tren",
+        "what": "El fin de semana europeo típico; con reserva anticipada es de lo más barato de toda la lista. [inferido]"
+      },
+      {
+        "place": "Edimburgo",
+        "how": "~4 h 30 en tren desde King's Cross o vuelo desde Stansted",
+        "what": "Escocia en fin de semana largo. [inferido]"
+      },
+      {
+        "place": "París",
+        "how": "tren a Londres + Eurostar, ~4 h puerta a puerta",
+        "what": "Viable pero con transbordo; también el destino del MBAT. [inferido]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "tren o autocar a Heathrow + vuelo directo de ~11-12 h",
+        "what": "Ir a casa es un viaje de día completo; no es plan de fin de semana. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] La agenda la marcan el college y el calendario de la universidad más que la escuela de negocios: formal halls, May Balls al final del año, punting por el Cam, remo y las cenas y noches culturales de la propia cohorte (Japan Night, Diwali). A eso se suman el MBAT y los treks y visitas de los SIG, que en Judge suelen ser a Londres —el Real Estate SIG, por ejemplo, hace visitas a empresas allí—. Es un circuito muy británico y muy de tradición: la gracia está en el college tanto como en el MBA.",
+    "plans_underground": "[doc] Los blogs de alumnos son más útiles que el folleto. Uno lo dice sin rodeos: \"From day one, the pace wasn't just fast, it was a firehose\". Otra ex alumna avisa que \"you often have to choose between academics, social life, and sleep – you can usually manage only two at a time\", y que conviene empezar a estudiar para los finales antes de lo que uno cree porque \"exam preparation at Cambridge can be much more rigorous than what you might be used to\". Un tercer alumno describe su estrategia real: \"calculated serendipity\", saltarse eventos formales para buscar conexiones orgánicas, y admite que \"some networking paths led straight to dead ends\". Traducción: en doce meses, los viajes que uno imagina al aplicar compiten directamente con los exámenes y la búsqueda de trabajo, y muchos no ocurren. [pendiente] cifras concretas de renta, entradas de May Ball y presupuesto social.",
     "traditions": [
       {"name": "Formal halls", "what": "Cenas formales en el comedor histórico del college, con toga. [doc]"},
       {"name": "May Balls", "what": "Bailes anuales o bienales de los colleges; además el Cambridge Judge May Ball organizado por CBSC. [doc]"},

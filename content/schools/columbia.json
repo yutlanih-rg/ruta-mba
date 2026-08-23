@@ -56,6 +56,53 @@
     "cost_feel": "[doc] Caro, sin atenuantes. Colegiatura 2026-27 USD 93,908; presupuesto total primer año USD 143,030 (Clear Admit). GMAC estima el gasto de vida en ~USD 64,000 para los dos años, lo que muchos consideran optimista para Manhattan. Números duros completos en Finanzas.",
     "weather": "[inferido] Cuatro estaciones marcadas: inviernos fríos con nieve (enero en torno a 0 °C), veranos húmedos y calurosos, otoño agradable. Para alguien de CDMX el invierno es el ajuste real. [pendiente] No se verificó fuente específica.",
     "week_rhythm": "[doc] Clases con el cluster, reuniones de learning team, eventos de clubs y sesiones de recruiting; la escuela bloquea un 'Club Time' en el horario. Jueves: happy hour semanal precedido de CBS Matters, donde 1-2 compañeros del cluster cuentan su vida. Los cursos en Block Week y half-terms hacen que la carga cambie cada 6-7 semanas.",
+    "connectivity": "[inferido] Es la mejor conectividad de la lista: tres aeropuertos (JFK, LaGuardia, Newark) con vuelo directo a Ciudad de México de ~5 h y prácticamente a cualquier capital del mundo, más Penn Station para Amtrak hacia Filadelfia, Washington y Boston. El matiz honesto es el trayecto interno: el campus está en la calle 125, así que llegar a JFK o Newark en transporte público toma más de una hora con transbordos, y el taxi a esa distancia no es barato. Salir de Nueva York es facilísimo; salir del norte de Manhattan cuesta tiempo. [pendiente] tiempos y tarifas con fuente.",
+    "day_trips": [
+      {
+        "place": "Cold Spring y Beacon (valle del Hudson)",
+        "time": "~1 h 20 en Metro-North desde Grand Central",
+        "what": "Senderismo sobre el Hudson y el museo Dia Beacon; el escape de naturaleza estándar de los neoyorquinos, sin coche. [inferido]"
+      },
+      {
+        "place": "Playas de Long Island (Long Beach, Rockaway)",
+        "time": "45 min - 1 h en LIRR o metro",
+        "what": "Playa real en tren desde la ciudad, de mayo a septiembre. [inferido]"
+      },
+      {
+        "place": "Filadelfia",
+        "time": "1 h 15 en Acela / ~2 h en tren regional",
+        "what": "Ida y vuelta el mismo día, museos y comida; sirve además para ver Wharton. [inferido]"
+      },
+      {
+        "place": "Storm King Art Center",
+        "time": "~1 h 30 en coche o autobús directo estacional",
+        "what": "Esculturas monumentales al aire libre; plan de otoño con clásicos del cluster. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Boston o Washington D.C.",
+        "how": "3-4 h en Amtrak, o autobús barato si se planea con tiempo",
+        "what": "Fin de semana con amigos de HBS/MIT o de Georgetown; el corredor noreste hace innecesario volar. [inferido]"
+      },
+      {
+        "place": "Montreal o Toronto",
+        "how": "vuelo de ~1 h 30",
+        "what": "Escapada internacional corta, especialmente en invierno para esquiar cerca. [inferido]"
+      },
+      {
+        "place": "Miami o Puerto Rico",
+        "how": "vuelo de 3-4 h",
+        "what": "El escape de invierno que arma medio mundo en spring break. [inferido]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "vuelo directo de ~5 h desde JFK o Newark",
+        "what": "Múltiples aerolíneas y horarios: es de las escuelas desde donde más fácil se va a casa. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] Lo organizado gira en torno al cluster y a los clubes: happy hour de los jueves precedido de CBS Matters, Fall Ball, Follies, las pink parties de Cluster Q y, sobre todo, los Chazen Global Study Tours — viajes internacionales organizados por estudiantes que son la experiencia de viaje firma de CBS. A eso se suman los treks de industria, que en Nueva York muchas veces no requieren avión: la visita a la firma es en el metro. El 'Club Time' bloqueado en el horario concentra buena parte de esta agenda.",
+    "plans_underground": "[doc] Las reseñas de estudiantes son directas con dos cosas. La primera, el dinero: \"Business school is expensive and NYC is expensive, put them together and you end up paying a painful amount of money\"; \"you pay a premium for being in NY for sure\". La segunda, la dispersión: la ciudad compite con la escuela y \"at times it can be a distraction as well, for you and your classmates\". No hay campus-burbuja que fuerce la convivencia como en Evanston o Fontainebleau: después de clase cada quien se va a su barrio, y quedar cuesta un viaje en metro y una cuenta cara. Quien busca ahorrar se va a Harlem, Washington Heights, Brooklyn o Queens y paga con una hora de traslado. (Nota: las quejas de instalaciones en esas reseñas son anteriores a Kravis Hall, 2022.) [pendiente] presupuestos reales publicados por estudiantes actuales.",
     "traditions": [
       { "name": "CBS Matters", "what": "Compañeros del cluster presentan quiénes son y qué les importa, antes del happy hour de los jueves." },
       { "name": "Follies", "what": "Show de variedades de fin de semestre que parodia la vida en CBS (incluye sketches sobre la colegiatura y los romances)." },
@@ -193,6 +240,7 @@
     "https://freakonomics.com/2011/10/why-do-only-top-mba-programs-practice-grade-non-disclosure/",
     "https://www.gmac.com/resources/learners/how-to-apply/scholarships-financing/columbia-mba-cost",
     "https://www.cbsbetterhalvesclub.com/",
-    "https://dsrny.com/press-release/columbia-business-school-opens-two-new-buildings-completing-the-first-phase-of-the-university-s-17-acre-manhattanville-campus"
+    "https://dsrny.com/press-release/columbia-business-school-opens-two-new-buildings-completing-the-first-phase-of-the-university-s-17-acre-manhattanville-campus",
+    "https://residential.columbia.edu/content/students/accommodations"
   ]
 }

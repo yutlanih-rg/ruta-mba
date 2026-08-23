@@ -63,6 +63,53 @@
     "cost_feel": "Caro, y no solo la colegiatura. Renta de referencia 2023-24: Schwab para parejas $4,050/mes; Escondido Village low-rise con den $2,783/mes [doc, chart de Stanford R&DE]. El presupuesto oficial 2026-27 asigna $22,152 de vivienda + $19,950 de gastos de vida para un soltero, y $33,015 + $36,972 para un casado [doc]. Un café o una cena en Palo Alto cuestan como en Manhattan. Los números completos están en Finanzas.",
     "weather": "Mediterráneo: 'average Fahrenheit temperatures in the 60s and 70s (~15 to 26 degrees Celsius) year-round' según la propia escuela [doc]. Lluvia entre diciembre y marzo, verano seco. Se vive afuera todo el año; para alguien de Ciudad de México el clima es familiar y amable.",
     "week_rhythm": "Trimestres intensos de 10 semanas. Martes: FOAM (Friends of Arjay Miller, la noche de cerveza); jueves ligas de beer pong; viernes LPF (happy hour en campus); fines de semana senderismo, y TALK dos veces por semana [doc, Vantage Point / MBA Crystal Ball]. Los viajes son parte del ritmo: Thanksgiving en Perú, spring break en España, intercambio en China en el relato de un estudiante [doc]. Primer año más cargado por el core y el recruiting de verano; el segundo es electivo y de viajes.",
+    "connectivity": "[inferido] Palo Alto queda entre dos aeropuertos: San José (SJC) a ~20 min en coche, chico y cómodo, y San Francisco (SFO) a ~30-40 min, que es hub de United y ofrece directos a Ciudad de México de ~4 h 30 y a Asia y Europa. El Caltrain conecta Palo Alto con San Francisco en ~1 h y con Millbrae para tomar BART a SFO, pero con horarios de suburbio; en la práctica casi todo el mundo termina dependiendo de un coche o de Uber, que a esas distancias no es barato. Salir del país es fácil; moverse dentro de la península sin coche, no. [pendiente] verificar aerolíneas y frecuencias a CDMX.",
+    "day_trips": [
+      {
+        "place": "San Francisco",
+        "time": "~1 h en Caltrain o 45 min en coche sin tráfico",
+        "what": "El plan de fin de semana, no de entre semana: la ciudad está lejos para la rutina. [doc]"
+      },
+      {
+        "place": "Half Moon Bay y la costa de Pacífica",
+        "time": "~35-45 min en coche cruzando la sierra",
+        "what": "Acantilados, playas frías y niebla; la escapada corta clásica. [inferido]"
+      },
+      {
+        "place": "Santa Cruz y los redwoods de Big Basin",
+        "time": "~45 min - 1 h en coche",
+        "what": "Playa, secuoyas y un pueblo con ambiente opuesto al de Palo Alto. [inferido]"
+      },
+      {
+        "place": "Napa y Sonoma",
+        "time": "~1 h 30 en coche",
+        "what": "Viñedos; el plan de grupo con coche rentado que se repite cada trimestre. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Lake Tahoe",
+        "how": "3 h 30 - 4 h en coche, normalmente rentando casa entre varios",
+        "what": "Esquí en invierno y lago en verano; el viaje de fin de semana más repetido del GSB. [inferido]"
+      },
+      {
+        "place": "Yosemite y Sierra Nevada",
+        "how": "~4 h en coche",
+        "what": "Senderismo serio; se hace en fin de semana largo. [inferido]"
+      },
+      {
+        "place": "Los Ángeles o Las Vegas",
+        "how": "~1 h 15 en avión, o 6 h de carretera a LA",
+        "what": "Vegas aparece de forma recurrente en los relatos de estudiantes como destino de fiesta organizada. [doc]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "vuelo directo de ~4 h 30 desde SFO",
+        "what": "Se puede ir a casa en fin de semana largo sin escalas. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El calendario está construido alrededor del campus, no de la ciudad: FOAM los martes, LPF los viernes, Small Group Dinners, TALK, View From The Top, el GSB Show y los Global Study Trips organizados por estudiantes. En invierno el ski trip a Tahoe y, según relatos de estudiantes, viajes de grupo a Las Vegas. Como Palo Alto no tiene escena propia, casi todo lo social ocurre en el campus o en casas de compañeros: la escuela es, literalmente, el lugar donde se sale.",
+    "plans_underground": "[doc] Una alumna internacional lo resume sin adornos: \"We work hard and party harder\", y a la vez \"FOMO or fear of missing out would stare starkly in my eyes every single day\". Con la agenda social pegada al campus, no ir tiene costo social inmediato, y la cuenta de fiestas, cenas de grupo, casas en Tahoe y viajes a Vegas se suma rápido encima de un presupuesto ya alto. La misma autora señala dos cosas incómodas que casi nadie menciona en el open house: \"there are not enough female professors\" y que los internacionales sienten un \"step motherly treatment\" en clases construidas sobre casos estadounidenses. Para un mexicano que llega de McKinsey México, ese sesgo de casos y de referencias es un dato a tener presente. [pendiente] cifras de gasto social publicadas por estudiantes.",
     "traditions": [
       {"name": "TALK", "what": "Dos veces por semana un compañero cuenta su historia de vida: familia, tragedias, lo que más le importa y por qué [doc]."},
       {"name": "FOAM (Friends of Arjay Miller)", "what": "Club de cerveza en honor a un ex decano; los martes son noche de FOAM [doc]."},

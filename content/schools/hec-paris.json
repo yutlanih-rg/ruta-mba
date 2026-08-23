@@ -112,6 +112,53 @@
     "cost_feel": "[doc] Clear Admit estima €25,300 adicionales para 16 meses (alojamiento, libros, comida, transporte). [inferido] Vivir en el campus es más barato que París; la colegiatura (€102,000) es el golpe grande.",
     "weather": "[inferido] Clima parisino: inviernos grises y húmedos (2-7 °C), veranos suaves; el campus en bosque se siente más frío y oscuro en noviembre-febrero. [pendiente] Fuente climática.",
     "week_rhythm": "[pendiente] Horario semanal típico no publicado; por la estructura (8 meses de core intensivo, clubes, MBAT en mayo) es razonable esperar semanas cargadas de clase + proyectos en la fase fundamental y mucha más autonomía en la fase customizada.",
+    "connectivity": "[doc/inferido] El campus está en Jouy-en-Josas, a 10 minutos a pie de su estación de RER C: Versalles queda a 10 minutos de tren y París a unos 45. Es decir, no vives en París pero la tienes a mano si estás dispuesto a viajar una hora puerta a puerta por la noche. Los aeropuertos quedan a distancia media: Orly a ~45 min-1 h y Charles de Gaulle a ~1 h 30, ambos con transbordo. Desde París, TGV a toda Francia y Eurostar a Londres en 2 h 20. Sin coche se vive, pero el coche cambia mucho las escapadas de fin de semana. [pendiente] tiempos exactos a aeropuertos con fuente.",
+    "day_trips": [
+      {
+        "place": "Versalles",
+        "time": "~10 min en tren",
+        "what": "El palacio y sus jardines a la puerta; también una ciudad con vida propia para cenar. [doc]"
+      },
+      {
+        "place": "París",
+        "time": "~45 min en RER C",
+        "what": "Museos, cenas, entrevistas y la vida que el campus no tiene. [doc]"
+      },
+      {
+        "place": "Giverny (jardines de Monet)",
+        "time": "~1 h 15 en coche",
+        "what": "Escapada de primavera clásica; mejor con coche. [inferido]"
+      },
+      {
+        "place": "Bosque de Rambouillet y Chevreuse",
+        "time": "20-40 min en coche o bici",
+        "what": "Senderos y pueblos del valle a la vuelta del campus; lo que hacen los locales. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Londres",
+        "how": "RER a París + Eurostar, ~3 h 30 puerta a puerta",
+        "what": "Fin de semana en la City o con la gente de LBS. [inferido]"
+      },
+      {
+        "place": "Alpes (esquí)",
+        "how": "TGV desde París, 4-5 h, o coche compartido",
+        "what": "El viaje de invierno que organiza la cohorte. [inferido]"
+      },
+      {
+        "place": "Normandía o los castillos del Loira",
+        "how": "2-3 h en coche",
+        "what": "Fin de semana en coche rentado entre varios. [inferido]"
+      },
+      {
+        "place": "Barcelona, Lisboa, Roma",
+        "how": "vuelo de ~2 h desde Orly, más 1 h para llegar al aeropuerto",
+        "what": "Europa está cerca, pero cuenta siempre el trayecto previo desde Jouy. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] HEC organiza el MBAT, el torneo deportivo entre escuelas de negocios europeas que se juega en su propio campus y es el evento social del año, además del seminario de liderazgo en Saint-Cyr, las Cultural Weeks y el HEC Colloquium. Con 340 acres de campus con bosque, lago e instalaciones deportivas, buena parte del plan es literalmente dentro del campus: deporte, bar, residencias. El circuito de clubes añade treks y viajes, pero el centro de gravedad es el campus, no la ciudad.",
+    "plans_underground": "[doc] La discusión honesta entre estudiantes no es qué hacer el fin de semana sino dónde vivir. En el campus, las habitaciones individuales costaban €560-639 al mes (cocina compartida) y €624-780 con cocina propia en 2024-25, y los propios estudiantes lo describen como caro para \"a small place well outside of Paris\": según ellos, \"an apartment in a nice area of Paris would probably be the same price or cheaper\". El contrapeso es real: desde París el trayecto es de \"between 30-60 minutes depending on the part of the city\" y te pierdes la convivencia del core. La estrategia que más se repite es híbrida —\"stay on the campus for 1st 8 months and then shift to the main city\"—, y la advertencia práctica es el mercado de renta francés: sin francés y sin avalista local, conseguir piso en París es un trámite hostil. [pendiente] precios de residencia actualizados a 2026-27.",
     "traditions": [
       {
         "name": "MBAT",
@@ -439,6 +486,8 @@
     "https://blog.efmdglobal.org/2025/05/12/mbat-2025-europes-largest-mba-event-concludes-with-unforgettable-moments-at-hec-paris/",
     "https://e-gmat.com/blogs/hec-paris-mba-essays-guide-2025-2026/",
     "https://www.hec.edu/en/school/news/hec-paris-rises-9th-worldwide-financial-times-mba-rankings-2025",
-    "https://www.hec.edu/sites/default/files/documents/HEC-Paris_MBA_EMPLOYMENT-REPORT-2024-140x297_2Mo_compressed.pdf"
+    "https://www.hec.edu/sites/default/files/documents/HEC-Paris_MBA_EMPLOYMENT-REPORT-2024-140x297_2Mo_compressed.pdf",
+    "https://gmatclub.com/forum/hec-paris-housing-211245.html",
+    "https://www.hec.edu/en/masters-programs/student-life/accomodation"
   ]
 }

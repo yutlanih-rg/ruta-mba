@@ -60,6 +60,53 @@
     "cost_feel": "[doc] Matrícula 2025-26: US$86,370/año; presupuesto total anual de Clear Admit: US$128,852 incluyendo vida; dos años superan los US$260k (mim-essay). [inferido] Evanston es más barato que Manhattan o Palo Alto pero no es barato; el ski trip, KWEST, treks y GIM son gasto extra que casi todos hacen.",
     "weather": "[inferido] Invierno largo y con viento del lago de noviembre a marzo; otoño y primavera cortos y bonitos; verano fuera (prácticas). Kellogg no lo esconde: la tradición de invierno es irse a esquiar.",
     "week_rhythm": "[doc/inferido] Clases por trimestres (quarters), reuniones de equipo casi diarias (P&Q: ~200 en dos años), eventos de clubs entre semana y el TG social del jueves/viernes; primer año pesado por core + reclutamiento de prácticas (consultoría recluta en otoño-invierno). [pendiente] Confirmar horario típico con un alumno.",
+    "connectivity": "[doc/inferido] Evanston está a ~30 min al norte del centro de Chicago sobre el lago, con transporte público 24/7 desde el campus (Purple Line del CTA y Metra Union Pacific North desde la estación Davis a Ogilvie). Eso da acceso a los dos aeropuertos de Chicago, pero no en la puerta: a O'Hare se llega en tren con transbordo (~1 h 15) o en coche/Uber en ~30-40 min, y Midway queda francamente lejos. Ya en O'Hare, la conectividad es la misma de Booth: hub de United y American, directo a Ciudad de México en ~4 h 30. [pendiente] tiempos y tarifas exactas con fuente.",
+    "day_trips": [
+      {
+        "place": "Chicago (el centro)",
+        "time": "~30 min en Metra desde Davis St. o en Purple Line Express",
+        "what": "Para los de primer año es literalmente el plan de sábado: museos, comida, conciertos. Entre semana casi nadie baja. [doc]"
+      },
+      {
+        "place": "Indiana Dunes National Park",
+        "time": "~1 h 30 en coche desde Evanston",
+        "what": "Dunas y playa del lado sur del lago Michigan. [inferido]"
+      },
+      {
+        "place": "Milwaukee",
+        "time": "~1 h 15 en coche (Evanston está más cerca que el Loop)",
+        "what": "Cervecerías y museo junto al lago; una de las salidas de sábado más fáciles. [inferido]"
+      },
+      {
+        "place": "Lake Geneva, Wisconsin",
+        "time": "~1 h 30 en coche",
+        "what": "Lago, cabañas y senderos; el clásico fin de semana corto del Midwest, requiere coche. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Denver y Colorado",
+        "how": "vuelo de ~2 h 30 desde O'Hare",
+        "what": "Base del Ski Trip anual de Kellogg, que mueve entre 800 y 900 personas. [doc]"
+      },
+      {
+        "place": "Nueva York, San Francisco, Los Ángeles",
+        "how": "vuelo de 2-4 h",
+        "what": "Los career treks organizados por los clubes; se viaja tanto por reclutamiento como por plan. [doc]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "vuelo directo de ~4 h 30 desde O'Hare",
+        "what": "Ir a casa un fin de semana largo es viable sin escalas. [inferido]"
+      },
+      {
+        "place": "Toronto o Montreal",
+        "how": "vuelo de ~1 h 30-2 h",
+        "what": "Escapada internacional barata desde Chicago sin cruzar el continente. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El calendario social de Kellogg está muy institucionalizado y arranca antes de las clases: KWEST, viajes de una semana por el mundo a los que va el 85-90% de la clase entrante, parejas incluidas. Luego el Ski Trip (800-900 personas, con actividades para los que no esquían), los career treks a Nueva York, San Francisco y Los Ángeles, Special K! (el musical estudiantil), el Charity Auction Ball, el Bollywood Bash y los TG semanales. Los miércoles se dejan libres de clase para eventos de clubes, lo que concentra ahí buena parte de la vida extracurricular.",
+    "plans_underground": "[doc/inferido] Lo que no se dice en el folleto es cuánto se vive dentro de Evanston. \"The vast majority of students live in Evanston, mostly in off-campus apartments\", casi todos en el downtown de Evanston, que es caminable y donde están los pocos bares y restaurantes que usa la clase; el resultado es que tus vecinos son tus compañeros y te los encuentras en el café. La socialización entre semana es en Evanston, y Chicago se explora los sábados y sobre todo en segundo año. Traducción honesta: son dos años en un pueblo universitario, no en una ciudad grande, con poca vida anónima y opciones limitadas de salir sin coche. [pendiente] quejas concretas de presupuesto, costo de KWEST y del Ski Trip: no encontré fuente pública verificable (Reddit no es accesible desde aquí).",
     "traditions": [
       {"name": "Ski Trip", "what": "[doc] Desde 1993, más de 1,000 estudiantes cada invierno (Ski & Snowboard Club); con curling, póker y brunches para quien no esquía; Aspen Snowmass en 2021 según un vlog."},
       {"name": "KWEST", "what": "[doc] Viajes de pre-orientación al extranjero liderados por segundo año."},
@@ -201,6 +248,8 @@
     "https://www.clearadmit.com/schools/kellogg/",
     "https://www.kellogg.northwestern.edu/brand-tools/social-media.aspx",
     "https://insight.kellogg.northwestern.edu/",
-    "https://www.youtube.com/kelloggschool"
+    "https://www.youtube.com/kelloggschool",
+    "https://www.kellogg.northwestern.edu/the-experience/campuses/evanston/",
+    "https://www.veryapt.com/guides/neighborhood/58-chicago-downtown-evanston/"
   ]
 }

@@ -1,7 +1,11 @@
 """Exportaciones. POST /api/export/brain escribe un .md con el estado de Ruta MBA en
 19.Second-brain/raw/inbox/ (material sin procesar; el agente del cerebro lo ingiere y lo mueve).
 Reglas del cerebro respetadas: frontmatter, etiquetas [dicho]/[inferido]/[pendiente], sin credenciales,
-sin inventar; el archivo se escribe una vez por día (sobrescribe el del mismo día) y nunca borra nada."""
+sin inventar; el archivo se escribe una vez por día (sobrescribe el del mismo día) y nunca borra nada.
+
+GET /api/export/ics descarga la cadena de hitos, los deadlines de la vía activa y el go/no-go como
+calendario iCalendar. La procedencia viaja con el dato: un evento derivado de una fecha estimada lleva
+"(est.)" en el título, igual que en toda la UI. Sin dependencias: el .ics se arma a mano."""
 import os
 import datetime as dt
 from db import rows, row, get_setting, set_setting, now_iso, uj
@@ -95,6 +99,119 @@ def build_markdown(c):
     return "\n".join(lines) + "\n", today
 
 
+
+# ---------------------------------------------------------------- iCalendar (.ics)
+PRODID = "-//Ruta MBA//es//ES"
+CRLF = "\r\n"
+
+
+def _esc_ics(s):
+    """Escapa segun RFC 5545: barra, punto y coma, coma y saltos de linea.
+    Se construye con chr(92) para no tener secuencias de escape en el fuente."""
+    bs = chr(92)
+    s = str(s or "")
+    s = s.replace(bs, bs + bs).replace(";", bs + ";").replace(",", bs + ",")
+    return s.replace(chr(13) + chr(10), bs + "n").replace(chr(10), bs + "n")
+
+
+def _fold(line):
+    """Plegado a 75 octetos (no caracteres): el espanol tiene multibyte."""
+    if len(line.encode("utf-8")) <= 75:
+        return line
+    out, cur = [], b""
+    for ch in line:
+        e = ch.encode("utf-8")
+        if len(cur) + len(e) > (75 if not out else 74):
+            out.append(cur.decode("utf-8"))
+            cur = b""
+        cur += e
+    if cur:
+        out.append(cur.decode("utf-8"))
+    return (CRLF + " ").join(out)
+
+
+def _ics_date(d):
+    return d.replace("-", "")
+
+
+def _next_day(d):
+    return (dt.date.fromisoformat(d) + dt.timedelta(days=1)).isoformat().replace("-", "")
+
+
+def _vevent(uid, date, summary, description, stamp, alarm_days=None):
+    ev = ["BEGIN:VEVENT",
+          "UID:%s" % uid,
+          "DTSTAMP:%s" % stamp,
+          "DTSTART;VALUE=DATE:%s" % _ics_date(date),
+          "DTEND;VALUE=DATE:%s" % _next_day(date),
+          "SUMMARY:%s" % _esc_ics(summary),
+          "DESCRIPTION:%s" % _esc_ics(description),
+          "TRANSP:TRANSPARENT"]
+    if alarm_days:
+        ev += ["BEGIN:VALARM", "ACTION:DISPLAY",
+               "TRIGGER:-P%dD" % alarm_days,
+               "DESCRIPTION:%s" % _esc_ics(summary),
+               "END:VALARM"]
+    ev.append("END:VEVENT")
+    return ev
+
+
+def build_ics(c, incluir="todo"):
+    """incluir en {todo, deadlines, hitos}. Devuelve (texto, n_eventos)."""
+    plan, today = routes_hoy._plan(c)
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:%s" % PRODID, "CALSCALE:GREGORIAN",
+         "METHOD:PUBLISH", "X-WR-CALNAME:Ruta MBA - %s" % plan["via"],
+         "X-WR-CALDESC:Deadlines, cadena de hitos y go/no-go. Generado el %s. (est.) = fecha estimada, no publicada." % today.isoformat()]
+    n = 0
+
+    if incluir in ("todo", "deadlines"):
+        for s in plan["per_school"]:
+            if not s.get("deadline"):
+                continue
+            est = s.get("deadline_source") == "estimado"
+            desc = ["Deadline de %s, %s (%s)." % (s["school"], s["round"], s.get("intake") or "")]
+            desc.append("Procedencia: %s.%s" % (s.get("deadline_source") or "?",
+                                                " Base: " + s["deadline_basis"] if s.get("deadline_basis") else ""))
+            desc.append("Aplicacion capturada en Ruta MBA: %s." % (
+                "si, estado " + str(s.get("app_status")) if s.get("captured") else "no"))
+            desc.append("Hora oficial: %s %s" % (s.get("deadline_time") or "?", s.get("deadline_tz") or ""))
+            L += _vevent("deadline-%s@ruta-mba" % s["round_id"], s["deadline"],
+                         "%s %s - deadline%s" % (s["school"], s["round"], " (est.)" if est else ""),
+                         "\n".join(desc), stamp, alarm_days=7)
+            n += 1
+
+    if incluir in ("todo", "hitos"):
+        for m in plan["chain"]:
+            if m.get("done") or m.get("skipped") or not m.get("due"):
+                continue
+            est = m.get("source") == "estimado"
+            desc = [m.get("description") or ""]
+            desc.append("Frente: %s. Via: %s." % (m.get("frente"), m.get("via")))
+            desc.append("Procedencia: %s.%s" % (m.get("source") or "?",
+                                                " Base: " + m["basis"] if m.get("basis") else ""))
+            if m.get("anchor_title"):
+                desc.append("Ancla: %s (%s dias antes)." % (m["anchor_title"], m.get("lead_days")))
+            L += _vevent("hito-%s@ruta-mba" % m["id"], m["due"],
+                         "%s%s%s" % (m["title"], " (est.)" if est else "",
+                                     " - ruta critica" if m.get("critical") else ""),
+                         "\n".join([x for x in desc if x]), stamp)
+            n += 1
+
+    g = plan.get("gate")
+    if g and g.get("fecha_resolucion") and incluir in ("todo", "deadlines"):
+        L += _vevent("gate-%s@ruta-mba" % g["id"], g["fecha_resolucion"],
+                     "Compuerta go/no-go - se decide la via",
+                     "Condicion: %s. Umbral: %s. Estado hoy: %s.\nGo -> %s; no-go -> %s." % (
+                         g.get("condicion"), g["umbral"] if g.get("umbral") is not None else "[pendiente]",
+                         g.get("estado"), g.get("rama_go"), g.get("rama_nogo")),
+                     stamp, alarm_days=14)
+        n += 1
+
+    L.append("END:VCALENDAR")
+    return CRLF.join(_fold(x) for x in L) + CRLF, n
+
+
 def register(router, ApiError):
 
     @router.route("POST", "/api/export/brain")
@@ -117,3 +234,18 @@ def register(router, ApiError):
     def api_export_preview(c, p, q, body):
         md, today = build_markdown(c)
         return {"markdown": md, "last_export": get_setting(c, "brain_last_export"), "last_path": get_setting(c, "brain_last_export_path"), "brain_dir": brain_dir(c)}
+
+    @router.route("GET", "/api/export/ics")
+    def api_export_ics(c, p, q, body):
+        incluir = (q.get("incluir") or ["todo"])[0]
+        if incluir not in ("todo", "deadlines", "hitos"):
+            raise ApiError(400, "incluir debe ser todo | deadlines | hitos")
+        ics, n = build_ics(c, incluir)
+        set_setting(c, "ics_last_export", now_iso())
+        return ("text/calendar; charset=utf-8", ics.encode("utf-8"), "ruta-mba-%s.ics" % incluir)
+
+    @router.route("GET", "/api/export/ics/preview")
+    def api_export_ics_preview(c, p, q, body):
+        ics, n = build_ics(c, (q.get("incluir") or ["todo"])[0])
+        return {"eventos": n, "bytes": len(ics.encode("utf-8")), "last_export": get_setting(c, "ics_last_export"),
+                "preview": ics[:900]}

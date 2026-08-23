@@ -52,6 +52,53 @@
     "cost_feel": "[doc/inferido] Caro, como toda Suiza: CHF 36,000 de vida estimados para un soltero (≈ CHF 3,000/mes) y CHF 133,500 de total según Clear Admit; en pareja, más. A cambio, las cuotas obligatorias cubren comida en campus, viajes de proyectos y coaching. El 48% de los estudiantes recibió beca de IMD. Para un mexicano, el tipo de cambio CHF/MXN pega fuerte; FUNED aparece listado como fuente externa de financiamiento para México.",
     "weather": "[inferido] Clima continental templado: inviernos fríos y grises (el programa arranca el 1 de enero), primavera que los estudiantes describen como un punto de inflexión, veranos suaves en el lago, esquí a una hora. [pendiente] Sin fuente oficial de clima.",
     "week_rhythm": "[doc] Intenso desde enero: días completos en campus con casos y trabajo de equipo ('There is no place to coast'), coaching y sesiones de analista intercaladas; junio en Singapur/Shenzhen; julio–agosto internship opcional; ICP de siete semanas y Career Weeks dos veces al año. Un alumno resume la tensión como el 'MBA Triangle' entre Learning, Career y Social. Fines de semana: esquí, bici, BBQ junto al lago, senderismo, cata de vinos, maratones.",
+    "connectivity": "[inferido] Lausana está enchufada a la red ferroviaria suiza, que es el punto fuerte: Ginebra y su aeropuerto en ~40-45 min de tren directo, Zúrich en ~2 h 10, Milán en ~3 h 30 y París en ~3 h 40 de TGV directo, todo desde la estación de Lausana sin cambiar de ciudad. Ginebra tiene base de easyJet, así que sí existe la opción low-cost hacia Europa. Lo que no hay es vuelo directo a México: la conexión habitual pasa por París, Ámsterdam, Madrid o Fráncfort, y el viaje a casa se va a 15-17 h puerta a puerta. Dentro del país no hace falta coche: el tren llega a todas partes. [pendiente] tiempos con horario oficial.",
+    "day_trips": [
+      {
+        "place": "Lavaux y Montreux",
+        "time": "10-25 min en tren bordeando el lago",
+        "what": "Viñedos en terrazas declarados patrimonio UNESCO y el castillo de Chillon; el paseo del domingo local. [inferido]"
+      },
+      {
+        "place": "Ginebra",
+        "time": "~40 min en tren directo",
+        "what": "Organismos internacionales, museos y el aeropuerto; también donde están varias sedes corporativas para networking. [inferido]"
+      },
+      {
+        "place": "Gruyères y la Suiza rural",
+        "time": "~1 h 30 en tren o coche",
+        "what": "Pueblo medieval, queso y montaña suave; escapada de sábado. [inferido]"
+      },
+      {
+        "place": "Chamonix (Francia)",
+        "time": "~2 h en coche o autobús",
+        "what": "Alta montaña y esquí serio cruzando la frontera; más barato que las estaciones suizas. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Zermatt, Verbier o Villars (esquí)",
+        "how": "1 h 30 - 3 h en tren",
+        "what": "Fin de semana de esquí sin coche; es el plan recurrente de invierno de la cohorte. [inferido]"
+      },
+      {
+        "place": "Milán y los lagos italianos",
+        "how": "~3 h 30 en tren directo",
+        "what": "Italia sin volar; de los mejores fines de semana desde Lausana. [inferido]"
+      },
+      {
+        "place": "París",
+        "how": "~3 h 40 en TGV directo",
+        "what": "Escapada urbana sin aeropuerto. [inferido]"
+      },
+      {
+        "place": "Barcelona, Lisboa o Londres",
+        "how": "vuelo de 1 h 30 - 2 h desde Ginebra, con base de easyJet",
+        "what": "La válvula de escape barata cuando Suiza empieza a pesar en la cartera. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc/inferido] Con una clase de ~90 personas y un año calendario cerrado, lo organizado es de escala pequeña y muy de montaña: la MBA Regatta en el lago, el MBA Venture Award, lo que arme el Social Committee, y los fines de semana de esquí, bici, senderismo, barbacoa junto al lago y cata de vinos que la propia escuela enumera. En junio el programa se muda a Singapur y Shenzhen, y las Career Weeks marcan dos picos del calendario. No hay circuito de treks masivos como en LBS o INSEAD: aquí el plan es la geografía.",
+    "plans_underground": "[doc] El tema real es el dinero, y no la matrícula. Con CHF 80,000 de colegiatura más CHF 17,500 de cuotas obligatorias, la propia IMD estima CHF 36,000 de gastos de vida para una persona sola en el año; en la práctica se habla de CHF 2,500-3,500 al mes: CHF 1,200-2,000 de renta por un departamento pequeño o compartido, CHF 400-600 de comida, CHF 150-200 de abono de transporte y CHF 300-400 de seguro médico, que en Suiza es obligatorio para todo residente. Una guía honesta lo resume así: \"Lausanne can be expensive in ways that show up every day—groceries, transport, meals out, and especially rent\", y advierte de los rubros invisibles: depósitos, gastos de instalación, registro local, seguros de responsabilidad civil, ropa de invierno y los vuelos de reclutamiento. Compartir departamento es la palanca que de verdad mueve el presupuesto. [pendiente] cifras de renta verificadas con fuente suiza oficial.",
     "traditions": [
       {"name": "MBA Regatta", "what": "[doc] Regata en el lago citada por Clear Admit entre los eventos deportivos del MBA."},
       {"name": "MBA Venture Award (pitch final en junio)", "what": "[doc] Final con cuatro proyectos de la clase y jurado de emprendedores; premio de CHF 100,000."},
@@ -172,6 +219,7 @@
     "https://www.clearadmit.com/schools/imd/",
     "https://www.applicant-x.com/blog-reviews-imdswitzerland-mba-review",
     "https://e-gmat.com/blogs/imd-business-school-imd-mba-program-class-profile-employment-reports-notable-alumni/",
-    "https://www.youtube.com/watch?v=due_pWxMwOA&list=PLA2AFF3250EB92864"
+    "https://www.youtube.com/watch?v=due_pWxMwOA&list=PLA2AFF3250EB92864",
+    "https://www.crackverbal.com/imd-switzerland-mba/"
   ]
 }

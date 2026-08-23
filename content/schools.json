@@ -1056,9 +1056,9 @@
         "currency": "GBP",
         "period": "year",
         "academic_year": null,
-        "note": "[pendiente] LBS no publica estimado de costo de vida en la página de fees. Buscar en la guía de 'living in London' del sitio o usar el estimado de visa UK (£1,483/mes en Londres, 9 meses).",
+        "note": "[pendiente] Buscado el 2026-08-22 sin exito en fuente oficial: la pagina de fees solo dice que la matricula \"is exclusive of any programme related travel expenses\" y suma Student Association Fee de GBP 400; el post del blog de admisiones sobre costo de vida es de 2017 y remite a un PDF que ya no da cifras; los FAQ del MBA no traen presupuesto. Circula un estimado de GBP 1,300-1,500 al mes atribuido a LBS, pero solo en fuentes secundarias, asi que no se carga. Siguiente intento: pedirlo a admisiones o usar el minimo de manutencion del visado britanico, que es un piso legal y no un costo real.",
         "source_url": "https://www.london.edu/masters-degrees/mba/fees-financing-and-scholarships",
-        "checked_on": "2026-08-19"
+        "checked_on": "2026-08-22"
       },
       "toefl": {
         "policy": "Prueba de inglés obligatoria salvo hablantes nativos de países de mayoría angloparlante. Acepta IELTS (mín. 7.0, 6.5 por componente), TOEFL (mín. 100; L20/S20/R19/W24), PTE Academic, Cambridge CPE/CAE, Duolingo. Válida si se tomó dentro de los 2 años previos al inicio en agosto.",
@@ -1206,9 +1206,9 @@
         "currency": "EUR",
         "period": "year",
         "academic_year": null,
-        "note": "[pendiente] No leído de la página de fees. IESE publica un presupuesto orientativo de vida en Barcelona en su sección de financing; verificar.",
+        "note": "[pendiente] Buscado el 2026-08-22: la pagina mba.iese.edu/admissions-fees/living-expenses/ ahora redirige a la de fees, que solo trae matricula; los FAQ dicen unicamente que \"the average living costs in Barcelona are comparably less than those of other large European cities\". En resultados de busqueda aparece un estimado de IESE de ~EUR 2,180 al mes viviendo solo, pero no se pudo abrir la pagina que lo sustenta. Clear Admit estima EUR 1,995-3,000 al mes segun vivienda. Sin fuente abierta no se carga.",
         "source_url": "https://www.iese.edu/mba/admissions-fees/",
-        "checked_on": "2026-08-19"
+        "checked_on": "2026-08-22"
       },
       "toefl": {
         "policy": "Obligatorio demostrar inglés: TOEFL ≥100, IELTS ≥7.5, PTE Academic ≥68 (C1) o Cambridge CPE (mín. B).",
@@ -1604,9 +1604,9 @@
         "currency": "EUR",
         "period": "year",
         "academic_year": null,
-        "note": "[pendiente] No verificado. Madrid suele ser más barato que Londres/París; IE publica un presupuesto orientativo en su sección de admisiones.",
-        "source_url": "https://www.clearadmit.com/mba-application-deadlines/ie-business-school-mba-application-deadlines/",
-        "checked_on": "2026-08-19"
+        "note": "[pendiente] Buscado el 2026-08-22: IE tiene calculadora de costo de vida (calculator.ie.edu) y PDFs de student services, pero los PDFs son imagenes escaneadas y ademas corresponden a IE University (Segovia/grado), no al International MBA. La pagina de admissions-fees del IMBA no publica presupuesto de vida. Siguiente intento: la calculadora, a mano, con perfil de posgrado en Madrid.",
+        "source_url": "https://www.ie.edu/business-school/programs/full-time/international-mba/admissions-fees/",
+        "checked_on": "2026-08-22"
       },
       "toefl": {
         "policy": "TOEFL ≥100, IELTS ≥7.0, Duolingo ≥130 o Cambridge Advanced. Exención si el grado fue en inglés o si se ha vivido/trabajado en país angloparlante los últimos 2 años.",
@@ -1888,13 +1888,13 @@
         "checked_on": "2026-08-19"
       },
       "living_cost": {
-        "amount": null,
+        "amount": 25260,
         "currency": "GBP",
         "period": "year",
-        "academic_year": null,
-        "note": "[pendiente] Oxford publica 'living costs' en la guía de graduados de la universidad; no leído.",
-        "source_url": "https://www.sbs.ox.ac.uk/programmes/mbas/mba/application-requirements",
-        "checked_on": "2026-08-19"
+        "academic_year": "2026-27",
+        "note": "Estimado oficial de la Universidad de Oxford para un estudiante de posgrado soltero, sin dependientes, viviendo en Oxford: GBP 1,405-2,105 al mes en 2026-27 (encuesta de mayo de 2025 + Student Income and Expenditure Survey). Aqui se anualiza el extremo ALTO por 12 meses (el MBA dura 12): 2,105 x 12 = 25,260. El extremo bajo daria 16,860. Criterio conservador: para presupuestar conviene el techo, no el promedio. No es una cifra de Said sino de la universidad.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/living-costs",
+        "checked_on": "2026-08-22"
       },
       "toefl": {
         "policy": "IELTS 7.5 (mín. 7.0 por componente) o TOEFL iBT 110 (L22/R24/W24/S25, solo exámenes anteriores al 21-ene-2026), C1 Advanced o C2 Proficiency. Menos de 2 años.",
@@ -2064,13 +2064,13 @@
         "checked_on": "2026-08-19"
       },
       "living_cost": {
-        "amount": null,
+        "amount": 19860,
         "currency": "GBP",
         "period": "year",
-        "academic_year": null,
-        "note": "[pendiente] 'The living costs for a full-time student in 2027/28 will be published soon.' Re-verificar.",
-        "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/fees-funding/",
-        "checked_on": "2026-08-19"
+        "academic_year": "2026-27",
+        "note": "Estimado oficial de la Universidad de Cambridge: \"For 2026/27, the estimated average basic living costs for a full-time student without dependants are GBP 19,860 per year\", es decir GBP 1,655 al mes: alojamiento 895, comida 295, personal 165, vida social 155, materiales de estudio 35, varios 110. La propia pagina avisa que la inflacion puede subirlo. Judge todavia no publica la cifra 2027/28 del MBA.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/finance/maintenance",
+        "checked_on": "2026-08-22"
       },
       "toefl": {
         "policy": "IELTS 7.5 (mín. 7.0 por elemento) o TOEFL 110 (mín. 25 por elemento), tomado en los 2 años previos a septiembre. Exención solo para nacionales de país de mayoría angloparlante o educados ahí en la licenciatura. El score puede enviarse después de aplicar; es condición de la oferta.",

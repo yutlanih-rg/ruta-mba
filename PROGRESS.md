@@ -531,10 +531,69 @@ encontrar), fotos, redes, clubs, videos de YouTube… si no hay imágenes, deja 
 
 ---
 
+## Bloque K — La ciudad y sus alrededores (petición 2026-08-22)
+
+Yutlanih: *"agregar información de ciudad y alrededores a las 15 escuelas… qué tan bien conectada está,
+escapes de un día, fines de semana, los planes de siempre y **la versión real, no la de folleto**"*.
+Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el folleto nunca lo dice.
+
+- [x] **K1.** Esquema: 5 claves nuevas **dentro de `life`** (no de primer nivel: `validate.py` tiene lista fija):
+  `connectivity`, `day_trips[]`, `farther_trips[]`, `plans_typical`, `plans_underground`. Documentado en
+  `_SCHEMA.md` y en el punto 4 de `_RESEARCH_PROMPT.md`. Vista `#escuela/<id>` con capítulo 05 "La ciudad y
+  sus alrededores" (`plans_underground` en `.verdict`, con filete de acento). *Prueba:* validate OK, 11
+  capítulos renumerados sin huecos. **Hecho 2026-08-22.**
+- [x] **K2.** Investigación y carga de las 15 escuelas. *Prueba:* `python tools/validate.py` → OK; las 15
+  sirven las 5 claves por `/api/sitios/<id>`; espejo de Vercel regenerado.
+  **Hecho 2026-08-22.** Secuencial, sin subagentes (petición explícita de ahorro de tokens: se lanzaron 6 y se
+  detuvieron antes de que escribieran nada). Reddit está bloqueado para el agente, así que el material real
+  salió de **periódicos y blogs estudiantiles** (The Harbus, ChiBus, The Booth Experience, Cambridge MBA
+  Stories, blog de IESE), **reseñas de GMAT Club**, **foros de admitidos** y **fuentes de mercado de vivienda**.
+  Hallazgos que valen: HBS publica su propio desglose de cuotas ($300 SA + ~$250 eventos + hasta $350 de
+  sección, "feel mandatory"); LBS dice por escrito que la matrícula excluye los viajes; Wharton admite
+  "barreras financieras" en sus Leadership Ventures; el humor de ChiBus retrata la burbuja del Loop; IE recoge
+  quejas duras de career services y visa; Barcelona y Madrid, en crisis de renta con datos de 2026.
+  Longitudes: connectivity 93-117 palabras, plans_typical 80-103, plans_underground 133-166.
+- [x] **K3.** Export `.ics` de la cadena (idea que estaba en "Ideas para después"; `routes_export` tenía el
+  hueco). `GET /api/export/ics[?incluir=todo|deadlines|hitos]` y `/api/export/ics/preview`; botón
+  "calendario .ics" en Calendario. iCalendar armado a mano, sin dependencias: plegado a 75 **octetos** (no
+  caracteres: el español es multibyte), escape RFC 5545, `VALARM` a 7 días en deadlines y a 14 en el gate,
+  UID estables por id. La procedencia viaja: un evento de fecha estimada lleva "(est.)" en el título.
+  *Prueba:* 39 eventos, 15 alarmas, 0 líneas > 75 octetos, BEGIN/END balanceados, todos los DTSTART bien
+  formados. **Hecho 2026-08-22.**
+- [x] **K4.** Informe de frescura (idea pendiente: re-verificar fechas `estimado`). `app/frescura.py` lee
+  `content/` y cuenta fechas estimadas vigentes, `checked_on` viejo, escuelas sin ronda para una vía, montos
+  en null y `[pendiente]` por micrositio. Tres consumidores: `python tools/frescura.py [--dias N] [--json]`,
+  `GET /api/frescura`, y la sección "Lo que falta por confirmar" al pie de Calendario.
+  *Prueba:* CLI y API coinciden; `renderFrescura` ejecutada en Node con los datos reales y un `el()` que
+  valida el HTML → 0 problemas, 0 `undefined`, `ctx.reveal` llamado (sin eso la sección se quedaba en
+  `opacity:0`, porque llega después del `reveal()` del router). **Hecho 2026-08-22.**
+  **Hallazgo:** **IMD no tiene ronda para la vía 2027-R2** (su entrada es enero y ese ciclo ya pasó), así que
+  el motor planea 14 escuelas y no 15. No es un bug: era un silencio. Ahora la app lo dice en pantalla.
+  **Nota:** el `checked_on` de los micrositios se dejó en 2026-08-19 a propósito — subirlo a hoy afirmaría
+  que se re-verificó el archivo entero, y solo se investigó el bloque de ciudad.
+- [x] **K5.** `living_cost` de las 5 escuelas que estaban en `null` (lo señaló K4). *Prueba:* `montos en null`
+  baja de 5 a 3 y Finanzas ya suma total de Oxford y Cambridge. **Hecho 2026-08-22.**
+  **Cargadas con fuente oficial:** Oxford £25,260/año (rango oficial de la universidad £1,405-2,105/mes en
+  2026-27, anualizado por el extremo ALTO y por 12 meses; criterio conservador declarado en la nota) y
+  Cambridge £19,860/año (cifra literal de la universidad, con desglose mensual).
+  **Siguen en `null` a propósito, con la búsqueda documentada en la nota para no repetirla:** LBS (la página
+  de fees solo dice que excluye viajes; el post de costo de vida es de 2017; el estimado de £1,300-1,500/mes
+  solo aparece en fuentes secundarias), IESE (su página de living expenses ahora redirige a la de fees; el
+  ~€2,180/mes no se pudo abrir) e IE (sus PDFs de costo de vida son imágenes escaneadas y además son de IE
+  University en Segovia, no del International MBA). Preferible el hueco marcado que un número sin respaldo.
+
+---
+
 ## Bitácora
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
 
+- 2026-08-22 — K5: `living_cost` de Oxford y Cambridge con fuente oficial; LBS, IESE e IE siguen en null con
+  la búsqueda documentada. Montos nulos 5 → 3.
+- 2026-08-22 — K3–K4: export `.ics` (39 eventos, validado) e informe de frescura (CLI + `/api/frescura` +
+  sección en Calendario). Hallazgo: IMD sin ronda para 2027-R2, el plan son 14 escuelas.
+- 2026-08-22 — K1–K2: `life.connectivity/day_trips/farther_trips/plans_typical/plans_underground` en las 15
+  escuelas; capítulo 05 en la vista; espejo de Vercel regenerado; validate OK. Sin subagentes.
 - 2026-08-19 — Archivo creado junto con `PLAN.md`. Proyecto vacío, sin código.
 - 2026-08-19 — A1: `CLAUDE.md` + `AGENTS.md` espejo. Prueba OK (sección de anti-patrones presente, espejo idéntico). Nada roto.
 - 2026-08-19 — J1–J4: 15 micrositios investigados (subagentes), vista `#escuela`, índice, capturas. LOOP DETENIDO.

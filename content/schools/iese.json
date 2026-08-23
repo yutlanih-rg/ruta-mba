@@ -57,6 +57,53 @@
     "cost_feel": "Clear Admit estima €1,995-3,000 mensuales de gastos de vida según vivienda. [doc] La escuela dice que Barcelona es 'comparably less' cara que otras grandes capitales europeas. [doc] Sensación: más barato que Londres o París, más caro que Madrid hace cinco años, con la renta como el gasto que se ha disparado. Colegiatura €114,000 (intake 2026, €47k año 1 + €57k año 2; vías 15 y 19 meses cuestan lo mismo). [doc] Los números duros van en Finanzas.",
     "weather": "Mediterráneo: veranos calurosos y húmedos (el internship de verano suele sacar al alumno de la ciudad), inviernos suaves (raramente bajo 5 °C), mucha luz. [inferido] SKIESE aprovecha los Pirineos a 2-3 horas. [doc]",
     "week_rhythm": "Lunes a viernes 8:30-12:30 y 14:00-15:15 en clase; tarde para equipo de casos y clubs; noche para preparar los 2-3 casos del día siguiente. [doc] Career Forums en octubre y febrero, treks de carrera internacionales. [doc] Fines de semana: playa, Collserola, vela (hay club de vela), viajes cortos en Europa. [doc]",
+    "connectivity": "[inferido] El Prat es la base de Vueling y uno de los aeropuertos con más rutas low-cost de Europa, con directo a Ciudad de México de ~12 h y conexión fácil al resto de Latinoamérica vía Madrid. Se llega en metro L9 Sud o en Aerobús desde el centro en ~30-35 min. Por tierra, Sants pone el AVE a Madrid en 2 h 30 y un TGV directo a París. Girona, a una hora, es base de Ryanair para lo aún más barato. Traducción práctica: desde Barcelona, un fin de semana en Europa cuesta poco y se decide el jueves.",
+    "day_trips": [
+      {
+        "place": "Collserola",
+        "time": "a la espalda del campus, 20-30 min",
+        "what": "Sierra con senderos y miradores sobre la ciudad; correr o caminar ahí es rutina de estudiante, no plan turístico. [doc/inferido]"
+      },
+      {
+        "place": "Sitges",
+        "time": "~40 min en Rodalies",
+        "what": "Playa, casco antiguo y ambiente; la salida de domingo más fácil sin coche. [inferido]"
+      },
+      {
+        "place": "Montserrat",
+        "time": "~1 h en tren + cremallera",
+        "what": "Monasterio y montaña dentada; medio día completo. [inferido]"
+      },
+      {
+        "place": "Girona o Tarragona",
+        "time": "35-40 min en AVE",
+        "what": "Casco medieval y ruinas romanas respectivamente; ida y vuelta cómoda. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Costa Brava (Cadaqués, Calella de Palafrugell)",
+        "how": "1 h 30 - 2 h en coche",
+        "what": "Calas y pueblos de pescadores; el fin de semana de septiembre de toda la cohorte. [inferido]"
+      },
+      {
+        "place": "Pirineos y Andorra (esquí)",
+        "how": "2 h - 3 h en coche; algunas estaciones con tren desde Barcelona",
+        "what": "Destino natural del SKIESE y de los fines de semana de invierno. [inferido]"
+      },
+      {
+        "place": "Mallorca o Ibiza",
+        "how": "vuelo de ~45 min, muy barato fuera de temporada",
+        "what": "Isla en fin de semana por el precio de una cena. [inferido]"
+      },
+      {
+        "place": "Sur de Francia, Milán, Roma",
+        "how": "vuelo de 1 h - 2 h, o coche a Marsella en ~5 h",
+        "what": "Mediterráneo entero al alcance; una de las mejores bases de viaje de la lista. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El circuito organizado incluye SKIESE (el viaje de esquí de la escuela), la Communications Week, la conferencia Doing Good & Doing Well, la Roland Berger International Case Competition y las celebraciones de los clubes regionales. El blog oficial de estudiantes documenta además vela en el puerto, deporte y actividades con el Partners Club, que integra explícitamente a las parejas. Con 15 o 19 meses de programa hay tiempo para un verano de prácticas y para un intercambio, algo que las escuelas de un año no permiten.",
+    "plans_underground": "[doc] Lo que hay que saber antes de aterrizar es que Barcelona está en plena crisis de vivienda y que el visitante extranjero con presupuesto es parte del conflicto. Los datos de 2026: habitación en piso compartido entre €400 y €750, estudios de €800 a €1,200+, y una tasa de vivienda vacía de 1-2% que baja del 1% justo en Eixample y Gràcia, dos de los barrios donde IESE dice que vive su gente; la renta subió ~20% desde 2022 y ~68% en la década. En 2025 hubo protestas contra el turismo masivo y el ayuntamiento planea acabar con el alquiler turístico en 2028. Y la geografía interna pesa: el campus está en Pedralbes, la parte alta y acomodada, a 20-30 minutos de donde ocurre la vida de la ciudad. Y un consejo de alumna que aquí no aplica: no cuentes con Duolingo para el español. Para Yutlanih ese problema no existe, y es ventaja frente a casi toda la cohorte.",
     "traditions": [
       {"name": "SKIESE", "what": "Viaje de esquí de toda la escuela; los alumnos de la Class of 2027 lo citan en P&Q como evento insignia. [doc]"},
       {"name": "Communications Week", "what": "Bootcamp intensivo de comunicación en el primer año. [doc]"},
@@ -196,6 +243,10 @@
     "https://www.youtube.com/@IESE",
     "https://www.youtube.com/watch?v=KJl80NUsiP0",
     "https://www.youtube.com/watch?v=NkN4M6C1a8M",
-    "https://monocle.com/business/iese-business-school-barcelona-interiors/"
+    "https://monocle.com/business/iese-business-school-barcelona-interiors/",
+    "https://investropa.com/blogs/news/barcelona-rents",
+    "https://www.uniplaces.com/city-explorer/cost-of-living-in-barcelona-2026/",
+    "https://en.wikipedia.org/wiki/2024%E2%80%932025_anti-tourism_protests_in_Spain",
+    "https://blog.iese.edu/mba/dear-incoming-class-of-2019/"
   ]
 }

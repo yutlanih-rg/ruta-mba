@@ -59,6 +59,53 @@
     "cost_feel": "[doc] Caro en matrícula, moderado en vida. Colegiatura y cuotas 2025-26: $92,820; presupuesto anual oficial 2025-26: $132,404 (incluye $39,584 de gastos de vida). Para 2026-27 la página de tuition indica cifras actualizadas [pendiente confirmar]. Dos años ≈ $265k+ antes de viajes, treks y Leadership Ventures (que se pagan aparte). Filadelfia ayuda: renta en Rittenhouse es claramente menor que Manhattan o Palo Alto [inferido].",
     "weather": "[inferido] Cuatro estaciones marcadas: inviernos fríos con nieve ocasional (enero ~0 °C), veranos húmedos y calurosos, otoño agradable. Sin fuente oficial en las páginas visitadas [pendiente].",
     "week_rhythm": "[doc] Lunes-jueves clases (core en cohort), jueves tarde Pub en el 23rd Street Armory (Center City), viernes sin clase → recruiting, treks, viajes, conferencias. Primer año: learning team + coaching 360 + clubes; otoño pesado por reclutamiento de consultoría/banca; enero-febrero entrevistas; verano internship. Segundo año: electivos, GMC/GIP, posible semestre en SF.",
+    "connectivity": "[doc/inferido] La fuerza de Filadelfia no es su aeropuerto sino el tren: desde 30th Street Station, a un paso del campus, Amtrak llega a Nueva York en 70 minutos y a Washington en 105, y la escuela lo presenta así a los admitidos. PHL es hub de American Airlines, con buena red doméstica y transatlánticos; para México lo habitual es conectar en Miami, Charlotte o Dallas [pendiente] verificar directos vigentes a CDMX. Al aeropuerto se llega en la línea SEPTA Airport desde Center City en ~25 min. No hace falta coche: \"Full-time Penn students can save 10% on SEPTA fares with the Semester Pass\".",
+    "day_trips": [
+      {
+        "place": "Nueva York",
+        "time": "70 min en Acela / ~2 h en tren regional",
+        "what": "Se hace ida y vuelta el mismo día sin drama: entrevistas, museos, amigos de CBS. [doc]"
+      },
+      {
+        "place": "Washington D.C.",
+        "time": "105 min en Amtrak",
+        "what": "Museos gratuitos del Smithsonian y política; el otro extremo del corredor. [doc]"
+      },
+      {
+        "place": "Wissahickon Valley Park",
+        "time": "~30 min en coche o SEPTA dentro de la propia ciudad",
+        "what": "Bosque y senderos junto al arroyo dentro de los límites de Filadelfia; el escape verde sin salir. [inferido]"
+      },
+      {
+        "place": "Lancaster / Amish Country",
+        "time": "~1 h 30 en coche",
+        "what": "Campo, mercados y granjas; el contraste rural más cercano. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Boston",
+        "how": "~1 h 30 en avión o 5 h 30 en Amtrak",
+        "what": "Fin de semana con la gente de HBS/Sloan; el tren directo existe pero es largo. [inferido]"
+      },
+      {
+        "place": "Costa de Jersey y Atlantic City",
+        "how": "1 h - 1 h 30 en coche",
+        "what": "Playa de verano; requiere coche o ir con alguien. [inferido]"
+      },
+      {
+        "place": "Poconos o Vermont (esquí)",
+        "how": "2 h y 6 h en coche respectivamente",
+        "what": "Los Poconos para un fin de semana rápido; Nueva Inglaterra si se organiza un ski trek. [inferido]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "vuelo con una escala (Miami, Charlotte, Dallas) de ~7-8 h puerta a puerta",
+        "what": "Peor que desde Chicago o Nueva York: ir a casa un fin de semana corto es incómodo. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El circuito oficial es denso: Pub de los jueves en el 23rd Street Armory de Center City, Walnut Walk, Cluster Olympics, Red & Blue, Wharton Follies, Fight Night, y sobre todo los treks —ski trek de invierno en los Alpes o Japón, treks de país (Colombia, Israel, Japón)— más las Leadership Ventures, expediciones de 6 a 10 días a lugares como la Antártida o Patagonia organizadas por el McNulty Leadership Program. En segundo año se suman el Global Modular Course y el semestre en San Francisco.",
+    "plans_underground": "[doc] Dos cosas que el folleto no pone juntas. Primera: las experiencias firma se pagan aparte, y la propia Wharton lo admite al describir su programa de becas de Leadership Ventures como un esfuerzo por \"break down financial barriers\" con subsidios del Behrman Scholarship Program para cubrir las cuotas de viaje; si no aplicas a esas becas, la expedición sale de tu bolsillo, encima del presupuesto oficial de ~$132k al año. Segunda: la geografía social. Cerca del 90% vive en Center City/Rittenhouse y el Pub semanal es allí, no en el campus, así que University City se convierte en el lugar al que vas a clase y del que te vas. Vivir en Filadelfia como filadelfiano —Fitler Square, Graduate Hospital, el mercado, el Schuylkill— es una decisión que hay que tomar a propósito. [pendiente] testimonios directos sobre seguridad y gasto social.",
     "traditions": [
       {"name": "MBA Pub (jueves)", "what": "Desde 2013 en el 23rd Street Armory; 'equal parts social mixer and study break', con clubs presentando y comida/bebida. Una de las tradiciones más viejas del programa (Wharton Magazine)."},
       {"name": "Wharton Follies", "what": "Musical de comedia escrito y actuado por estudiantes que se burla de la vida MBA; una de las tradiciones más longevas."},
@@ -224,6 +271,8 @@
     "https://knowledge.wharton.upenn.edu/podcasts/",
     "https://www.youtube.com/channel/UChLkb4pcDZKhHkCkmALTwYA",
     "https://www.youvisit.com/tour/wharton",
-    "https://mba.wharton.upenn.edu/visits/"
+    "https://mba.wharton.upenn.edu/visits/",
+    "https://mba-inside.wharton.upenn.edu/class-of-2028/moving-to-philadelphia/",
+    "https://leadership.wharton.upenn.edu/leadership-ventures-2/"
   ]
 }

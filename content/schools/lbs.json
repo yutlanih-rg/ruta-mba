@@ -53,6 +53,53 @@
     "cost_feel": "Caro por los dos lados: tuition £123,950 (igual para internacionales) y Londres encima. Los números duros van en Finanzas; la sensación es que un MBA de 21 meses en Londres cuesta claramente más que uno equivalente en Europa continental y parecido a uno americano de dos años [inferido].",
     "weather": "Templado, gris y húmedo gran parte del año; inviernos cortos de luz. No lo describe la escuela; [inferido] de conocimiento general, sin fuente.",
     "week_rhythm": "Primer término intenso: \"orientation marathons, club fairs, career panels, and social events coming at you nonstop\" [doc, MBA Crystal Ball]. Clases presenciales más ~2.5h de estudio por hora de clase, study group casi diario el primer año. Sundowners cada dos semanas (jueves, Front Lawn, 800+ personas), treks de fin de semana y, en el segundo año, un calendario que tú armas con block weeks, exchange o internship [doc].",
+    "connectivity": "[inferido] Es la mejor base de viaje de toda la lista. Cinco aeropuertos: Heathrow (directo a Ciudad de México, ~11-12 h), Gatwick, City, y sobre todo Stansted y Luton, que son las bases de Ryanair y easyJet y la razón por la que un fin de semana en Europa puede costar menos que una cena en Londres. El campus está junto a Baker Street y a la estación de Marylebone, con Paddington y el Heathrow Express a un par de paradas, y St Pancras para el Eurostar: París en 2 h 20, Bruselas en 2 h. No hace falta coche ni pensarlo.",
+    "day_trips": [
+      {
+        "place": "Oxford",
+        "time": "~1 h en Chiltern Railways desde Marylebone, la estación de al lado del campus",
+        "what": "Colleges, pubs y museos; ida y vuelta cómoda en el día, y sirve para conocer Saïd por dentro. [inferido]"
+      },
+      {
+        "place": "Cambridge",
+        "time": "~50 min en tren desde King's Cross",
+        "what": "Punting por el Cam y los colleges; el otro punto de comparación con Judge. [inferido]"
+      },
+      {
+        "place": "Brighton",
+        "time": "~1 h en tren desde Victoria",
+        "what": "Mar, muelle y ambiente distinto al de Londres; el escape de verano estándar. [inferido]"
+      },
+      {
+        "place": "Cotswolds o Bath",
+        "time": "1 h 30 en tren a Bath; los Cotswolds requieren coche o tour",
+        "what": "Campo inglés y termas romanas; plan de sábado completo. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "París",
+        "how": "2 h 20 en Eurostar desde St Pancras",
+        "what": "Fin de semana sin avión; también es donde se juega el MBAT en HEC. [doc/inferido]"
+      },
+      {
+        "place": "Barcelona, Lisboa, Milán, Ámsterdam",
+        "how": "vuelo de 2-2 h 30 con low-cost desde Stansted, Luton o Gatwick",
+        "what": "El argumento real de estudiar en Londres: Europa entera a precio de taxi si reservas con tiempo. [inferido]"
+      },
+      {
+        "place": "Edimburgo y las Highlands",
+        "how": "1 h 20 en avión o 4 h 30 en tren",
+        "what": "Escocia en fin de semana largo; caro en tren, barato en avión. [inferido]"
+      },
+      {
+        "place": "Marrakech",
+        "how": "vuelo de ~3 h 30, frecuente y barato",
+        "what": "El salto a África del Norte que muchos hacen en un puente. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El circuito de LBS es de los más marcados: Sundowners los jueves en el campus, Tattoo (el espectáculo anual de las comunidades nacionales), Summer Ball y Graduation Ball, el DisOrientation Trek al inicio, el MBAT en HEC París y el Santa Pub Crawl en diciembre. Encima va la capa de treks de club —Japón, África, Latinoamérica, esquí— que en LBS no son un extra sino parte de la identidad del programa, y los Global Experiences del currículo, que se eligen por destino.",
+    "plans_underground": "[doc] La letra chica está en la propia página de fees: la matrícula del MBA 2026 es de £123,950, hay £400 adicionales de Student Association Fee, y —la frase clave— \"fees are exclusive of any programme related travel expenses\", con Global Experiences cuyo costo cambia según el destino que elijas. Fuentes secundarias sitúan cada Global Experience entre £1,000 y £3,000, y en LBS casi nadie hace solo uno: los treks son el tejido social del programa. Súmale Londres: la propia escuela recomienda empezar a buscar piso con dos meses de anticipación y advierte que algunos caseros piden varios meses de depósito por adelantado, y que Marylebone —lo más cómodo— es lo más caro. La versión honesta es que aquí el gasto social no es opcional, es el programa. [pendiente] testimonios de estudiantes con cifras propias.",
     "traditions": [
       {"name": "Tattoo", "what": "Festival multicultural anual organizado por estudiantes: 1,150+ asistentes, 40+ clubs culturales, puestos de comida por país, Battle of the Bands, silent disco, proyecciones sobre el edificio Sussex [doc, P&Q 2025]."},
       {"name": "Sundowners", "what": "Fiesta temática quincenal en el Front Lawn con la Student Association y los clubs; hasta 800+ asistentes [doc]."},
@@ -195,6 +242,7 @@
     "https://poetsandquants.com/2025/02/11/job-offers-accepts-salary-average-all-fell-for-london-business-schools-mbas-in-2024/",
     "https://www.gmac.com/resources/learners/business-programs/explore-programs/lbs-mba-class-profile",
     "https://www.gmac.com/resources/learners/business-careers/career-planning/mckinsey-bain-lbs-mba/",
-    "https://www.mbacrystalball.com/blog/2025/05/19/london-business-school-mba-student-life/"
+    "https://www.mbacrystalball.com/blog/2025/05/19/london-business-school-mba-student-life/",
+    "https://www.mim-essay.com/lbs-mba-fees"
   ]
 }

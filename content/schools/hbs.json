@@ -55,6 +55,53 @@
     "cost_feel": "Caro. El presupuesto oficial 2026-27 para soltero es $130,318 al año (colegiatura $84,760 + seguro médico $4,954 + housing $18,600 + comida $9,400 + otros), con pareja $159,592, con un hijo $179,402 [doc]. Dos años: $273,524 soltero, $337,922 casado, antes de becas. La mitad recibe beca por necesidad, promedio ~$100k en dos años, 10% colegiatura completa [doc]. Las cifras duras viven en Finanzas.",
     "weather": "Cuatro estaciones marcadas: otoño espectacular (sept-oct), invierno de diciembre a marzo con nieve y temperaturas bajo cero, primavera tardía, verano húmedo. Llevar abrigo serio [doc, Harbus].",
     "week_rhythm": "Ejemplo oficial (Ben Hsieh, MBA 2025): levantarse 6:30, bici al campus 9:00, dos clases de 80 min (9:30-12:30), comida con amigos, sesión de carrera 14:00, leer casos del día siguiente en el i-Lab a las 16:00, cena y llamada con pareja a las 18:00, tenis a las 20:00 [doc]. Traducido: 2-3 casos por noche, discussion group antes de clase, clases en bloque de mañana, tardes para clubs, reclutamiento y preparación. Intenso en RC, más controlable en EC.",
+    "connectivity": "[inferido] Boston Logan (BOS) está pegado a la ciudad —de los aeropuertos grandes de EE. UU. es de los más rápidos de alcanzar, ~20-30 min desde Allston en coche, o metro Red Line + Silver Line— y concentra base de JetBlue y Delta con mucho vuelo transatlántico directo, lo que abarata Europa. Hacia México lo normal es una escala en Atlanta, Houston o Dallas [pendiente] confirmar directos vigentes a CDMX. Por tierra, South Station y Back Bay dan Amtrak a Nueva York en 3 h 30-4 h y autobuses baratos cada hora. Salir de Boston es fácil; el problema es el invierno, no la logística.",
+    "day_trips": [
+      {
+        "place": "Salem y la North Shore",
+        "time": "~40 min en Commuter Rail desde North Station",
+        "what": "Pueblo costero, museo Peabody Essex y el circuito de brujas en octubre; se hace sin coche. [inferido]"
+      },
+      {
+        "place": "Portsmouth (New Hampshire) o Portland (Maine)",
+        "time": "1 h 30 - 2 h en coche o autobús",
+        "what": "Costa de Nueva Inglaterra, marisco y cervecerías; el clásico de septiembre y de octubre con el follaje. [inferido]"
+      },
+      {
+        "place": "Cape Cod",
+        "time": "~2 h en coche (más si hay tráfico de verano)",
+        "what": "Playa y dunas; requiere coche o ir con alguien que lo tenga. [inferido]"
+      },
+      {
+        "place": "Providence y Newport (Rhode Island)",
+        "time": "~1 h en coche / 1 h 10 en tren a Providence",
+        "what": "Mansiones sobre el mar en Newport —el mismo escenario del Newport Ball de HBS— y comida en Providence. [doc/inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Nueva York",
+        "how": "3 h 30-4 h en Amtrak, ~1 h 15 en avión, o autobús barato",
+        "what": "El fin de semana por defecto: amigos de CBS/NYU, entrevistas, conciertos. [inferido]"
+      },
+      {
+        "place": "Vermont y New Hampshire (esquí)",
+        "how": "2-3 h en coche, normalmente rentando entre varios",
+        "what": "Los ski trips de sección y de clubes en invierno. [inferido]"
+      },
+      {
+        "place": "Montreal",
+        "how": "~1 h 30 en avión o ~5 h en coche",
+        "what": "Escapada internacional barata, francófona, muy usada en invierno. [inferido]"
+      },
+      {
+        "place": "Islandia o Dublín",
+        "how": "vuelo directo de 5-6 h desde Logan, a menudo barato",
+        "what": "Boston tiene una densidad de transatlánticos que hace realista un fin de semana largo en Europa. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El calendario está estructurado por la sección: section retreat al inicio del RC, Section Olympics, elecciones de sección, Holidazzle y la gala RC/EC en el año, más el Newport Ball y el Priscilla Ball. Encima va la capa de clubes: conferencias (entre ellas la HBS-MIT LatAm Conference), treks profesionales por industria y ciudad, y los viajes internacionales organizados por estudiantes. Es un circuito denso y con calendario cerrado: casi todo lo importante socialmente está agendado desde el primer mes y se paga por adelantado.",
+    "plans_underground": "[doc] El periódico estudiantil, The Harbus, publicó el desglose que no aparece en el folleto: $300 al año de cuota de la Student Association, ~$250 más en entradas a eventos grandes como Holidazzle y la gala RC/EC, hasta $350 de cuota de sección en primer año —entre $550 y $900 anuales solo en cuotas— y por encima \"thousands in costs to pay for annual club memberships, conferences, and professional treks\". El punto clave es cómo se sienten: técnicamente opcionales, pero \"the social pressure and desire to fully participate in the HBS experience make them feel mandatory for most students\", y llegan fragmentados y con poco aviso, lo que impide planear el mes. El propio artículo señala que esto pesa distinto según el origen socioeconómico. Para alguien que financia el MBA con crédito o con FIDERH, es la línea de presupuesto que nadie menciona en el open house.",
     "traditions": [
       {"name": "Section Olympics", "what": "Más de 20 años: durante START week las secciones compiten en tug-of-war, carreras de costales, dizzy bat; lo organizan los EC para los nuevos [doc]."},
       {"name": "Section Elections", "what": "Cada sección elige ~20 cargos (presidente, tesorero, social chair, senador) en otoño [doc]."},
@@ -198,6 +245,8 @@
     "https://www.harbus.org/post/how-to-dress-for-a-boston-winter-1",
     "https://gmatclub.com/blog/harvard-business-school-an-insiders-guide/",
     "https://www.hbs.edu/news/releases/Pages/cold-call-launch.aspx",
-    "https://podcasts.apple.com/us/podcast/cold-call/id1156646189"
+    "https://podcasts.apple.com/us/podcast/cold-call/id1156646189",
+    "https://www.harbus.org/post/rethinking-the-cost-of-student-life-at-hbs",
+    "https://www.harbus.org/"
   ]
 }

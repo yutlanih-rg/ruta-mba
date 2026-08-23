@@ -57,6 +57,53 @@
     "cost_feel": "[doc] Presupuesto oficial para los 10 meses: €30,000 en Fontainebleau (alojamiento €11,000, comida €6,000, transporte €750) y €32,000 en Singapur (alojamiento €16,000, comida €6,700). Una persona sola. Con pareja, y con viajes (national weeks, treks, el cambio de campus), sube. Colegiatura €109,860 (enero 2027). Total realista con pareja y viajes: bastante por encima de €150k. [inferido] Caro para un año, aunque el costo total de dos años en EE. UU. es mayor.",
     "weather": "[inferido] Fontainebleau: clima continental francés, inviernos grises y fríos (la entrada de enero empieza en pleno invierno), primavera y verano agradables para el bosque. Singapur: calor y humedad constantes todo el año, lluvias tropicales. [pendiente] Fuente climática formal no consultada.",
     "week_rhythm": "[doc] Periodos de ocho semanas con exámenes al final de cada uno; en P1-P2 seis cursos core simultáneos más el Career Development Programme (cursos de CV, networking y targeting) desde el primer periodo. [inferido] Clases de mañana y tarde, casos y grupos de estudio por la tarde-noche, fiestas de jueves y 'national weeks' intercaladas. El ritmo es de semestre comprimido: no hay semana vacía.",
+    "connectivity": "[doc/inferido] Fontainebleau-Avon está a ~40 min en tren de la Gare de Lyon, y de ahí París entera. Los aeropuertos, en cambio, no están cerca: Orly queda a ~1 h 15 y Charles de Gaulle a 1 h 30-2 h con transbordo en París, así que cada vuelo empieza con un viaje. No hay base de low-cost próxima (Beauvais está al otro lado de la región). Muchos estudiantes rentan coche para el año —hay incluso un servicio montado por alumni— y quien vive lejos del centro lo necesita. En Singapur el panorama se invierte: Changi es de los mejores hubs del mundo y Asia entera queda a tiro. [pendiente] tarifas y tiempos exactos con fuente oficial.",
+    "day_trips": [
+      {
+        "place": "El bosque de Fontainebleau",
+        "time": "a pie o en bici desde el pueblo",
+        "what": "Uno de los sitios de boulder más famosos del mundo, además de senderos; está literalmente en la puerta y es gratis. [inferido]"
+      },
+      {
+        "place": "París",
+        "time": "~40 min en tren a Gare de Lyon",
+        "what": "Se hace ida y vuelta en la noche; museos, cenas y entrevistas. [doc]"
+      },
+      {
+        "place": "Vaux-le-Vicomte y Barbizon",
+        "time": "20-30 min en coche",
+        "what": "El castillo que inspiró Versalles y el pueblo de los pintores; plan de domingo con coche. [inferido]"
+      },
+      {
+        "place": "Provins",
+        "time": "~1 h en coche o tren",
+        "what": "Ciudad medieval amurallada, patrimonio UNESCO; escapada tranquila poco turística para extranjeros. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Alpes franceses (Chamonix, Tignes)",
+        "how": "TGV desde París, 4-5 h, o coche compartido",
+        "what": "El ski trip de invierno, plan clásico de la cohorte europea. [inferido]"
+      },
+      {
+        "place": "Londres",
+        "how": "tren a París + Eurostar, ~3 h 30 puerta a puerta",
+        "what": "Fin de semana con la gente de LBS y entrevistas en la City. [inferido]"
+      },
+      {
+        "place": "Barcelona, Roma, Lisboa",
+        "how": "vuelo de 2 h desde Orly o CDG, precedido de 1-2 h para llegar al aeropuerto",
+        "what": "Europa está cerca en avión pero lejos en logística: hay que contar el trayecto previo. [inferido]"
+      },
+      {
+        "place": "Normandía o el Loira",
+        "how": "2-3 h en coche",
+        "what": "Fin de semana en coche rentado; una de las ventajas de tener auto ese año. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] La vida organizada de INSEAD es intensa y muy identitaria: las National Weeks, en las que cada nacionalidad monta su semana cultural, el Dash Day, el Welcome Weekend y la Launch Week, la Robin Hood Campaign, la MBA Regatta y el MBA Golf Challenge. A eso se suman el viaje de esquí y los treks de club. Como el programa dura diez meses y se divide en periodos de ocho semanas, todo está comprimido: los eventos se encadenan sin semanas muertas.",
+    "plans_underground": "[doc] Lo que no se ve en la web es que Fontainebleau es un pueblo con un mercado de renta creado alrededor de INSEAD: hay agencias y coliving dedicados exclusivamente a estudiantes de la escuela, y las guías de alojamiento sitúan la renta entre unos €450 al mes si vives a 15-30 minutos en coche y €1,000-1,300 si quieres estar a pie del campus. Traducción: ahorrar en renta significa comprar o rentar coche, y el coche pasa a ser parte del presupuesto. Las guías estiman entre €20,000 y €30,000 de gastos de vida por el programa, ~€10,000 solo de alojamiento. Y como no hay ciudad, la vida social ocurre en las casas compartidas: quién vive contigo importa más que en cualquier otra escuela de esta lista. Si viene la pareja, sube bastante el presupuesto y hay que pensar cómo llena su año en un pueblo. [pendiente] verificar rangos de renta con fuente oficial de la escuela.",
     "traditions": [
       {"name": "National Weeks (Cultural Festivals)", "what": "Cada semana un grupo de estudiantes presenta su país con comida, música y fiestas; la más visible de las tradiciones."},
       {"name": "Dash Day", "what": "Toda la clase va disfrazada a un día normal de clases; tradición de décadas."},
@@ -176,6 +223,8 @@
     "https://www.clearadmit.com/mba-application-deadlines/insead-mba-deadlines/",
     "https://www.clearadmit.com/mba-admissions-essay-topics-analyses/insead-mba-essay-topic-analysis/",
     "https://poetsandquants.com/2026/01/27/insead-mbas-scatter-across-the-globe-as-hiring-stabilizes-pay-rebounds-after-2024-shock/",
-    "https://poetsandquants.com/2025/12/14/poetsquants-2025-2026-international-mba-ranking/"
+    "https://poetsandquants.com/2025/12/14/poetsquants-2025-2026-international-mba-ranking/",
+    "https://www.mbaandbeyond.com/mba-insider/insead-mba-fees",
+    "https://fontyhousing.com/student-accommodation-fontainebleau/"
   ]
 }

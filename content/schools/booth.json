@@ -57,6 +57,53 @@
     "cost_feel": "[doc] Costo de asistencia oficial 2026-27: $132,449 por nueve meses (colegiatura $89,976 + $26,010 de vivienda y comida, etc.). En sensación: rentas del Loop altas pero por debajo de NYC/SF; los edificios 'Booth' concentran la vida social, lo que sube el gasto de salidas (TNDC, LPF, treks). [pendiente] rentas concretas por edificio.",
     "weather": "[inferido] Inviernos largos, viento y nieve de diciembre a marzo; otoño y fin de primavera agradables; verano caluroso junto al lago. Los videos 'day in the life' del invierno lo muestran sin filtro.",
     "week_rhythm": "[doc/inferido] Clases por trimestre, concentradas en pocos días a la semana según lo que elijas; jueves TNDC (Thursday Night Drinking Club, extraoficial, cientos de personas cada semana incluso en finales), viernes LPF (Liquidity Preference Function) en el Winter Garden con comida y bebida patrocinada por un club. Recruiting de consultoría domina el otoño del primer año.",
+    "connectivity": "[inferido] Chicago es de los mejores puntos de salida de Estados Unidos: O'Hare (ORD) es hub simultáneo de United y American, con vuelo directo a Ciudad de México de ~4 h 30 (Aeroméxico, United, Volaris), y Midway (MDW) es hub de Southwest para lo barato dentro del país. Desde el Loop —donde vive ~75% de la clase— la Blue Line llega a O'Hare y la Orange Line a Midway sin transbordo, en metro y por unos dólares: no hace falta coche ni Uber caro para volar. Union Station suma Amtrak hacia Milwaukee y Michigan. [pendiente] tarifas y frecuencias con fuente.",
+    "day_trips": [
+      {
+        "place": "Indiana Dunes National Park",
+        "time": "~1 h en la South Shore Line desde Millennium Station (la misma estación del Metra a Harper) o en coche",
+        "what": "Dunas y playa sobre el lago Michigan; el escape de naturaleza más cercano sin coche. [inferido]"
+      },
+      {
+        "place": "Milwaukee",
+        "time": "~1 h 30 en Amtrak Hiawatha desde Union Station",
+        "what": "Cervecerías, Milwaukee Art Museum y lago; salida clásica de sábado. [inferido]"
+      },
+      {
+        "place": "Starved Rock State Park (Illinois)",
+        "time": "~1 h 45 en coche",
+        "what": "Cañones y cascadas; requiere rentar coche o ir con alguien que tenga. [inferido]"
+      },
+      {
+        "place": "Los museos de la propia ciudad",
+        "time": "20-30 min en tren desde el Loop",
+        "what": "Art Institute, Field Museum, MSI: entrada gratis o con descuento presentando la credencial de UChicago, un beneficio que el periódico estudiantil recomienda explotar. [doc]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Nueva York o Washington",
+        "how": "vuelo de ~2 h desde ORD o MDW, decenas de frecuencias diarias",
+        "what": "Fin de semana de entrevistas, amigos de otras escuelas o simple escape urbano. [inferido]"
+      },
+      {
+        "place": "Denver y las Rockies",
+        "how": "vuelo de ~2 h 30",
+        "what": "Base del Ski Trip que organiza la escuela y del esquí por libre en invierno. [doc/inferido]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "vuelo directo de ~4 h 30 desde O'Hare",
+        "what": "Para él, el dato práctico: se puede ir a casa en un fin de semana largo sin escalas. [inferido]"
+      },
+      {
+        "place": "Nueva Orleans o Nashville",
+        "how": "vuelo de ~2 h, barato con Southwest desde Midway",
+        "what": "Los fines de semana temáticos que arma la gente cuando no hay trek. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El circuito oficial está muy marcado: Random Walk antes de empezar; TNDC los jueves y LPF los viernes; Colombia Trek en el primer año con más de 500 estudiantes y parejas (Medellín, Bogotá, Cartagena, Islas del Rosario); Japan Trek en spring break del segundo año; Ski Trip; parques nacionales con BOLD en Thanksgiving; Winter Gala con más de 1,000 asistentes; Battle of the Bands contra Kellogg con 1,400 personas; Running of the Bulls; Booth Follies; Diwali Cruise; LATAM BBQ en Promontory Point. El periódico estudiantil aconseja no intentar ir a todo: \"No need to fret if you can't make it to Colombia!\"",
+    "plans_underground": "[doc] La versión honesta la escribió el propio periódico de Booth en su sección de humor: se vive en unos quince edificios del Loop y eso define tu vida social más que la escuela. MPP es \"an adult dormitory\" donde te topas a la clase entera en el elevador; en MILA el lujo dura hasta que sales a la calle; Shoreham & Tides está tan mal comunicado que \"friends of tenants know to never make this the first Uber stop\"; el South Loop es \"definitively neither here nor there\". La punchline es la que importa: solo los que viven en West Loop o River North \"get to experience Chicago as a city\" en vez de en la burbuja estudiantil. Súmale que ~90% no vive en Hyde Park: el barrio del campus se cruza en tren y ya. [pendiente] cifras de cuánto se gasta de más en el circuito social.",
     "traditions": [
       {"name": "LPF (Liquidity Preference Function)", "what": "Viernes por la tarde, Winter Garden, estudiantes + profesores + staff."},
       {"name": "TNDC", "what": "Jueves, un bar entero reservado; el club no oficial más popular."},
@@ -188,6 +235,7 @@
     "https://www.clearadmit.com/mba-application-deadlines/chicago-booth-mba-deadlines/",
     "https://poetsandquants.com/2025/12/24/booths-class-of-2025-faces-lower-total-pay-as-elite-mba-hiring-remains-uneven/",
     "https://poetsandquants.com/2025/07/02/chicago-booth-joins-the-movement-launches-new-mba-concentration-in-applied-ai/",
-    "https://gmatclub.com/reviews/comments/booth-chicago-mba-program-345352308"
+    "https://gmatclub.com/reviews/comments/booth-chicago-mba-program-345352308",
+    "https://www.chibus.com/humor/2025/5/27/booth-digs"
   ]
 }

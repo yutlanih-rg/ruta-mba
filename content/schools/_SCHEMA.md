@@ -53,6 +53,12 @@ Ritmo: lento, largo, una idea por capítulo, con aire e imágenes grandes. Conte
   "ai": { "verdict": "…", "centers": [ {"name": "…", "what": "…", "url": null} ], "courses": "…",
           "faculty": [ {"name": "…", "why": "…", "url": null} ], "clubs": [ {"name": "…", "url": null} ], "notes": "…" },
   "life": { "campus": "…", "city": "…", "housing": "…", "cost_feel": "…", "weather": "…", "week_rhythm": "…",
+            "connectivity": "…", // qué tan conectada está la ciudad: aeropuerto (hub, low-cost), trenes, qué tan fácil es salir
+            "day_trips": [ {"place": "…", "time": "…", "what": "…"} ],      // escapes de unas horas, ida y vuelta el mismo día
+            "farther_trips": [ {"place": "…", "how": "…", "what": "…"} ],   // fin de semana: vuelo/tren corto, no tan cerca pero se puede
+            "plans_typical": "…",     // lo organizado: lo que promueve la escuela/los clubs, el circuito obvio
+            "plans_underground": "…", // lo real y no tan bonito: Reddit/Blind/blogs de estudiantes, quejas de presupuesto,
+                                       // lugares de locales (no turísticos), lo que no sale en el marketing de la escuela
             "traditions": [ {"name": "…", "what": "…"} ], "partners": "…" },
   "students": { "profile": { "class_size": null, "intl_pct": null, "women_pct": null, "avg_age": null,
                               "avg_work_years": null, "avg_gmat": null, "countries": null, "source_url": null, "year": null },

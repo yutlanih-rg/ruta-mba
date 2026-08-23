@@ -54,6 +54,53 @@
     "cost_feel": "[doc] La escuela presupuesta £17,100-£24,420 de vida y materiales para el año (£1,405-£2,105 al mes según admitStreet), además de £88,800 de colegiatura 2026-27: total ~£100-107k. Oxford es cara para el tamaño que tiene (renta comparable a Londres periférico), pero el año único reduce el costo total frente a un programa de dos años en EE. UU.",
     "weather": "[inferido] Clima británico: otoño e invierno grises, lluviosos y oscuros (anochece a las 16:00 en diciembre), temperaturas rara vez bajo cero; primavera y Trinity term con jardines y remo en el Cherwell y el Támesis.",
     "week_rhythm": "[doc] Según el 'día en la vida' de P&Q: mañana de clase de tres horas, tarde con otra sesión y una conferencia, una hora de biblioteca, evento de reclutamiento (Google) con recepción, y conversaciones hasta tarde sobre debates del Union. Con 18 cursos en tres trimestres, los trimestres son intensos y las vacaciones entre ellos son cuando se viaja (treks) o se hace GOTO.",
+    "connectivity": "[inferido] Oxford no tiene aeropuerto, pero sí autocares directos y frecuentes a Heathrow (~1 h 20-1 h 30) y a Gatwick (~2 h), que operan de madrugada y hacen innecesario pasar por Londres para volar. A Londres hay dos trenes —Paddington y Marylebone, ~1 h— y el Oxford Tube, autocar que circula prácticamente las 24 horas y es más barato. Stansted y Luton, las bases de las low-cost, quedan incómodas: hay que cruzar o rodear Londres. Resumen honesto: para vuelos largos, Oxford está mejor conectada que Cambridge; para escapadas baratas con Ryanair, peor.",
+    "day_trips": [
+      {
+        "place": "Londres",
+        "time": "~1 h en tren o en el Oxford Tube (autocar casi 24 h)",
+        "what": "El mercado laboral real está allí; también museos y eventos de industria. [doc]"
+      },
+      {
+        "place": "Los Cotswolds y Blenheim Palace",
+        "time": "30-45 min en autobús o coche",
+        "what": "Pueblos de piedra y el palacio donde nació Churchill; el paseo de domingo del que vive Oxford. [inferido]"
+      },
+      {
+        "place": "Bath",
+        "time": "~1 h 30 en tren vía Didcot",
+        "what": "Termas romanas y arquitectura georgiana; ida y vuelta cómoda en el día. [inferido]"
+      },
+      {
+        "place": "Port Meadow y el río",
+        "time": "a pie desde Jericho, al lado de la escuela",
+        "what": "Pradera, caballos sueltos y pubs junto al agua; lo que hacen los locales, no los turistas. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "París o Bruselas",
+        "how": "tren a Londres + Eurostar, ~4 h puerta a puerta",
+        "what": "Fin de semana sin avión, con transbordo en St Pancras. [inferido]"
+      },
+      {
+        "place": "Europa continental vía Heathrow o Gatwick",
+        "how": "autocar directo + vuelo de 2-3 h",
+        "what": "Con el autocar directo al aeropuerto, salir el viernes por la noche es realista. [inferido]"
+      },
+      {
+        "place": "Edimburgo o el Lake District",
+        "how": "4-5 h en tren desde Londres, o vuelo desde Heathrow",
+        "what": "Naturaleza británica de verdad; se hace en fin de semana largo. [inferido]"
+      },
+      {
+        "place": "Ciudad de México",
+        "how": "autocar a Heathrow + vuelo directo de ~11-12 h",
+        "what": "Un solo transbordo y vuelo directo: mejor que desde Cambridge, pero sigue siendo viaje de día completo. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] Casi todo el calendario social viene del sistema de colleges, no de Saïd: matriculación en sub fusc, formal halls, bops de college, debates en la Oxford Union, remo y punting, y el boxeo Town vs Gown. La escuela añade sus treks de club y los electivos con salida a Londres, como 'Fintech in London'. Es un año corto y muy pautado por los tres terms de ocho semanas: lo que no se agenda dentro de esos bloques, no ocurre.",
+    "plans_underground": "[doc] Lo que nadie explica bien antes de aceptar es que la elección de college define tu año más que cualquier decisión de la escuela, y los propios admitidos lo discuten a ciegas en foros: comparan Pembroke, Green Templeton, Brasenose y Keble por si el alojamiento es decente (\"housing seems rather nice at Keble\"), por la distancia a Saïd y por si convivirás con gente que no sea del MBA — a Green Templeton, el más asociado al MBA, le critican la falta de contacto con otras disciplinas. El consejo que se repite entre ellos es el más útil: \"reach out to some students and hear their insights\" antes de elegir. Súmale que el alojamiento no está garantizado y que los barrios reales son Jericho (caro, al lado de la escuela) y Cowley Road (más vivo y barato, al otro extremo). [pendiente] cifras de renta y de cuotas de college.",
     "traditions": [
       {"name": "Matriculation en sub fusc", "what": "[doc] Ceremonia de ingreso a la Universidad en el Sheldonian Theatre con el traje académico formal."},
       {"name": "Formal hall", "what": "[doc] Cenas formales en el comedor del college, con oración en latín y velas; cada college tiene las suyas."},

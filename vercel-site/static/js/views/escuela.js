@@ -5,7 +5,8 @@ import { el, esc, fmtDate, dateMark, money, num, viaLabel, tzShort, days } from 
 
 const CHAPTERS = [
   ['fama', 'La fama'], ['programa', 'El programa'], ['ia', 'Inteligencia artificial'], ['vida', 'La vida ahí'],
-  ['estudiantes', 'Quiénes son'], ['clubs', 'Clubs'], ['carreras', 'Después'], ['tu', 'Tú ahí'], ['explora', 'Explora'], ['galeria', 'Galería'],
+  ['entorno', 'La ciudad'], ['estudiantes', 'Quiénes son'], ['clubs', 'Clubs'], ['carreras', 'Después'],
+  ['tu', 'Tú ahí'], ['explora', 'Explora'], ['galeria', 'Galería'],
 ];
 const KIND_ES = { consulting: 'consultoría', tech: 'tech · IA', latam: 'LatAm', infra: 'infraestructura', entrepreneurship: 'emprendimiento', sports: 'deporte', other: 'otros',
   official: 'oficial', admissions: 'admisiones', blog: 'blog', video: 'vídeo', social: 'redes', podcast: 'podcast', student: 'estudiantes', report: 'reporte', tour: 'tour', press: 'prensa', club: 'club' };
@@ -82,9 +83,18 @@ export async function render(root, params, ctx) {
     `${li.traditions && li.traditions.length ? `<span class="k">Tradiciones</span><div class="sig">${li.traditions.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.what || '')}</p></div>`).join('')}</div>` : ''}
      ${galleryPick(site, 0, 2)}`));
 
+  const hasEntorno = li.connectivity || li.plans_typical || li.plans_underground ||
+    (li.day_trips && li.day_trips.length) || (li.farther_trips && li.farther_trips.length);
+  if (hasEntorno) wrap.appendChild(chapter('entorno', '05', 'La ciudad y sus alrededores', `
+    ${li.connectivity ? `<p>${esc(li.connectivity)}</p>` : ''}
+    ${li.plans_typical ? `<span class="k">Los planes de siempre</span><p>${esc(li.plans_typical)}</p>` : ''}
+    ${li.plans_underground ? `<div class="verdict">${esc(li.plans_underground)}</div>` : ''}`,
+    `${li.day_trips && li.day_trips.length ? `<span class="k">Escapes cercanos</span><div class="sig">${li.day_trips.map(t => `<div class="s"><b>${esc(t.place)}</b><p>${t.time ? `<span class="faint">${esc(t.time)}</span> — ` : ''}${esc(t.what || '')}</p></div>`).join('')}</div>` : ''}
+     ${li.farther_trips && li.farther_trips.length ? `<span class="k" style="margin-top:1.5rem">Más lejos, pero se puede</span><div class="sig">${li.farther_trips.map(t => `<div class="s"><b>${esc(t.place)}</b><p>${t.how ? `<span class="faint">${esc(t.how)}</span> — ` : ''}${esc(t.what || '')}</p></div>`).join('')}</div>` : ''}`));
+
   const st = site.students || {}, p = st.profile || {};
   const pv = (v, suf = '') => v == null ? '—' : (typeof v === 'number' ? num(v, Number.isInteger(v) ? 0 : 1) + suf : esc(String(v)));
-  wrap.appendChild(chapter('estudiantes', '05', 'Quiénes son los estudiantes', `
+  wrap.appendChild(chapter('estudiantes', '06', 'Quiénes son los estudiantes', `
     <div class="prof">
       <div class="p"><b>${pv(p.class_size)}</b><span>clase</span></div>
       <div class="p"><b>${pv(p.intl_pct, '%')}</b><span>internacionales</span></div>
@@ -99,11 +109,11 @@ export async function render(root, params, ctx) {
     ${st.culture ? `<span class="k">Cultura, en honesto</span><p>${esc(st.culture)}</p>` : ''}`));
 
   const clubs = site.clubs || [];
-  wrap.appendChild(chapter('clubs', '06', 'Clubs y comunidades', `<p>Lo que harías fuera del aula. Cada tarjeta dice qué es y qué harías tú ahí.</p>`,
+  wrap.appendChild(chapter('clubs', '07', 'Clubs y comunidades', `<p>Lo que harías fuera del aula. Cada tarjeta dice qué es y qué harías tú ahí.</p>`,
     `<div class="clubs">${clubs.map(c => `<div class="club"><span class="kind">${esc(KIND_ES[c.kind] || c.kind || '')}</span><b>${esc(c.name)}</b><p>${esc(c.what || '')}</p>${c.for_you ? `<div class="fy">${esc(c.for_you)}</div>` : ''}${c.url ? `<a class="btn ghost xs" href="${esc(c.url)}" target="_blank" rel="noopener">ir ↗</a>` : ''}</div>`).join('')}</div>`));
 
   const ca = site.careers || {};
-  wrap.appendChild(chapter('carreras', '07', 'Después: carreras', `
+  wrap.appendChild(chapter('carreras', '08', 'Después: carreras', `
     ${ca.industries ? `<span class="k">Industrias</span><p>${esc(ca.industries)}</p>` : ''}
     ${ca.employers ? `<span class="k">Empleadores</span><p>${esc(ca.employers)}</p>` : ''}
     ${ca.consulting_share ? `<span class="k">Consultoría</span><p>${esc(ca.consulting_share)}</p>` : ''}
@@ -113,7 +123,7 @@ export async function render(root, params, ctx) {
 
   const fy = site.for_you || {};
   const essays = d.essays || [];
-  wrap.appendChild(chapter('tu', '08', 'Tú ahí', `
+  wrap.appendChild(chapter('tu', '09', 'Tú ahí', `
     <p>${esc(fy.fit || '')}</p>
     ${fy.watch_outs && fy.watch_outs.length ? `<span class="k">Ojo con</span><ul style="margin:.25rem 0 0 1.1rem;padding:0">${fy.watch_outs.map(w => `<li style="margin-bottom:.35rem">${esc(w)}</li>`).join('')}</ul>` : ''}
     ${fy.essay_angles ? `<span class="k">Ángulos de ensayo con tus historias</span><p>${esc(fy.essay_angles)}</p>` : ''}
@@ -125,12 +135,12 @@ export async function render(root, params, ctx) {
      ${essays.length ? `<span class="k" style="margin-top:1.5rem">Los ensayos que pide</span><div class="prose" style="max-width:none">${essays.map(e => `<p style="margin-top:.6rem"><span class="xs faint" style="font-family:var(--sans)">${esc(e.title || e.kind)}${e.word_limit ? ' · ' + e.word_limit + ' palabras' : ''}</span><br><span class="q" style="font-style:italic;color:var(--ink-2)">${esc(e.prompt)}</span> <a class="xs" href="#ensayos/${esc(e.id)}">escribir →</a></p>`).join('')}</div>` : ''}`));
 
   const links = site.links || [], vids = site.videos || [];
-  wrap.appendChild(chapter('explora', '09', 'Explora', `<p>Cada enlace dice qué vas a encontrar ahí, para que no abras diez pestañas a ciegas.</p>
+  wrap.appendChild(chapter('explora', '10', 'Explora', `<p>Cada enlace dice qué vas a encontrar ahí, para que no abras diez pestañas a ciegas.</p>
     <ul class="links">${links.map(l => `<li><span class="kind">${esc(KIND_ES[l.kind] || l.kind || '')}</span><div><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a><span class="guide">${esc(l.guide || '')}</span></div></li>`).join('')}</ul>`,
     vids.length ? `<span class="k" style="margin-top:2rem">Vídeos</span><div class="videos">${vids.map(v => videoCard(v)).join('')}</div>` : ''));
 
   const gal = site.gallery || [];
-  wrap.appendChild(chapter('galeria', '10', 'Galería', `<p class="small muted">Huecos descritos: cada uno dice qué imagen iría y qué buscar. Cuando tengas la imagen, pon su ruta o URL en <code>url</code> dentro de <code>content/schools/${esc(s.id)}.json</code> y aparecerá aquí.</p>`,
+  wrap.appendChild(chapter('galeria', '11', 'Galería', `<p class="small muted">Huecos descritos: cada uno dice qué imagen iría y qué buscar. Cuando tengas la imagen, pon su ruta o URL en <code>url</code> dentro de <code>content/schools/${esc(s.id)}.json</code> y aparecerá aquí.</p>`,
     `<div class="gallery">${gal.map(g => `<div class="g">${img(g, 'sm')}</div>`).join('')}</div>`));
 
   wrap.appendChild(el(`<div class="site-end">Verificado el ${esc(site.checked_on || '')}. Fuentes: ${(site.sources || []).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//, '').slice(0, 48))}</a>`).join(' · ')}<br><br>

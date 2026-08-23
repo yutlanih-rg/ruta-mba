@@ -137,7 +137,8 @@ def _load_route_modules():
     """Importa routes_*.py si existen. Cada módulo registra sus rutas al importarse."""
     for name in ("routes_hoy", "routes_escuelas", "routes_calendario", "routes_aplicaciones",
                  "routes_ingest", "routes_export", "routes_patrocinio", "routes_finanzas",
-                 "routes_historias", "routes_ensayos", "routes_entrevista", "routes_ai", "routes_sitios"):
+                 "routes_historias", "routes_ensayos", "routes_entrevista", "routes_ai", "routes_sitios",
+                 "routes_frescura"):
         try:
             mod = __import__(name)
         except ImportError as e:

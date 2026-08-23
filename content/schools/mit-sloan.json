@@ -60,6 +60,53 @@
     "cost_feel": "[doc] Caro y sin disimulo: el propio MIT dice que \"living costs in the Cambridge and Greater Boston area are among the highest in the United States\". Colegiatura MBA 2026-27: USD 91,892 por año (incluye cuota MBA de USD 2,200). Gastos de vida 12 meses según SFS: vivienda 22,800 + comida 10,440 + seguro 5,148 + personal 10,392 + transporte 3,792 + libros 1,548 ≈ USD 54,100. [inferido] Dos años para una persona rondan USD 290k antes de pareja; con pareja sin ingreso, más.",
     "weather": "[doc/inferido] Cuatro estaciones marcadas: otoño espectacular (sept-oct), invierno largo y gris con nieve de diciembre a marzo, primavera tardía y verano húmedo. El Sloan ski trip y los treks a Maine existen por algo. [pendiente] Datos climáticos con fuente.",
     "week_rhythm": "[doc] El core de otoño es intenso: clases con tu cohorte, equipo fijo, casos y problem sets cuantitativos; los estudiantes cuentan que la agenda de recruiting choca con la política de asistencia presencial. En 2025-26 hubo 811 eventos de clubes y 24 treks. Los jueves hay C-Functions después de clase; 'Rolling Sloans' son conciertos quincenales de talento estudiantil. [inferido] Segundo año: más libre, más MIT, más labs y más tiempo para startups o búsqueda de empleo.",
+    "connectivity": "[inferido] Kendall Square es de los puntos mejor conectados de Boston: la Red Line lleva a South Station (Amtrak a Nueva York en 3 h 30-4 h y autobuses baratos) y Logan queda a ~15-20 min en coche, con Silver Line desde South Station. Logan tiene base de JetBlue y Delta y muchos transatlánticos directos, así que Europa sale barata y rápida; a México lo habitual es escala en Atlanta, Houston o Dallas [pendiente] confirmar directos vigentes a CDMX. Dentro del área, todo se hace en metro y bici: es de las pocas escuelas de esta lista donde no tener coche no penaliza.",
+    "day_trips": [
+      {
+        "place": "Walden Pond y Concord",
+        "time": "~40 min en Commuter Rail desde North Station",
+        "what": "El lago de Thoreau, senderos y pueblo colonial; el escape corto más fácil sin coche. [inferido]"
+      },
+      {
+        "place": "Rockport y Gloucester",
+        "time": "~1 h en Commuter Rail (línea Newburyport/Rockport)",
+        "what": "Puertos pesqueros y costa rocosa; plan de día completo en tren. [inferido]"
+      },
+      {
+        "place": "Portsmouth (New Hampshire)",
+        "time": "~1 h 15 en coche o autobús",
+        "what": "Costa, cervecerías y el follaje de octubre. [inferido]"
+      },
+      {
+        "place": "Blue Hills Reservation",
+        "time": "~30 min en coche al sur de Boston",
+        "what": "Senderismo y vistas del skyline; lo más cercano a montaña real. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Nueva York",
+        "how": "3 h 30-4 h en Amtrak desde South Station, o autobús barato",
+        "what": "Fin de semana estándar; también donde recluta buena parte de la clase. [inferido]"
+      },
+      {
+        "place": "Vermont / New Hampshire (esquí)",
+        "how": "2-3 h en coche rentado entre varios",
+        "what": "Destino del Sloan Ski Trip y de las escapadas de invierno de los clubes. [doc/inferido]"
+      },
+      {
+        "place": "Montreal",
+        "how": "~1 h 30 en avión o ~5 h en coche",
+        "what": "Escapada internacional corta y barata desde Boston. [inferido]"
+      },
+      {
+        "place": "Islandia, Dublín o Lisboa",
+        "how": "vuelo directo de 5-7 h desde Logan",
+        "what": "La densidad de transatlánticos de Boston hace viable un puente largo en Europa. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] La vida organizada de Sloan gira en torno a los C-Functions (C-F(x)), la fiesta semanal patrocinada por clubes que funciona como punto de reunión fijo de toda la escuela, y a los Pre-f(x): viajes de estudiantes antes de que empiece el programa, que es donde se forman los grupos del primer año. Encima van el Sloan Ski Trip, los Sloan Follies, los Rolling Sloans y los treks de industria y de país que organizan los clubes. Al estar en el mismo río que HBS, muchas conferencias y fiestas son conjuntas.",
+    "plans_underground": "[doc/inferido] Lo que no dice el folleto es el mercado de renta. En la propia comunidad de posgrado de MIT está documentado que más del 60% de los estudiantes de posgrado está descontento con el costo de la vivienda y que el 75% reporta que llegar a fin de mes es fuente de estrés; hay casos de gente pagando cerca del 70% de su ingreso familiar en renta, incluso en vivienda de MIT. Un MBA no vive de beca, pero paga ese mismo mercado con deuda. La estrategia real de los estudiantes es conocida: compartir departamento, subarrendar en verano y moverse a Central, Porter o Davis Square sobre la Red Line en vez de pagar Kendall. Las reseñas de MBA, en cambio, casi no critican la ciudad: sus quejas son académicas (rigidez de asistencia, calidad desigual del core).",
     "traditions": [
       {"name": "C-Functions (C-F(x))", "what": "[doc] Fiestas semanales después de clase desde los años 70; la 'C' era de 'consumption' y pasó a 'cultural'. Cada una la organiza un club con comida y música de su región (Brasil, Japón, sudeste asiático) o causa (Pride, sostenibilidad)."},
       {"name": "Sloan Follies", "what": "[doc] Último día de clases de primavera: sketches temáticos de toda la comunidad parodiando la experiencia Sloan."},
@@ -228,6 +275,8 @@
     "https://www.youtube.com/watch?v=m3x0EfNwqug",
     "https://www.youtube.com/watch?v=4ZRPr-hg2dM",
     "https://m.youtube.com/watch?v=prZ_U0uEKWQ",
-    "https://www.youtube.com/watch?v=oE0Z_Kcoa3k"
+    "https://www.youtube.com/watch?v=oE0Z_Kcoa3k",
+    "https://web.mit.edu/fnl/volume/251/murdoch_et%20al.html",
+    "https://www.spoteasy.com/blog/how-do-mit-grad-students-actually-afford-off-campus-housing-near-campus"
   ]
 }

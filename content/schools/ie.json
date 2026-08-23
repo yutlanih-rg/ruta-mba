@@ -55,6 +55,53 @@
     "cost_feel": "Matrícula 2026: €89.900 para las rutas de 11 y 15 meses + €1.200 de contribución única a la IE Foundation; 'se revisa anualmente' [doc, búsqueda citando admissions-fees]. Clear Admit (dato anterior) daba €82.300 y >€100k total con vida; otra fuente habla de >€110k total [doc]. Vida en Madrid: cara para estándar español, razonable para estándar MBA top; un piso de 1 dormitorio en Chamberí/Salamanca pesa. Becas: merit-based, ejemplos de €6k-30k (ARINGO) y 'hasta 70 %' en casos excepcionales [doc]. [pendiente] cifra oficial 2027.",
     "weather": "Continental seco: veranos muy calurosos (julio-agosto 35 °C+), inviernos fríos y soleados, poca lluvia. El intake de septiembre arranca con calor; el de enero con frío seco. [inferido]",
     "week_rhythm": "Programa de 11-15 meses condensado: semanas cargadas de clases en secciones, trabajo en equipo diario, eventos de clubs y empresas por la tarde; el Lab Period rompe el ritmo con 5 semanas de proyecto; las reseñas señalan que la compresión limita las prácticas de verano [doc]. Dos intakes al año hacen que siempre haya una cohorte 'mayor' a la que preguntar.",
+    "connectivity": "[inferido] Madrid-Barajas es hub de Iberia y Air Europa y el puente aéreo natural entre Europa y América Latina: vuelo directo a Ciudad de México de ~11-12 h con varias aerolíneas y horarios diarios, más directos a casi toda Latinoamérica. Al aeropuerto se llega en metro (línea 8 desde Nuevos Ministerios, ~30 min) o en Cercanías, sin taxi caro. Por tierra, el AVE desde Atocha y Chamartín deja Sevilla, Valencia, Málaga y Barcelona a 2-3 h, y las low-cost (Ryanair, Vueling, easyJet) hacen Europa barata. Para un mexicano es, en conectividad con casa, la mejor opción europea de la lista.",
+    "day_trips": [
+      {
+        "place": "Toledo",
+        "time": "33 min en AVE desde Atocha",
+        "what": "Ciudad medieval amurallada; el día completo más fácil de España. [inferido]"
+      },
+      {
+        "place": "Segovia",
+        "time": "~27 min en tren de alta velocidad",
+        "what": "Acueducto romano, alcázar y cochinillo; se hace en media tarde. [inferido]"
+      },
+      {
+        "place": "Sierra de Guadarrama y El Escorial",
+        "time": "~1 h en Cercanías o coche",
+        "what": "Montaña, senderismo y nieve en invierno a una hora del centro. [inferido]"
+      },
+      {
+        "place": "Aranjuez o Alcalá de Henares",
+        "time": "40-50 min en Cercanías",
+        "what": "Palacios y jardines; escapadas baratas que hacen los madrileños, no los turistas. [inferido]"
+      }
+    ],
+    "farther_trips": [
+      {
+        "place": "Lisboa",
+        "how": "vuelo de ~1 h 20, barato y frecuente",
+        "what": "El fin de semana ibérico por excelencia. [inferido]"
+      },
+      {
+        "place": "Marrakech o Tánger",
+        "how": "vuelo de 1 h 30 - 2 h",
+        "what": "Salto a África del Norte por muy poco dinero. [inferido]"
+      },
+      {
+        "place": "Sevilla, Granada, Málaga",
+        "how": "2 h 30 - 3 h en AVE",
+        "what": "Andalucía sin avión; el clásico del puente largo. [inferido]"
+      },
+      {
+        "place": "París, Roma, Milán, Berlín",
+        "how": "vuelo de ~2 h con low-cost",
+        "what": "Europa continental a precio de fin de semana si se reserva con antelación. [inferido]"
+      }
+    ],
+    "plans_typical": "[doc] El calendario arranca con Launch, seis días de inmersión, y sigue con la TechIE Conference, el IE Blueprint Award y el Global Immersion Month, además de los treks y viajes que organizan los clubes. Al ser un programa de 11-15 meses con dos intakes al año, siempre hay una cohorte más avanzada y el circuito social se solapa. Madrid pone el resto: la vida de la escuela se mezcla con la de la ciudad, con cenas tarde y salidas entre semana, más que con un campus cerrado.",
+    "plans_underground": "[doc] Dos realidades que no salen en el folleto. La primera, la vivienda: 2026 marcó máximos históricos de renta en España; una habitación de estudiante ronda €600 al mes y un estudio €950, con distritos a casi cuatro estudiantes por cama y competencia feroz a final de verano, justo cuando llegan los MBA. La segunda, el mercado laboral: las reseñas de estudiantes son duras y coinciden en dos cosas — \"no one will hire a non spanish speaking person in spain\" y que la visa de trabajo se acaba pronto (\"after 1 year your work visa expires\") —, además de quejas repetidas sobre carrera (\"the career services they claim to offer do not exist\") y sobre el tamaño de la cohorte (\"the size of the batch could be smaller\"). Para Yutlanih, mexicano hispanohablante, el primer punto juega a favor y no en contra: es de los pocos candidatos para quienes la barrera del idioma no existe.",
     "traditions": [
       {"name": "Launch (6 días)", "what": "Semana de arranque intensiva que forma los equipos y secciones [doc]."},
       {"name": "IE Blueprint Award", "what": "Premio de Campus Life al club que más huella deja; el Consulting Club lo ganó [doc]."},
@@ -183,6 +230,8 @@
     "https://www.ie.edu/masters/student-experience/",
     "https://www.ie.edu/business-school/news-and-events/whats-going-on/consulting-club-continues-prepare-students-consulting-world/",
     "https://www.ie.edu/business-school/programs/full-time/international-mba/admissions-fees/",
-    "https://www.ie.edu/uncover-ie/business-soft-skills-labs-international-mba/"
+    "https://www.ie.edu/uncover-ie/business-soft-skills-labs-international-mba/",
+    "https://www.uniplaces.com/city-explorer/cost-of-living-in-madrid-2026-student-budget-rent-prices-and-monthly-expenses/",
+    "https://www.lodgerin.com/public/posts/student-housing-market-madrid-barcelona-prices-2026"
   ]
 }

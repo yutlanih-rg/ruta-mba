@@ -21,7 +21,18 @@ inglés avanzado (TOEFL pendiente), tiene pareja. Sus historias para ensayos: pu
 3. IA: centros/institutos, cursos o concentraciones en IA/analytics, profesores visibles en IA, clubs y
    hackathons, integración real. Veredicto honesto.
 4. Vida: campus y ciudad, dónde viven los MBA (barrios/residencias), clima, ritmo, tradiciones con nombre,
-   vida de parejas/familias.
+   vida de parejas/familias. Además, la ciudad y sus alrededores (factor clave para decidir):
+   - `connectivity`: qué tan bien conectada está la ciudad (aeropuerto — hub grande o chico, aerolíneas
+     low-cost, trenes) y qué tan fácil es salir de ahí.
+   - `day_trips` (2-4): lugares a unas horas, ida y vuelta el mismo día.
+   - `farther_trips` (2-4): fin de semana con vuelo o tren corto — no está a la vuelta de la esquina pero
+     el hub de la ciudad lo hace viable.
+   - `plans_typical`: lo organizado — treks de la escuela, el circuito que promueven los clubs, lo obvio.
+   - `plans_underground`: la versión real, no la de folleto. Busca en Reddit (r/MBA, subreddit de la
+     ciudad/escuela si existe), Blind, blogs de estudiantes (muchos ya están en `links[]` con
+     `kind:"student"`), vídeos "day in the life" u honestos en YouTube, hilos de GradCafe. Qué se quejan
+     de presupuesto, a dónde van los locales que no es lo turístico, qué nadie te dice en el open house.
+     Si no encuentras material real, no inventes: dilo como `[pendiente]` en vez de rellenar con genérico.
 5. Estudiantes: class profile oficial más reciente (cifras CON source_url), presencia latinoamericana /
    mexicana (club LatAm/Hispanic), cultura en adjetivos honestos.
 6. Clubs: al menos 6 con URL (consultoría, tech/IA, LatAm/Hispanic, infraestructura/energía/real estate,
