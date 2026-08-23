@@ -581,6 +581,36 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   solo aparece en fuentes secundarias), IESE (su página de living expenses ahora redirige a la de fees; el
   ~€2,180/mes no se pudo abrir) e IE (sus PDFs de costo de vida son imágenes escaneadas y además son de IE
   University en Segovia, no del International MBA). Preferible el hueco marcado que un número sin respaldo.
+- [x] **K6.** Auditoría de interfaz con navegador real. Se montó un cliente mínimo de Chrome DevTools
+  (solo stdlib: WebSocket a mano) para ejecutar JS en la página, emular anchos, mandar teclas y recortar
+  capturas por selector — hasta ahora la UI se revisaba a ciegas. *Prueba:* recorrido por las 25 rutas
+  (10 vistas + 15 micrositios) → **0 errores de JS, 0 peticiones fallidas, 0 vistas vacías, 0 lentas**;
+  0 desbordes horizontales reales a 390 px; 0 imágenes sin `alt`. **Hecho 2026-08-23.**
+  Defectos encontrados y corregidos:
+  1. **`[pendiente]` se borraba de la pantalla.** `api.js` quitaba todas las etiquetas entre corchetes, y
+     como la etiqueta suele encabezar la oración, dejaba frases colgando en minúscula ("…y ya. cifras de
+     cuánto se gasta"). Peor: ocultaba justo el marcador que la app promete mostrar. Ahora `[doc]` e
+     `[inferido]` se siguen quitando (son rastro de investigación) pero `[pendiente]` se traduce a texto
+     legible: "Pendiente: …" si encabeza, "(pendiente)" si va al final.
+  2. **"cero" y "no disponible" se dibujaban igual** en la tarjeta de GMAT: ambos un guion. Va contra la
+     regla explícita del contrato. Ahora: **"Nunca"** + días desde el arranque cuando la base se leyó y no
+     hay intentos; guion y etiqueta "no disponible" solo cuando de verdad no se pudo leer.
+  3. **La gráfica de semanas inventaba pasado**: rellenaba ocho columnas con celdas vacías cuando solo hay
+     una semana de historia. Ahora aparece a partir de la tercera semana y, mientras tanto, se dice en una
+     línea; si hay historia y todo es cero, el cero se escribe en vez de dibujar barras planas.
+  4. **Etiquetas de subsección sin estilo**: `.k` solo aplicaba dentro de `.chap .prose`, así que
+     "Tradiciones", "Escapes cercanos" y "Más lejos" salían como texto normal. 33 etiquetas corregidas.
+  5. **Contraste**: `--ink-3` daba 2.77:1 sobre el papel (AA pide 4.5) y se usaba en `.eyebrow`, `.faint` y
+     casi todas las etiquetas. Se separó en dos tonos: `--ink-3` sigue siendo el de filetes y puntos, y el
+     nuevo `--ink-3t` es el de texto pequeño — 4.76:1 en claro, 4.80:1 en oscuro. 38 reglas migradas.
+     Es **una variable por tema**: si el tono se siente pesado, se revierte cambiando dos líneas.
+  6. **Sin foco de teclado propio**: solo los inputs tenían estilo. Añadido `:focus-visible` en terracota
+     para enlaces, botones, chips y `summary`, verificado mandando Tab de verdad. `scroll-behavior` ahora
+     se apaga con `prefers-reduced-motion`.
+  7. Faltas en mi propio texto de la sección de frescura (sin acentos, "1 escuelas", y un "Si" que debía
+     ser "Sí"), y el tiempo de traslado de los viajes estaba en el tono más claro siendo dato.
+  Falsas alarmas descartadas por medición, no por intuición: el móvil **no** desborda (era el método de
+  captura), el gate **sí** confirma antes de resolver, y los 72 "desbordes" eran el carrusel del hero.
 
 ---
 
@@ -588,6 +618,8 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
 
+- 2026-08-23 — K6: auditoría de UI con Chrome headless + CDP propio. 7 defectos corregidos (el más grave:
+  `[pendiente]` invisible y "cero" indistinguible de "no disponible"). 25 rutas sin errores.
 - 2026-08-22 — K5: `living_cost` de Oxford y Cambridge con fuente oficial; LBS, IESE e IE siguen en null con
   la búsqueda documentada. Montos nulos 5 → 3.
 - 2026-08-22 — K3–K4: export `.ics` (39 eventos, validado) e informe de frescura (CLI + `/api/frescura` +
