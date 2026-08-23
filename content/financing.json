@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "description": "Fuentes de financiamiento para el MBA. Solo hechos con fuente; montos sin verificar van null con [pendiente]. Dos hechos que el módulo debe hacer explícitos (PLAN.md): FIDERH y Funed piden carta de admisión (no sirven para el depósito); hay revisión de Buró de Crédito y el crédito automotriz de VW Bank a nombre de Yutlanih (pero de su mamá) pesa ahí.",
+    "schema_version": 1,
+    "checked_on": "2026-08-19"
+  },
+  "hard_facts": [
+    {"tag": "doc", "text": "FIDERH corre 3 convocatorias al año; la 3a de 2026 publicó resultados el 21-ago-2026. Las de 2027 no están publicadas.", "source_url": "https://www.fiderh.org.mx/convocatorias.html"},
+    {"tag": "doc", "text": "FIDERH: montos hasta ~800 mil MXN para posgrado en el extranjero; exige programa de ≥ 9 meses.", "source_url": "https://www.cetys.mx/noticias/conoce-las-oportunidades-de-financiamiento-para-posgrado-2026-disponibles-a-traves-de-fiderh-y-banxico/"},
+    {"tag": "doc", "text": "FIDERH y Funed piden CARTA DE ADMISIÓN: caen después de admisiones y no sirven como plan A para el depósito.", "source_url": "https://www.fiderh.org.mx/convocatorias.html"},
+    {"tag": "dicho", "text": "Hay revisión de Buró de Crédito. El crédito automotriz de Volkswagen Bank está a su nombre pero es de su mamá; sin estado de cuenta, saldo desconocido [pendiente].", "source_url": null},
+    {"tag": "dicho", "text": "Planea pedir prestado a McKinsey además del sponsorship; falta saber si son el mismo instrumento [pendiente].", "source_url": null},
+    {"tag": "inferido", "text": "El depósito de matrícula (Wharton/HBS ~US$1-6k; LBS £3,500+£6,500; IESE €4,500; INSEAD €12,000; Cambridge £7,950) se paga semanas después de la oferta, ANTES de que FIDERH/Funed resuelvan: necesita liquidez propia o patrocinio para eso.", "source_url": null}
+  ],
+  "sources": [
+    {"id": "fiderh", "kind": "credito", "name": "FIDERH (Banco de México)", "amount": 800000, "currency": "MXN", "amount_note": "tope aproximado para extranjero; el monto real depende de la convocatoria", "requires_admission": true, "credit_check": true, "status": "posible",
+     "deadline": {"date": "2027-01-15", "date_source": "estimado", "date_basis": "Convocatorias 2027 sin publicar; 3 al año; la primera suele abrir en el primer trimestre. Fecha de verificación, no deadline.", "source_url": "https://www.fiderh.org.mx/convocatorias.html", "checked_on": "2026-08-19"},
+     "source_url": "https://www.fiderh.org.mx/convocatorias.html", "notes": "Programa ≥ 9 meses (todos los de la lista cumplen; INSEAD 10 m justo)."},
+    {"id": "funed", "kind": "credito", "name": "Funed (Fundación Mexicana para la Educación, la Tecnología y la Ciencia)", "amount": null, "currency": "USD", "amount_note": "[pendiente] monto y tasa 2027 sin verificar", "requires_admission": true, "credit_check": true, "status": "posible",
+     "deadline": null, "source_url": "https://www.funed.org.mx/", "notes": "Crédito educativo para posgrado en el extranjero; pide carta de admisión."},
+    {"id": "mckinsey-sponsorship", "kind": "patrocinio", "name": "McKinsey — sponsorship de MBA", "amount": null, "currency": "USD", "amount_note": "[pendiente] cubre matrícula según él; condiciones exactas sin confirmar", "requires_admission": true, "credit_check": false, "status": "posible",
+     "deadline": {"date": "2026-10-15", "date_source": "estimado", "date_basis": "Evaluación 'en octubre de 2026, podría moverse' [dicho]. Ver módulo Patrocinio.", "source_url": null, "checked_on": "2026-08-19"},
+     "source_url": null, "notes": "A cambio de tiempo de regreso en la firma. Ver Patrocinio."},
+    {"id": "mckinsey-prestamo", "kind": "credito", "name": "McKinsey — préstamo", "amount": null, "currency": "USD", "amount_note": "[pendiente] ¿es el mismo instrumento que el sponsorship?", "requires_admission": true, "credit_check": false, "status": "posible", "deadline": null, "source_url": null, "notes": "Pregunta abierta en Patrocinio."},
+    {"id": "becas-escuela", "kind": "beca", "name": "Becas propias de cada escuela (mérito / necesidad / región)", "amount": null, "currency": null, "amount_note": "varía por escuela; en schools.json el arreglo scholarships está vacío: [pendiente] investigar por escuela capturada", "requires_admission": false, "credit_check": false, "status": "posible", "deadline": null, "source_url": null,
+     "notes": "Regla general: aplicar en R1/R2 maximiza becas (Oxford: último stage con becas es el de enero; IESE: R1 mejor; Columbia: prioridad hasta R2). LBS considera a todos los admitidos automáticamente."},
+    {"id": "prodigy", "kind": "banca", "name": "Prodigy Finance (préstamo internacional sin aval, por escuela)", "amount": null, "currency": "USD", "amount_note": "[pendiente] cobertura y tasa por escuela", "requires_admission": true, "credit_check": false, "status": "posible", "deadline": null, "source_url": "https://prodigyfinance.com/", "notes": "Cubre muchas de las escuelas de la lista; verificar elegibilidad para México por escuela."},
+    {"id": "ahorro", "kind": "ahorro", "name": "Ahorro propio (liquidez para depósitos y primer semestre)", "amount": null, "currency": "MXN", "amount_note": "[pendiente] lo captura él en la app; aquí no va el día a día", "requires_admission": false, "credit_check": false, "status": "disponible", "deadline": null, "source_url": null, "notes": "Es lo único que sirve para el depósito si el sponsorship no llega a tiempo."}
+  ],
+  "deposits": [
+    {"school_id": "lbs", "amount": 10000, "currency": "GBP", "note": "£3,500 commitment (~1 mes tras oferta) + £6,500 reservation (fin de mayo), no reembolsables, deducibles"},
+    {"school_id": "iese", "amount": 4500, "currency": "EUR", "note": "commitment fee"},
+    {"school_id": "insead", "amount": 12000, "currency": "EUR", "note": "primer pago no reembolsable ~4 semanas tras oferta"},
+    {"school_id": "cambridge-judge", "amount": 7950, "currency": "GBP", "note": "reservation fee no reembolsable"},
+    {"school_id": "hec-paris", "amount": 9000, "currency": "EUR", "note": "depósito (fuente secundaria)"},
+    {"school_id": "columbia", "amount": 6000, "currency": "USD", "note": "solo si aplica en R1 Early Decision (vinculante)"}
+  ]
+}

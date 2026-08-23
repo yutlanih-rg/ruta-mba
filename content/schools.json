@@ -1,0 +1,2345 @@
+{
+  "_meta": {
+    "description": "Escuelas, rondas y datos de admisión de Ruta MBA. FUENTE DE VERDAD. Toda fecha lleva bloque de procedencia (ver CLAUDE.md → Procedencia de cada fecha). Se estima por el extremo temprano del histórico de 3 ciclos.",
+    "schema_version": 1,
+    "currency_note": "Montos en la moneda de la escuela; period = 'year' (un año académico) o 'total' (programa completo)."
+  },
+  "schools": [
+    {
+      "id": "wharton",
+      "name": "The Wharton School, University of Pennsylvania",
+      "short_name": "Wharton",
+      "country": "US",
+      "region": "us",
+      "city": "Philadelphia, PA",
+      "duration_months": 21,
+      "duration_note": "Programa de dos años (agosto a mayo del segundo año); ~21 meses con verano entre ambos.",
+      "website": "https://mba.wharton.upenn.edu/",
+      "admissions_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+      "tuition": {
+        "amount": 93008,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition $87,970 + University Fees $5,038 (primer año). Total primer año con vida: $135,441.",
+        "source_url": "https://mba.wharton.upenn.edu/tuition-financial-aid/",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 42433,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Housing $21,258 · food $9,287 · books $1,123 · transporte $1,044 · personal $4,703 · seguro médico $5,018 (estimado oficial de la escuela, primer año).",
+        "source_url": "https://mba.wharton.upenn.edu/tuition-financial-aid/",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "TOEFL iBT, PTE, IELTS o Duolingo requerido si el título no se cursó en una institución con instrucción en inglés.",
+        "waiver_possible": false,
+        "waiver_note": "Licenciatura UNAM en español → no aplica la exención por idioma de instrucción. Tomar como requerido.",
+        "source_url": "https://mba.wharton.upenn.edu/admissions/application-requirements/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT (clásico o Focus) o GRE obligatorio; centro o en casa; AWA no requerida. Ventana de validez por ronda.",
+        "source_url": "https://mba.wharton.upenn.edu/admissions/application-requirements/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "2 preguntas cortas + 1 ensayo de 350 palabras; 1 opcional de 500; reapplicants +250.",
+        "recommendations": 1,
+        "recommendations_note": "Una carta, preferentemente de supervisor actual o anterior.",
+        "interview": "Solo por invitación (Team-Based Discussion + entrevista individual).",
+        "source_url": "https://mba.wharton.upenn.edu/admissions/application-requirements/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "wharton-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-08",
+            "time": "17:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-17",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance: a ~3 semanas de hoy, sin GMAT."
+        },
+        {
+          "id": "wharton-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-05",
+            "time": "17:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-31",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo de la vía 2027-R2."
+        },
+        {
+          "id": "wharton-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-03-31",
+            "time": "17:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-11",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda de baja probabilidad para internacionales (visa, becas). Registrada por completitud."
+        },
+        {
+          "id": "wharton-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-03",
+            "time": "17:00",
+            "tz": "America/New_York",
+            "date_source": "estimado",
+            "date_basis": "R1 de los ciclos 2024-25, 2025-26 y 2026-27 cayó el 4-sep-2024, 3-sep-2025 y 8-sep-2026 (rango 3–8 de septiembre); se toma el 3. Hora 5 PM ET es el patrón de los 3 ciclos.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-10",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1 en 2024-25 fue 10-dic-2024, en 2025-26 el 10-dic-2025 (publicada) y en 2026-27 el 17-dic-2026; se toma el 10. Re-verificar cuando Wharton publique el ciclo 2027-28 (suele ser en julio).",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo de la vía 2028-R1 (rama no-go)."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Programa de dos años reales (cumple la preferencia de 'dos años fuera'). Fuerte en finanzas, consultoría y analytics. Una sola carta de recomendación simplifica el frente de recomendadores. TOEFL requerido para título UNAM."
+    },
+    {
+      "id": "hbs",
+      "name": "Harvard Business School",
+      "short_name": "HBS",
+      "country": "US",
+      "region": "us",
+      "city": "Boston, MA",
+      "duration_months": 21,
+      "duration_note": "Programa de dos años (RC + EC), ~21 meses con verano intermedio.",
+      "website": "https://www.hbs.edu/mba",
+      "admissions_url": "https://www.hbs.edu/mba/admissions/application-dates",
+      "tuition": {
+        "amount": 91658,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition $84,760 + Student Health Fee $1,944 + Health Insurance $4,954 (primer año, 9 meses). Total costo de asistencia soltero: $130,318.",
+        "source_url": "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 38660,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Housing $18,600 · food $9,400 · transporte $1,860 · otros $8,800 (9 meses, soltero; computadora $1,500 aparte).",
+        "source_url": "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "TOEFL iBT / IELTS / PTE / Duolingo requerido si la licenciatura no fue con instrucción exclusivamente en inglés. Sin mínimo duro; el Board desaconseja aplicar con TOEFL < 109, IELTS < 7.5, PTE < 75, DET < 145.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM en español → requerido. El umbral práctico es TOEFL ≥ 109: más alto que el de otras escuelas. Verificar el detalle en el portal de aplicación (el sitio público lo carga por JS).",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/harvard-business-school-mba-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE obligatorio.",
+        "source_url": "https://www.hbs.edu/mba/admissions/application-process",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "Ensayos requeridos (forma exacta en el portal; en 2025-26 fueron 3 ensayos cortos: Business-Minded, Leadership-Focused, Growth-Oriented).",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas.",
+        "interview": "Por invitación; 30 min con un miembro del Admissions Board; reflexión escrita obligatoria dentro de las 24 h posteriores.",
+        "source_url": "https://www.hbs.edu/mba/admissions/application-process",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "hbs-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-09",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hbs.edu/mba/admissions/application-dates",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-10",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hbs.edu/mba/admissions/application-dates",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance."
+        },
+        {
+          "id": "hbs-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-05",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hbs.edu/mba/admissions/application-dates",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-25",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hbs.edu/mba/admissions/application-dates",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. HBS solo tiene 2 rondas; después de R2 no se aceptan aplicaciones. Hora límite MEDIODÍA ET, no 5 PM."
+        },
+        {
+          "id": "hbs-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-03",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "estimado",
+            "date_basis": "R1 de 2024-25, 2025-26 y 2026-27 cayó el 4-sep-2024, 3-sep-2025 y 9-sep-2026 (rango 3–9 de septiembre); se toma el 3. Hora 12:00 PM ET es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-10",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1 fue 10-dic en 2024, 2025 y 2026; se toma el 10. Re-verificar cuando HBS publique el ciclo 2027-28 (suele ser mayo-junio).",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Dos años reales. Método del caso puro. Umbral TOEFL práctico más alto del grupo (109). Solo 2 rondas: si se pierde R2 de enero, no hay R3."
+    },
+    {
+      "id": "booth",
+      "name": "The University of Chicago Booth School of Business",
+      "short_name": "Booth",
+      "country": "US",
+      "region": "us",
+      "city": "Chicago, IL",
+      "duration_months": 21,
+      "duration_note": "Programa de dos años (6 trimestres), ~21 meses con verano intermedio.",
+      "website": "https://www.chicagobooth.edu/mba/full-time",
+      "admissions_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+      "tuition": {
+        "amount": 94720,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition $89,976 + Student Services $1,560 + Administrative $3,100 + transcript $84 (9 meses, Class of 2028). Total costo de asistencia: $132,449 (seguro médico 'por determinar', no incluido).",
+        "source_url": "https://chicagobooth.edu/mba/full-time/admissions/cost",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 37729,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Housing & food $26,010 · personal $7,770 · transporte $1,800 · computadora $1,600 · libros $549 (9 meses).",
+        "source_url": "https://chicagobooth.edu/mba/full-time/admissions/cost",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "'Candidates may also be required to submit an English language proficiency test score.' Históricamente: TOEFL/IELTS/PTE requerido salvo título con instrucción en inglés; sin mínimo publicado.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → asumir requerido. Confirmar condiciones exactas en el portal de aplicación.",
+        "source_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE; sin mínimo; no acepta superscores.",
+        "source_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "2 ensayos (~250 palabras c/u en ciclos recientes) + opcional; verificar prompts 2026-27 en el portal.",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas.",
+        "interview": "Por invitación; con alumni o estudiante de 2º año.",
+        "source_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "booth-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-15",
+            "time": "23:59",
+            "tz": "America/Chicago",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-03",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/chicago-booth-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance."
+        },
+        {
+          "id": "booth-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-07",
+            "time": "23:59",
+            "tz": "America/Chicago",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-25",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/chicago-booth-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. Es el deadline más tardío de las 4 de EE.UU. (7-ene)."
+        },
+        {
+          "id": "booth-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-04-01",
+            "time": "23:59",
+            "tz": "America/Chicago",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.chicagobooth.edu/mba/full-time/admissions/requirements",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-20",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/chicago-booth-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Baja probabilidad para internacionales."
+        },
+        {
+          "id": "booth-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-15",
+            "time": "23:59",
+            "tz": "America/Chicago",
+            "date_source": "estimado",
+            "date_basis": "R1 de 2024-25, 2025-26 y 2026-27 cayó el 19-sep-2024, 16-sep-2025 y 15-sep-2026 (rango 15–19 de septiembre); se toma el 15. Hora 11:59 PM CT es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-03",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1 fue 5-dic-2024, 4-dic-2025 y 3-dic-2026; se toma el 3. Re-verificar cuando Booth publique el ciclo 2027-28.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Dos años reales, currículo flexible, muy fuerte en finanzas y analytics. Deadline de R2 más holgado (7-ene, 11:59 PM CT)."
+    },
+    {
+      "id": "kellogg",
+      "name": "Northwestern University — Kellogg School of Management",
+      "short_name": "Kellogg",
+      "country": "US",
+      "region": "us",
+      "city": "Evanston, IL",
+      "duration_months": 21,
+      "duration_note": "Two-Year MBA, ~21 meses con verano intermedio. (Kellogg también ofrece One-Year MBA de 12 meses, que exige prerrequisitos; aquí se registra el de dos años.)",
+      "website": "https://www.kellogg.northwestern.edu/programs/full-time-mba/",
+      "admissions_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+      "tuition": {
+        "amount": 88536,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition Two-Year MBA primer año $88,536. Total estimado primer año: $130,072.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/financial-aid/ft-fin-aid/",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 41536,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Food and housing $22,941 + cuotas y otros gastos; total no-tuition ≈ $41,536 (primer año).",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/financial-aid/ft-fin-aid/",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "TOEFL / IELTS / Duolingo para no nativos. Exención si: título en EE.UU., título con instrucción exclusivamente en inglés, o ≥2 años consecutivos de trabajo en país angloparlante en los últimos 5. Sin mínimo publicado.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM y trabajo en México → ninguna exención aplica; requerido.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/ft-admissions/ft-international-candidates/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE de una sola sesión (sin superscore); sin mínimo.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/ft-admissions/ft-how-to-apply/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "1 ensayo escrito de 550 palabras (dos partes) + video essay de 5 preguntas, debido 96 h después del deadline.",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas; idealmente una del supervisor actual.",
+        "interview": "Todas virtuales; invitaciones rolling.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/ft-admissions/ft-how-to-apply/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "kellogg-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-09",
+            "time": "17:00",
+            "tz": "America/Chicago",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-09",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance."
+        },
+        {
+          "id": "kellogg-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-06",
+            "time": "17:00",
+            "tz": "America/Chicago",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-24",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. Video essay hasta 96 h después."
+        },
+        {
+          "id": "kellogg-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-03-31",
+            "time": "17:00",
+            "tz": "America/Chicago",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-12",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.kellogg.northwestern.edu/programs/full-time-mba/admissions/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Kellogg recomienda R1/R2 a internacionales por visa."
+        },
+        {
+          "id": "kellogg-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-09",
+            "time": "17:00",
+            "tz": "America/Chicago",
+            "date_source": "estimado",
+            "date_basis": "R1 de 2024-25, 2025-26 y 2026-27 cayó el 11-sep-2024, 10-sep-2025 y 9-sep-2026 (rango 9–11 de septiembre); se toma el 9. Hora 5 PM CT es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-09",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1 fue 11-dic-2024, 10-dic-2025 y 9-dic-2026; se toma el 9. Re-verificar cuando Kellogg publique el ciclo 2027-28.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Dos años reales, cultura colaborativa, fuerte en marketing y consultoría. Video essay es un frente adicional de preparación oral en inglés."
+    },
+    {
+      "id": "mit-sloan",
+      "name": "MIT Sloan School of Management",
+      "short_name": "MIT Sloan",
+      "country": "US",
+      "region": "us",
+      "city": "Cambridge, MA",
+      "duration_months": 21,
+      "duration_note": "Dos años full-time (4 semestres) con verano intermedio; ~21 meses.",
+      "website": "https://mitsloan.mit.edu/mba",
+      "admissions_url": "https://mitsloan.mit.edu/mba/admissions/how-to-apply",
+      "tuition": {
+        "amount": 91892,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition $91,892 incluye cuota obligatoria del programa $2,200/año y course packs (libros aparte).",
+        "source_url": "https://mitsloan.mit.edu/mba/admissions/financing-your-education",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 54540,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "ESTIMADO: total costo de asistencia reportado por fuentes secundarias $146,432 − tuition $91,892. El desglose oficial lo fija MIT Student Financial Services; verificar.",
+        "source_url": "https://www.joinleland.com/library/a/mit-sloan-mba-cost-breakdown",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "MIT Sloan NO acepta TOEFL ni IELTS: 'English language ability is assessed during the interview process.'",
+        "waiver_possible": true,
+        "waiver_note": "No hay examen de inglés que presentar; el inglés se evalúa en la entrevista y en los dos videos. Esto quita a MIT del frente TOEFL pero sube el peso del frente de inglés oral.",
+        "source_url": "https://mitsloan.mit.edu/mba/admissions/frequently-asked-questions",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT (Focus o 10ª ed.) o GRE obligatorio antes del deadline; se acepta auto-reporte.",
+        "source_url": "https://mitsloan.mit.edu/mba/admissions/how-to-apply",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "Cover letter de ≤300 palabras (formato carta de negocios) + Video 1 (≤90 s, una toma) + Video 2 (pregunta aleatoria, una toma).",
+        "recommendations": 1,
+        "recommendations_note": "Una carta (idealmente manager) + datos de contacto de 2 referencias profesionales adicionales.",
+        "interview": "Por invitación; conductual. R1 entrevistas oct-dic; R2 feb-mar.",
+        "source_url": "https://mitsloan.mit.edu/mba/admissions/how-to-apply",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "mit-sloan-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-29",
+            "time": "15:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mitsloan.mit.edu/mba/admissions/how-to-apply",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-10",
+            "date_source": "estimado",
+            "date_basis": "El sitio oficial dice 'Mid-December 2026' sin día. Histórico: 12-dic-2024. Se toma el 10-dic como extremo temprano de 'mid-December'.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance. Hora límite 3 PM ET."
+        },
+        {
+          "id": "mit-sloan-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-12",
+            "time": "15:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://mitsloan.mit.edu/mba/admissions/how-to-apply",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-04-01",
+            "date_source": "estimado",
+            "date_basis": "El sitio oficial dice 'Early April 2027' sin día; se toma el 1-abr como extremo temprano.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. Es el R2 más tardío del grupo de EE.UU. (12-ene) — regala una semana. Solo 2 rondas."
+        },
+        {
+          "id": "mit-sloan-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-29",
+            "time": "15:00",
+            "tz": "America/New_York",
+            "date_source": "estimado",
+            "date_basis": "R1 de 2024-25, 2025-26 y 2026-27 cayó el 30-sep-2024, 29-sep-2025 y 29-sep-2026 (rango 29–30 de septiembre); se toma el 29. Hora 3 PM ET es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-10",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1: 12-dic-2024, 'December 2025', 'Mid-December 2026'; se toma el 10-dic como extremo temprano. Re-verificar cuando MIT publique el ciclo 2027-28.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Dos años reales. Sin TOEFL/IELTS (único del grupo). Cover letter + videos en vez de ensayos largos. R2 el 12-ene: el deadline más tardío de EE.UU."
+    },
+    {
+      "id": "columbia",
+      "name": "Columbia Business School",
+      "short_name": "Columbia",
+      "country": "US",
+      "region": "us",
+      "city": "New York, NY",
+      "duration_months": 20,
+      "duration_note": "Entrada de agosto: ~20 meses (dos años con verano de prácticas). Entrada de enero (J-Term): 16 meses, sin verano de prácticas.",
+      "website": "https://business.columbia.edu/mba",
+      "admissions_url": "https://academics.business.columbia.edu/admissions/mba/options-deadlines",
+      "tuition": {
+        "amount": 93908,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition ≈ $93,908 (1er año, entrada de agosto). Presupuesto total 1er año ≈ $143,030. Cifras reportadas por fuentes secundarias; el sitio oficial bloquea la lectura automatizada (403) — verificar a mano en business.columbia.edu/financial-aid.",
+        "source_url": "https://www.mim-essay.com/columbia-mba-fees",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 49122,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "ESTIMADO: $143,030 − $93,908 (cuotas, seguro, libros, vivienda, comida, personal, transporte). Verificar en sitio oficial.",
+        "source_url": "https://www.mim-essay.com/columbia-mba-fees",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "TOEFL/IELTS/Duolingo NO requeridos si el título fue íntegramente en inglés; si la instrucción previa no fue en inglés, 'strongly recommended' y el inglés se evalúa también en entrevista.",
+        "waiver_possible": true,
+        "waiver_note": "Para título UNAM: no es obligatorio formalmente pero sí fuertemente recomendado. Tratarlo como requerido en la planificación (no regalar el frente TOEFL). Confirmar en el portal.",
+        "source_url": "https://www.englishaidol.com/en/blog/english-test-requirements-for-columbia-business-school-mba-2026",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT, GRE o Executive Assessment.",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "1 short answer (objetivo profesional, 50 palabras) + 3 ensayos (~500/250/250 palabras en ciclos recientes) + opcional. Verificar prompts 2026-27.",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas.",
+        "interview": "Por invitación; con alumni.",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "columbia-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1 (Early Decision)",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-09",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-14",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.stacyblackman.com/blog/columbia-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance. R1 de Columbia es Early Decision: compromiso vinculante + depósito no reembolsable de $6,000."
+        },
+        {
+          "id": "columbia-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-05",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-24",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.stacyblackman.com/blog/columbia-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. Hora límite MEDIODÍA ET. Último round con prioridad para financiamiento institucional."
+        },
+        {
+          "id": "columbia-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-03-29",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-12",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.stacyblackman.com/blog/columbia-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Sin prioridad de beca."
+        },
+        {
+          "id": "columbia-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-03",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "estimado",
+            "date_basis": "R1 (entrada agosto) de 2024-25, 2025-26 y 2026-27 cayó el 10-sep-2024, 3-sep-2025 y 9-sep-2026 (rango 3–10 de septiembre); se toma el 3. Hora 12:00 PM ET es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-14",
+            "date_source": "estimado",
+            "date_basis": "Única fecha de decisión R1 confirmada: 14-dic-2026; ciclos anteriores publicaron solo 'rolling'. Se toma el 14-dic. Re-verificar cuando CBS publique el ciclo 2027-28.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1. Ojo: R1 de Columbia es Early Decision vinculante — si no es primera opción, la ronda equivalente es R2 de enero 2028."
+        },
+        {
+          "id": "columbia-2028jan-r1",
+          "intake": "2028-jan",
+          "round": "R1",
+          "label": "J-Term Round 1 (entrada enero 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-06-17",
+            "time": "12:00",
+            "tz": "America/New_York",
+            "date_source": "estimado",
+            "date_basis": "J-Term R1 cayó el 18-jun-2024 y 17-jun-2026 (2025-26 no publicó fecha R1 separada, solo R2 13-ago-2025); se toma el 17-jun. Hora 12:00 PM ET.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-07-31",
+            "date_source": "estimado",
+            "date_basis": "Decisión J-Term R1 2026 fue 'By July 31, 2026'; se toma el 31-jul.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Opción alternativa de 16 meses sin verano de prácticas, para enero 2028. No la toma ninguna vía por defecto; se registra para que exista en el comparador."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Entrada de agosto ~20 meses, J-Term 16 meses sin prácticas. Fuerte en finanzas y en Nueva York. TOEFL formalmente no obligatorio pero recomendado para UNAM. R1 es Early Decision vinculante. Sitio oficial bloquea lectura automatizada: varios datos vienen de fuentes secundarias y están marcados para verificar a mano."
+    },
+    {
+      "id": "stanford-gsb",
+      "name": "Stanford Graduate School of Business",
+      "short_name": "Stanford GSB",
+      "country": "US",
+      "region": "us",
+      "city": "Stanford, CA",
+      "duration_months": 21,
+      "duration_note": "Dos años full-time (6 trimestres) con verano intermedio; ~21 meses.",
+      "website": "https://www.gsb.stanford.edu/programs/mba",
+      "admissions_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+      "tuition": {
+        "amount": 90030,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Tuition $89,187 + health fee $843 (soltero). Total costo de asistencia: $140,940 (incluye seguro médico $8,808).",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/tuition-financial-aid/cost-attendance",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 50910,
+        "currency": "USD",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Housing $22,152 + living $19,950 (renta, comida, personal) + seguro médico $8,808 (soltero).",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/tuition-financial-aid/cost-attendance",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "TOEFL / IELTS / PTE obligatorio salvo título (licenciatura o posgrado) íntegramente en inglés. Mínimos: TOEFL iBT 100 (escala nueva 5.0 desde 21-ene-2026), IELTS 7.0, PTE 68. Ciudadanía y experiencia laboral NO eximen. PTE online no se acepta.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → requerido. Mínimo duro TOEFL 100 (el único del grupo de EE.UU. con mínimo explícito).",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/test-scores/english-language-proficiency",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE, una sola sesión, sin superscore, sin mínimo, sin preferencia.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "2 ensayos: 'What matters most to you, and why?' (≤650 palabras) y 'Why Stanford?' (≤350).",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas (una de supervisor actual o reciente).",
+        "interview": "Por invitación; con alumni, conductual.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "stanford-gsb-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-09",
+            "time": "16:00",
+            "tz": "America/Los_Angeles",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-09",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance."
+        },
+        {
+          "id": "stanford-gsb-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-06",
+            "time": "16:00",
+            "tz": "America/Los_Angeles",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-04-01",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. Hora límite 4 PM PT."
+        },
+        {
+          "id": "stanford-gsb-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-04-07",
+            "time": "16:00",
+            "tz": "America/Los_Angeles",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-27",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Baja probabilidad para internacionales."
+        },
+        {
+          "id": "stanford-gsb-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (ciclo 2027-28)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-09",
+            "time": "16:00",
+            "tz": "America/Los_Angeles",
+            "date_source": "estimado",
+            "date_basis": "R1 de 2024-25, 2025-26 y 2026-27 cayó el 10-sep-2024, 9-sep-2025 y 9-sep-2026 (rango 9–10 de septiembre); se toma el 9. Hora 4 PM PT es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-12-05",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1: 5-dic-2024, 10-dic-2025, 9-dic-2026; se toma el 5. Re-verificar cuando GSB publique el ciclo 2027-28.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Dos años reales. Admisión más selectiva del grupo. Ensayo 'What matters most' de 650 palabras es el ensayo más personal del ciclo: candidato natural para el banco de historias. TOEFL con mínimo duro 100."
+    },
+    {
+      "id": "lbs",
+      "name": "London Business School",
+      "short_name": "LBS",
+      "country": "UK",
+      "region": "eu",
+      "city": "London",
+      "duration_months": 21,
+      "duration_note": "Programa flexible de 15, 18 o 21 meses (salida a elección); la tuition cubre el programa completo sin importar el punto de salida. Cumple 'dos años fuera' en la versión de 21 meses.",
+      "website": "https://www.london.edu/masters-degrees/mba",
+      "admissions_url": "https://www.london.edu/masters-degrees/mba/apply",
+      "tuition": {
+        "amount": 123950,
+        "currency": "GBP",
+        "period": "total",
+        "academic_year": "2026 intake",
+        "note": "£123,950 por el programa completo (intake 2026; el de 2027 no está publicado) + Student Association £400. Commitment fee £3,500 (~1 mes tras oferta) + reservation fee £6,500 (fin de mayo), ambos no reembolsables y deducibles.",
+        "source_url": "https://www.london.edu/masters-degrees/mba/fees-financing-and-scholarships",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academic_year": null,
+        "note": "[pendiente] LBS no publica estimado de costo de vida en la página de fees. Buscar en la guía de 'living in London' del sitio o usar el estimado de visa UK (£1,483/mes en Londres, 9 meses).",
+        "source_url": "https://www.london.edu/masters-degrees/mba/fees-financing-and-scholarships",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "Prueba de inglés obligatoria salvo hablantes nativos de países de mayoría angloparlante. Acepta IELTS (mín. 7.0, 6.5 por componente), TOEFL (mín. 100; L20/S20/R19/W24), PTE Academic, Cambridge CPE/CAE, Duolingo. Válida si se tomó dentro de los 2 años previos al inicio en agosto.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → requerido. Mínimo TOEFL 100 con componente de Writing 24.",
+        "source_url": "https://admissionsblog.london.edu/lbs-guide-gmat-gre-english-language-tests/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE (<5 años). Promedio ~645 (rango 555–805); mínimo usual ~555. GRE: preferible >160 en verbal y quant. Pueden pedir repetir.",
+        "source_url": "https://www.london.edu/masters-degrees/mba/apply",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "3 preguntas de ensayo: 500 palabras, 200 palabras y 1 opcional de 500.",
+        "recommendations": 1,
+        "recommendations_note": "Un referee profesional.",
+        "interview": "Por invitación; con alumni, en persona o virtual; incluye presentación breve.",
+        "source_url": "https://www.london.edu/masters-degrees/mba/apply",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "lbs-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-03",
+            "time": "17:00",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/london-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-11-26",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/london-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance. Deadlines 17:00 hora UK; decisiones por email antes de 23:30 UK."
+        },
+        {
+          "id": "lbs-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-06",
+            "time": "17:00",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/london-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-04-01",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/london-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. 17:00 UK = 11:00 CDMX."
+        },
+        {
+          "id": "lbs-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-03-22",
+            "time": "17:00",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/london-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-06-03",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/london-business-school-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Menos becas; visa UK más apretada."
+        },
+        {
+          "id": "lbs-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (intake 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-03",
+            "time": "17:00",
+            "tz": "Europe/London",
+            "date_source": "estimado",
+            "date_basis": "R1 de los intakes 2025, 2026 y 2027 cayó el 6-sep-2024, 5-sep-2025 y 3-sep-2026 (rango 3–6 de septiembre); se toma el 3. 17:00 UK es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-11-26",
+            "date_source": "estimado",
+            "date_basis": "Decisión de R1: 28-nov-2024, 27-nov-2025, 26-nov-2026; se toma el 26. Re-verificar cuando LBS abra la aplicación del intake 2028 (agosto 2027).",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Única europea de hasta 21 meses con salida flexible (15/18/21). Admitidos se consideran automáticamente para becas. Una sola referencia. Tuition total en libras: el costo total más alto del grupo europeo."
+    },
+    {
+      "id": "iese",
+      "name": "IESE Business School, Universidad de Navarra",
+      "short_name": "IESE",
+      "country": "ES",
+      "region": "eu",
+      "city": "Barcelona",
+      "duration_months": 19,
+      "duration_note": "Programa de dos años académicos (septiembre a mayo del segundo año, con verano de prácticas): ~19-20 meses. La otra europea que cumple 'dos años fuera'.",
+      "website": "https://www.iese.edu/mba/",
+      "admissions_url": "https://www.iese.edu/mba/admissions-fees/",
+      "tuition": {
+        "amount": 114000,
+        "currency": "EUR",
+        "period": "total",
+        "academic_year": "2026 intake",
+        "note": "€114,000 programa completo (intake sept-2026; el de 2027 no está publicado): commitment fee €4,500 + installment €5,500 + año 1 €47,000 + año 2 €57,000.",
+        "source_url": "https://www.iese.edu/mba/admissions-fees/",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": null,
+        "currency": "EUR",
+        "period": "year",
+        "academic_year": null,
+        "note": "[pendiente] No leído de la página de fees. IESE publica un presupuesto orientativo de vida en Barcelona en su sección de financing; verificar.",
+        "source_url": "https://www.iese.edu/mba/admissions-fees/",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "Obligatorio demostrar inglés: TOEFL ≥100, IELTS ≥7.5, PTE Academic ≥68 (C1) o Cambridge CPE (mín. B).",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → requerido. Nota: IELTS 7.5 es más exigente que en LBS (7.0); TOEFL 100 es igual.",
+        "source_url": "https://www.iese.edu/mba/admissions-fees/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE obligatorio para todos; GMAT no mayor a 5 años (edición actual o anterior).",
+        "source_url": "https://www.iese.edu/mba/admissions-fees/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "Ensayos obligatorios en línea + video essays en plataforma Kira.",
+        "recommendations": 1,
+        "recommendations_note": "Una carta.",
+        "interview": "Por invitación; entrevista con admisiones/alumni. Revisión continua: cada 2 semanas; ~6 semanas de envío a decisión.",
+        "source_url": "https://www.iese.edu/mba/admissions-fees/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "iese-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-23",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-11-23",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance. Mejor ronda para becas."
+        },
+        {
+          "id": "iese-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2027-01-07",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-15",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2027-R2. Revisión cada 2 semanas: enviar antes del deadline adelanta la decisión."
+        },
+        {
+          "id": "iese-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-03-09",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-04-30",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Pocas becas."
+        },
+        {
+          "id": "iese-2027-r4",
+          "intake": "2027-fall",
+          "round": "R4",
+          "label": "Round 4",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-05-06",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-06-11",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.iese.edu/mba/admissions-fees/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Última ronda; cupo y becas mínimos."
+        },
+        {
+          "id": "iese-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (intake 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-23",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "estimado",
+            "date_basis": "R1 de los intakes 2025, 2026 y 2027 cayó el 26-sep-2024 (fuente secundaria), 26-sep-2025 (Clear Admit/GMAT Club) y 23-sep-2026 (oficial); rango 23–26 de septiembre; se toma el 23. 23:59 Barcelona es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-11-23",
+            "date_source": "estimado",
+            "date_basis": "Decisión R1 2026-27: 23-nov-2026 (única confirmada); IESE decide en ~6 semanas. Se toma el 23-nov. Re-verificar cuando IESE publique el intake 2028.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "Dos años reales en Europa (la otra junto con LBS). Caso + inglés/español: Barcelona facilita logística y costo de vida vs Londres. IELTS 7.5 / TOEFL 100. Revisión continua cada 2 semanas: a igualdad de ronda, enviar temprano ayuda."
+    },
+    {
+      "id": "insead",
+      "name": "INSEAD",
+      "short_name": "INSEAD",
+      "country": "FR",
+      "region": "eu",
+      "city": "Fontainebleau / Singapur",
+      "duration_months": 10,
+      "duration_note": "10 meses. Dos entradas al año: agosto (termina julio siguiente) y enero (termina diciembre, con verano de prácticas opcional).",
+      "website": "https://www.insead.edu/master-programmes/mba",
+      "admissions_url": "https://www.insead.edu/master-programmes/mba/admissions",
+      "tuition": {
+        "amount": 109860,
+        "currency": "EUR",
+        "period": "total",
+        "academic_year": "Aug 2026 / Jan 2027 intakes",
+        "note": "€109,860 programa completo, impuestos incluidos (intakes ago-2026 y ene-2027; ago-2027 aún no publicado). Primer pago €12,000 no reembolsable ~4 semanas tras la oferta. Incluye seguro médico y materiales.",
+        "source_url": "https://www.insead.edu/master-programmes/master-business-administration/financing",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 30000,
+        "currency": "EUR",
+        "period": "total",
+        "academic_year": "2026-27",
+        "note": "Estimado oficial para 10 meses, soltero: Fontainebleau €30,000 (alojamiento €11,000, comidas €6,000, transporte €750, otros €12,250); Singapur €32,000.",
+        "source_url": "https://www.insead.edu/master-programmes/master-business-administration/financing",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "Fluidez en inglés obligatoria. No nativos: TOEFL / IELTS / PTE Academic vigente, O evidencia de título universitario íntegramente en inglés, O año de intercambio académico con currículo 100% en inglés. Además INSEAD exige un segundo idioma a la entrada y un tercero básico a la salida.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → examen requerido. Ventaja: español cuenta como el segundo idioma de entrada; el requisito de tercer idioma (básico) se cubre durante el programa.",
+        "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE, enviado directo a INSEAD, válido 5 años, antes del deadline de la ronda.",
+        "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "3 ensayos de motivación (500, 400 y 300 palabras) + 2 preguntas de descripción de puesto (500 y 300).",
+        "recommendations": 2,
+        "recommendations_note": "Dos obligatorias + una opcional.",
+        "interview": "Por invitación; dos entrevistas con alumni, presenciales donde haya alumni.",
+        "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "insead-2027aug-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1 (entrada agosto 2027)",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-15",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-11-20",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/insead-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance."
+        },
+        {
+          "id": "insead-2027aug-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2 (entrada agosto 2027)",
+          "ord": 2,
+          "deadline": {
+            "date": "2026-11-03",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-01-22",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/insead-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "NO es la ronda de enero: cae el 3-nov, antes del go/no-go. Por eso la vía 2027-R2 usa R3."
+        },
+        {
+          "id": "insead-2027aug-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3 (entrada agosto 2027)",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-01-19",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-19",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/insead-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "via": "2027-r2",
+          "notes": "Ronda objetivo vía 2027-R2 (equivalente de enero). 23:59 hora de Francia."
+        },
+        {
+          "id": "insead-2027aug-r4",
+          "intake": "2027-fall",
+          "round": "R4",
+          "label": "Round 4 (entrada agosto 2027)",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-03-09",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.insead.edu/master-programmes/mba/admissions",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-07",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/insead-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Última ronda; pocas becas."
+        },
+        {
+          "id": "insead-2028jan-r1",
+          "intake": "2028-jan",
+          "round": "R1",
+          "label": "Round 1 (entrada enero 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-03-17",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "estimado",
+            "date_basis": "Entrada enero 2027 tuvo R1 el 17-mar-2026; entrada enero 2026 tuvo R3 el 17-jun-2025 (mismo patrón mar/abr/jun/ago). Solo un ciclo completo verificado; se toma la misma fecha. Re-verificar cuando INSEAD publique la entrada enero 2028.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-05-14",
+            "date_source": "estimado",
+            "date_basis": "Decisión R1 entrada ene-2027: 15-may-2026; se toma el 14-may.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Entrada intermedia (inicia enero 2028, termina diciembre 2028). No la toma ninguna vía por defecto."
+        },
+        {
+          "id": "insead-2028jan-r4",
+          "intake": "2028-jan",
+          "round": "R4",
+          "label": "Round 4 (entrada enero 2028)",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-08-04",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "estimado",
+            "date_basis": "Entrada enero 2027 tuvo R4 el 4-ago-2026 (Clear Admit; el sitio oficial muestra además un 'final' 25-ago-2026). Un ciclo verificado; se toma el 4-ago.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-10-08",
+            "date_source": "estimado",
+            "date_basis": "Decisión R4 entrada ene-2027: 9-oct-2026; se toma el 8-oct.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Última ronda de la entrada enero 2028."
+        },
+        {
+          "id": "insead-2028aug-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (entrada agosto 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-15",
+            "time": "23:59",
+            "tz": "Europe/Paris",
+            "date_source": "estimado",
+            "date_basis": "R1 de entrada agosto: 16-sep-2025 (P&Q) y 15-sep-2026 (oficial); dos ciclos; se toma el 15. 23:59 Francia es el patrón.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-11-19",
+            "date_source": "estimado",
+            "date_basis": "Decisión R1 ago-2027: 20-nov-2026; ago-2026: 'by 21-nov-2025'; se toma el 19-nov.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2028-r1",
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "10 meses, el más corto y el más internacional. Español cubre el segundo idioma de entrada. Ojo con la numeración: la ronda de enero es R3, no R2. Dos campus (Fontainebleau / Singapur) y entrada en enero como alternativa intermedia."
+    },
+    {
+      "id": "ie",
+      "name": "IE Business School — International MBA",
+      "short_name": "IE",
+      "country": "ES",
+      "region": "eu",
+      "city": "Madrid",
+      "duration_months": 11,
+      "duration_note": "International MBA de 11 meses (formato estándar) o 15 meses (con periodo de prácticas/intercambio). Entradas en septiembre y enero.",
+      "website": "https://www.ie.edu/business-school/programs/mba/international-mba/",
+      "admissions_url": "https://www.ie.edu/business-school/programs/full-time/international-mba/admissions-fees/",
+      "tuition": {
+        "amount": 89900,
+        "currency": "EUR",
+        "period": "total",
+        "academic_year": "2026-27",
+        "note": "€89,900 (11 o 15 meses, se revisa anualmente) + €1,200 aportación única a IE Foundation. Cifra de fuentes secundarias: el sitio de IE bloquea la lectura automatizada (bucle de redirecciones); verificar a mano.",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/ie-business-school-mba-application-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": null,
+        "currency": "EUR",
+        "period": "year",
+        "academic_year": null,
+        "note": "[pendiente] No verificado. Madrid suele ser más barato que Londres/París; IE publica un presupuesto orientativo en su sección de admisiones.",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/ie-business-school-mba-application-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "TOEFL ≥100, IELTS ≥7.0, Duolingo ≥130 o Cambridge Advanced. Exención si el grado fue en inglés o si se ha vivido/trabajado en país angloparlante los últimos 2 años.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM y trabajo en México → requerido. Fuente secundaria; confirmar en languagerequirements.ie.edu.",
+        "source_url": "https://languagerequirements.ie.edu/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT, GRE o ieGAT (examen propio de IE, gratuito, presencial u online).",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/ie-business-school-mba-application-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "Respuestas de ensayo en línea + Kira Assessment (20–30 min en video).",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas.",
+        "interview": "Entrevista de admisión tras la revisión inicial; decisión 1–2 semanas después de completar todo.",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/ie-business-school-mba-application-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "ie-2027-rolling",
+          "intake": "2027-fall",
+          "round": "rolling",
+          "label": "Admisión continua (entrada septiembre 2027)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-01-15",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "estimado",
+            "date_basis": "IE NO tiene rondas: admisión rolling y cupo por estricto orden de admisión. Esta fecha es un límite INTERNO de planificación alineado con la vía 2027-R2 (misma quincena que las R2 de EE.UU.), no un deadline de la escuela. Cuanto antes, mejor.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2027-r2",
+          "notes": "Vía 2027-R2 (fecha interna). Rolling: aplicar en cuanto exista GMAT+TOEFL."
+        },
+        {
+          "id": "ie-2028jan-rolling",
+          "intake": "2028-jan",
+          "round": "rolling",
+          "label": "Admisión continua (entrada enero 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-01",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "estimado",
+            "date_basis": "Rolling. Límite interno de planificación: ~4 meses antes de la entrada de enero 2028, para visa y cupo. No es deadline de la escuela.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Entrada intermedia enero 2028. Rolling."
+        },
+        {
+          "id": "ie-2028-rolling",
+          "intake": "2028-fall",
+          "round": "rolling",
+          "label": "Admisión continua (entrada septiembre 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-15",
+            "time": "23:59",
+            "tz": "Europe/Madrid",
+            "date_source": "estimado",
+            "date_basis": "Rolling. Límite interno de planificación alineado con la vía 2028-R1 (R1 de EE.UU. y Europa caen en la primera quincena de septiembre). No es deadline de la escuela.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2028-r1",
+          "notes": "Vía 2028-R1 (fecha interna)."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "11 meses, Madrid, el más flexible y barato del grupo europeo. Sin rondas: el calendario de IE lo fija uno mismo, y aquí las fechas son internas (estimado). Acepta ieGAT propio además de GMAT/GRE."
+    },
+    {
+      "id": "hec-paris",
+      "name": "HEC Paris MBA",
+      "short_name": "HEC Paris",
+      "country": "FR",
+      "region": "eu",
+      "city": "Jouy-en-Josas (París)",
+      "duration_months": 16,
+      "duration_note": "16 meses (formato estándar); la entrada de enero permite un acelerado de 12. Entradas en septiembre y enero.",
+      "website": "https://www.hec.edu/en/mba-programs/mba",
+      "admissions_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+      "tuition": {
+        "amount": 102000,
+        "currency": "EUR",
+        "period": "total",
+        "academic_year": "Sep 2026 / Jan 2027 intakes",
+        "note": "€102,000 programa completo (intakes sep-2026 y ene-2027), depósito €9,000. La página oficial de fees muestra la cifra en imagen; el número viene de fuentes secundarias. Verificar a mano.",
+        "source_url": "https://www.mim-essay.com/hec-paris-mba-fees",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 25300,
+        "currency": "EUR",
+        "period": "total",
+        "academic_year": "2026-27",
+        "note": "Estimado ~€25,300 para 16 meses (fuente secundaria, basada en la tabla oficial que está en imagen). Verificar.",
+        "source_url": "https://www.mim-essay.com/hec-paris-mba-fees",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "No nativos sin título en inglés: TOEFL nivel C1 (5/6 en escala nueva), IELTS 7.0 (mín. 6.5 por parte), TOEIC 340 S&W + 850 L&R, Cambridge 185 (mín. 176), PTE 72, Duolingo 135. Menos de 2 años.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → requerido. IELTS 7.0 es el umbral más accesible del grupo europeo.",
+        "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/requirements",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT / GMAT Focus / EA (<5 años) o GRE. Sin mínimo; promedio de la clase 635.",
+        "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/requirements",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "Ensayos completos (varios prompts; verificar en portal).",
+        "recommendations": 2,
+        "recommendations_note": "Dos cartas.",
+        "interview": "Dos entrevistas con alumni tras preselección.",
+        "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/requirements",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "hec-2027sep-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1 (entrada septiembre 2027)",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-08-16",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-09-18",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ya pasó (16-ago-2026). Las rondas 1-4 sirven a la vez a la entrada de enero 2027."
+        },
+        {
+          "id": "hec-2027sep-r4",
+          "intake": "2027-fall",
+          "round": "R4",
+          "label": "Round 4 (entrada septiembre 2027)",
+          "ord": 4,
+          "deadline": {
+            "date": "2026-11-15",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-18",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Cae el mismo día que el go/no-go; no es la ronda objetivo."
+        },
+        {
+          "id": "hec-2027sep-r5",
+          "intake": "2027-fall",
+          "round": "R5",
+          "label": "Round 5 (entrada septiembre 2027)",
+          "ord": 5,
+          "deadline": {
+            "date": "2027-01-11",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-02-19",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "via": "2027-r2",
+          "notes": "Ronda objetivo vía 2027-R2 (equivalente de enero). Sin hora publicada; asumir 23:59 París."
+        },
+        {
+          "id": "hec-2027sep-r7",
+          "intake": "2027-fall",
+          "round": "R7",
+          "label": "Round 7 (entrada septiembre 2027)",
+          "ord": 7,
+          "deadline": {
+            "date": "2027-03-15",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-04-16",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Última ronda numerada; después admisión rolling hasta ~17-may-2027 (decisión 18-jun)."
+        },
+        {
+          "id": "hec-2028jan-final",
+          "intake": "2028-jan",
+          "round": "R4",
+          "label": "Último deadline (entrada enero 2028)",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-11-15",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.hec.edu/en/mba-executive-mba/mba/admissions/application-deadlines",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Publicado como deadline de la entrada enero 2028 (rolling). Entrada intermedia."
+        },
+        {
+          "id": "hec-2028sep-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (entrada septiembre 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-08-16",
+            "date_source": "estimado",
+            "date_basis": "R1 de entrada septiembre: 17-ago-2025 y 16-ago-2026 (dos ciclos); se toma el 16-ago. Re-verificar cuando HEC publique 2028.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-09-17",
+            "date_source": "estimado",
+            "date_basis": "Decisión R1: 19-sep-2025, 18-sep-2026; se toma el 17-sep.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2028-r1",
+          "notes": "Ronda objetivo vía 2028-R1 (R1 de agosto; HEC empieza antes que EE.UU.)."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "16 meses (punto medio entre un año y dos). Rondas mensuales: el deadline de enero es R5 (11-ene). La R1 de 2028 cae en agosto, un mes antes que las de EE.UU."
+    },
+    {
+      "id": "oxford-said",
+      "name": "University of Oxford — Saïd Business School",
+      "short_name": "Oxford Saïd",
+      "country": "UK",
+      "region": "eu",
+      "city": "Oxford",
+      "duration_months": 12,
+      "duration_note": "12 meses (septiembre a septiembre).",
+      "website": "https://www.sbs.ox.ac.uk/programmes/mbas/oxford-mba",
+      "admissions_url": "https://www.sbs.ox.ac.uk/programmes/mbas/oxford-mba#how-apply",
+      "tuition": {
+        "amount": 94120,
+        "currency": "GBP",
+        "period": "total",
+        "academic_year": "2027-28",
+        "note": "£94,120 course fee 2027-28 (dato del sitio oficial vía búsqueda; sbs.ox.ac.uk devuelve 403 a lectura automatizada; verificar a mano).",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/mbas/mba/how-apply",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academic_year": null,
+        "note": "[pendiente] Oxford publica 'living costs' en la guía de graduados de la universidad; no leído.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/mbas/mba/application-requirements",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "IELTS 7.5 (mín. 7.0 por componente) o TOEFL iBT 110 (L22/R24/W24/S25, solo exámenes anteriores al 21-ene-2026), C1 Advanced o C2 Proficiency. Menos de 2 años.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → requerido. Umbral ALTO (7.5 / 110). OJO: Oxford solo acepta TOEFL tomado antes del 21-ene-2026 — para un examen nuevo, IELTS es la vía práctica.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/mbas/mba/application-requirements",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT o GRE.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/mbas/mba/application-requirements",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "1 ensayo + 1 opcional (verificar prompts 2027).",
+        "recommendations": 2,
+        "recommendations_note": "Dos referencias.",
+        "interview": "Por invitación; ~30 min con faculty/administración/industria; Oxford, en el extranjero o Zoom.",
+        "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "oxford-said-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Stage 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-09-02",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-10-16",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Fuera de alcance."
+        },
+        {
+          "id": "oxford-said-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Stage 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2026-11-04",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2026-12-11",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Antes del go/no-go."
+        },
+        {
+          "id": "oxford-said-2027-r4",
+          "intake": "2027-fall",
+          "round": "R4",
+          "label": "Stage 4",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-01-06",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-03-05",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "via": "2027-r2",
+          "notes": "Ronda objetivo vía 2027-R2 (equivalente de enero). Última etapa con acceso a la mayoría de becas de Oxford."
+        },
+        {
+          "id": "oxford-said-2027-r5",
+          "intake": "2027-fall",
+          "round": "R5",
+          "label": "Stage 5",
+          "ord": 5,
+          "deadline": {
+            "date": "2027-03-25",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-04-23",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.clearadmit.com/mba-application-deadlines/oxford-mba-deadlines/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Sin la mayoría de becas."
+        },
+        {
+          "id": "oxford-said-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Stage 1 (entrada 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-09-02",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "estimado",
+            "date_basis": "Solo el ciclo 2026-27 verificado (Stage 1: 2-sep-2026); Oxford abre Stage 1 a inicios de septiembre cada año. Se toma la misma fecha. Re-verificar.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "decision": {
+            "date": "2027-10-15",
+            "date_source": "estimado",
+            "date_basis": "Decisión Stage 1 2026-27: 16-oct-2026; se toma el 15-oct.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2028-r1",
+          "notes": "Ronda objetivo vía 2028-R1."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "12 meses. Umbral de inglés más alto del grupo (IELTS 7.5 / TOEFL 110 y solo TOEFL viejo). El deadline de enero es Stage 4. Sitio oficial bloquea lectura automatizada: varios datos vienen de Clear Admit y están marcados para verificar."
+    },
+    {
+      "id": "cambridge-judge",
+      "name": "University of Cambridge — Judge Business School",
+      "short_name": "Cambridge Judge",
+      "country": "UK",
+      "region": "eu",
+      "city": "Cambridge",
+      "duration_months": 12,
+      "duration_note": "12 meses (septiembre a septiembre).",
+      "website": "https://www.jbs.cam.ac.uk/programmes/mba/",
+      "admissions_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+      "tuition": {
+        "amount": 86250,
+        "currency": "GBP",
+        "period": "total",
+        "academic_year": "2027-28",
+        "note": "£86,250 para entrada septiembre 2027 + application fee £165. Reservation fee no reembolsable £7,950 al aceptar oferta condicional.",
+        "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/fees-funding/",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academic_year": null,
+        "note": "[pendiente] 'The living costs for a full-time student in 2027/28 will be published soon.' Re-verificar.",
+        "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/fees-funding/",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "IELTS 7.5 (mín. 7.0 por elemento) o TOEFL 110 (mín. 25 por elemento), tomado en los 2 años previos a septiembre. Exención solo para nacionales de país de mayoría angloparlante o educados ahí en la licenciatura. El score puede enviarse después de aplicar; es condición de la oferta.",
+        "waiver_possible": false,
+        "waiver_note": "Título UNAM → requerido. Umbral ALTO (7.5 / 110), igual que Oxford.",
+        "source_url": "https://www.jbs.cam.ac.uk/wp-content/uploads/2026/02/MBA-English-language-policy-2025-2026-updated-TOEFL-1.pdf",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT, GMAT Focus o GRE obligatorio y vigente al aplicar. Media GMAT Focus 625–635.",
+        "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "4 piezas: objetivos de carrera (≤500 palabras), error profesional (≤200), equipo exitoso (≤200), impacto positivo de otros (≤200).",
+        "recommendations": 1,
+        "recommendations_note": "Una referencia de un supervisor (no académica ni de pares).",
+        "interview": "Por invitación; virtual interview day + entrevistas en ventana de ~2 semanas.",
+        "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "cambridge-judge-2027-r1",
+          "intake": "2027-fall",
+          "round": "R1",
+          "label": "Round 1",
+          "ord": 1,
+          "deadline": {
+            "date": "2026-08-24",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Ya pasó (24-ago-2026)."
+        },
+        {
+          "id": "cambridge-judge-2027-r2",
+          "intake": "2027-fall",
+          "round": "R2",
+          "label": "Round 2",
+          "ord": 2,
+          "deadline": {
+            "date": "2026-10-05",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Antes del go/no-go. No es la ronda de enero."
+        },
+        {
+          "id": "cambridge-judge-2027-r3",
+          "intake": "2027-fall",
+          "round": "R3",
+          "label": "Round 3",
+          "ord": 3,
+          "deadline": {
+            "date": "2027-01-04",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+            "checked_on": "2026-08-19"
+          },
+          "via": "2027-r2",
+          "notes": "Ronda objetivo vía 2027-R2 (equivalente de enero). EL MÁS TEMPRANO de todos los deadlines de enero: 4-ene. Interview day 12-feb."
+        },
+        {
+          "id": "cambridge-judge-2027-r4",
+          "intake": "2027-fall",
+          "round": "R4",
+          "label": "Round 4",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-03-22",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Interview day 16-abr."
+        },
+        {
+          "id": "cambridge-judge-2027-r5",
+          "intake": "2027-fall",
+          "round": "R5",
+          "label": "Round 5",
+          "ord": 5,
+          "deadline": {
+            "date": "2027-05-04",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.jbs.cam.ac.uk/programmes/mba/apply/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Última ronda."
+        },
+        {
+          "id": "cambridge-judge-2028-r1",
+          "intake": "2028-fall",
+          "round": "R1",
+          "label": "Round 1 (entrada 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-08-24",
+            "time": "23:59",
+            "tz": "Europe/London",
+            "date_source": "estimado",
+            "date_basis": "R1: 26-ago-2025 (P&Q) y 24-ago-2026 (oficial); dos ciclos; se toma el 24-ago. Re-verificar.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2028-r1",
+          "notes": "Ronda objetivo vía 2028-R1 (cae en agosto, antes que EE.UU.)."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "12 meses, el más barato de UK. Deadline de enero el 4-ene: el más temprano del ciclo. Una sola referencia. Inglés 7.5/110. Cambridge no publica fechas de decisión, solo de entrevista."
+    },
+    {
+      "id": "imd",
+      "name": "IMD Business School",
+      "short_name": "IMD",
+      "country": "CH",
+      "region": "eu",
+      "city": "Lausana",
+      "duration_months": 12,
+      "duration_note": "12 meses exactos: enero a diciembre del mismo año. Una sola entrada (enero).",
+      "website": "https://www.imd.org/degree/mba/",
+      "admissions_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+      "tuition": {
+        "amount": 97500,
+        "currency": "CHF",
+        "period": "total",
+        "academic_year": "class of 2027",
+        "note": "CHF 80,000 tuition + CHF 17,500 de cuotas obligatorias (programa y viajes, incl. residencia en Singapur) = CHF 97,500 todo incluido.",
+        "source_url": "https://www.imd.org/degree/mba/financing/fees-expenses/",
+        "checked_on": "2026-08-19"
+      },
+      "living_cost": {
+        "amount": 30000,
+        "currency": "CHF",
+        "period": "year",
+        "academic_year": "2026-27",
+        "note": "Oficial: presupuestar CHF 30,000–36,000 al año (~CHF 3,000/mes). Se registra el extremo bajo.",
+        "source_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+        "checked_on": "2026-08-19"
+      },
+      "toefl": {
+        "policy": "Sin TOEFL/IELTS: 'the Admissions team will assess your knowledge of the language during the assessment day'.",
+        "waiver_possible": true,
+        "waiver_note": "No hay examen de inglés; el inglés se evalúa en el assessment day presencial. Sube el peso del inglés oral.",
+        "source_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+        "checked_on": "2026-08-19"
+      },
+      "gmat": {
+        "policy": "GMAT ≥555 recomendado (o GRE / EA equivalente), <5 años.",
+        "source_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+        "checked_on": "2026-08-19"
+      },
+      "application": {
+        "essays": "Preguntas de aplicación + assessment day presencial en Lausana (caso, entrevista, presentación).",
+        "recommendations": 1,
+        "recommendations_note": "Una referencia de fuente empresarial, con email profesional.",
+        "interview": "Assessment day de un día en Lausana.",
+        "source_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+        "checked_on": "2026-08-19"
+      },
+      "rounds": [
+        {
+          "id": "imd-2027jan-r5",
+          "intake": "2027-jan",
+          "round": "R5",
+          "label": "Round 5 (clase 2027, inicia enero 2027)",
+          "ord": 5,
+          "deadline": {
+            "date": "2026-09-15",
+            "time": "23:59",
+            "tz": "Europe/Zurich",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Clase que inicia enero 2027. Fuera de alcance (sin GMAT)."
+        },
+        {
+          "id": "imd-2027jan-r6",
+          "intake": "2027-jan",
+          "round": "R6",
+          "label": "Round 6 (clase 2027, inicia enero 2027)",
+          "ord": 6,
+          "deadline": {
+            "date": "2026-10-13",
+            "time": "23:59",
+            "tz": "Europe/Zurich",
+            "date_source": "oficial",
+            "date_basis": null,
+            "source_url": "https://www.imd.org/degree/mba/admissions/admission-process/",
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Último deadline de la clase 2027: antes del go/no-go. IMD NO tiene opción compatible con la vía 2027-R2."
+        },
+        {
+          "id": "imd-2028jan-r1",
+          "intake": "2028-jan",
+          "round": "R1",
+          "label": "Round 1 (clase 2028, inicia enero 2028)",
+          "ord": 1,
+          "deadline": {
+            "date": "2027-02-03",
+            "time": "23:59",
+            "tz": "Europe/Zurich",
+            "date_source": "estimado",
+            "date_basis": "Clase 2027 tuvo R1 el 3-feb-2026 (único ciclo verificado); IMD abre la primera ronda a inicios de febrero. Se toma la misma fecha. Re-verificar cuando IMD publique la clase 2028.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Clase 2028. Cuanto antes, antes decide IMD."
+        },
+        {
+          "id": "imd-2028jan-r4",
+          "intake": "2028-jan",
+          "round": "R4",
+          "label": "Round 4 (clase 2028)",
+          "ord": 4,
+          "deadline": {
+            "date": "2027-07-14",
+            "time": "23:59",
+            "tz": "Europe/Zurich",
+            "date_source": "estimado",
+            "date_basis": "Clase 2027 tuvo R4 el 14-jul-2026 (único ciclo verificado); se toma la misma fecha.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "notes": "Clase 2028, mitad de año."
+        },
+        {
+          "id": "imd-2028jan-r6",
+          "intake": "2028-jan",
+          "round": "R6",
+          "label": "Round 6 (clase 2028, último)",
+          "ord": 6,
+          "deadline": {
+            "date": "2027-10-13",
+            "time": "23:59",
+            "tz": "Europe/Zurich",
+            "date_source": "estimado",
+            "date_basis": "Clase 2027 tuvo R6 el 13-oct-2026 (único ciclo verificado); se toma la misma fecha.",
+            "source_url": null,
+            "checked_on": "2026-08-19"
+          },
+          "via": "2028-r1",
+          "notes": "Último deadline para iniciar enero 2028. Es la opción de IMD equivalente a la vía 2028 (inicia antes que el otoño 2028)."
+        }
+      ],
+      "scholarships": [],
+      "fit_notes": "12 meses, clase pequeña (~90), única entrada en enero. Sin TOEFL pero con assessment day presencial en Suiza. No es compatible con la vía 2027-R2 (la clase 2027 cierra en octubre 2026); para la vía 2028 la entrada es enero 2028, deadlines feb–oct 2027."
+    }
+  ]
+}

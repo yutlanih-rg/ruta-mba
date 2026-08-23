@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ruta-mba",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["app/server.py", "--port", "8120"],
+      "port": 8120
+    }
+  ]
+}

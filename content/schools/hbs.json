@@ -1,0 +1,203 @@
+{
+  "id": "hbs",
+  "checked_on": "2026-08-19",
+  "hero": {
+    "tagline": "El método del caso llevado al extremo: 90 personas, una sala, dos años de debate diario.",
+    "subtitle": "Harvard Business School — Boston (Allston), MA. MBA full-time de dos años, ~940 estudiantes por clase, sin concentraciones, todo en secciones.",
+    "image": {
+      "url": "http://127.0.0.1:8120/static/img/hbs/hero.jpg",
+      "placeholder": "Baker Library | Bloomberg Center vista de frente desde el césped de Baker Lawn, con su cúpula blanca y columnas, cielo de otoño.",
+      "query": "Harvard Business School Baker Library Bloomberg Center exterior autumn"
+    }
+  },
+  "fame": {
+    "is": "HBS es la escuela de gestión general y liderazgo por método del caso. Poets&Quants la describe como el \"West Point of Leadership\": no se aprende por conferencia sino por preparar y discutir dos o tres casos al día dentro de una sección de ~90 personas que no cambia en todo el primer año [doc]. En la encuesta de Bloomberg 2025-26 fue la \"dream school\" más citada (22% de encuestados; 31% entre internacionales) y la razón que dan los consultores de admisión es literal: \"Because it's Harvard\" [doc]. La red de 90,000+ alumni y el peso de la marca en finanzas, consultoría, gobierno y emprendimiento son el activo central. Es también la escuela que más rápido se movió con IA: acceso a GPT-4 para todos los MBA en otoño de 2023 y un curso core obligatorio de IA desde 2024-25 [doc].",
+    "is_not": "No es una escuela cuantitativa ni especializada: no hay majors, no hay concentraciones, y la formación técnica (finanzas profundas, analytics, ingeniería de IA) se busca fuera del core o en cross-registration con MIT Sloan [doc]. No es íntima: 943 personas por promoción, diez secciones, y la experiencia depende mucho de la sección que te toque. No es barata: $130,318 por año para soltero en 2026-27 y $273,524 en dos años antes de becas [doc]. Y no es inmune a la coyuntura: P&Q reporta que solo 77% de la generación 2024 estaba empleada a los 3 meses (86% en 2021), aunque la 2025 rebotó a 90% [doc]. Un estudiante citado por P&Q dice que el ambiente premia \"commitment to a stance\"; el lado B es la presión de hablar cada día.",
+    "adjectives": ["intensa", "verbal", "generalista", "ambiciosa", "de marca", "grande", "cara"],
+    "notes": "Fuentes de fama: Poets&Quants (perfil de escuela, artículo 'Because It's Harvard', clase 2027), Clear Admit, sitio oficial. Críticas vistas: costo y alza anual (+7.7% colegiatura 2026-27 según F1GMAT), escrutinio político y preocupación de internacionales por visas (P&Q 2025) [doc]. Reddit no consultado [pendiente]."
+  },
+  "program": {
+    "structure": "Dos años. Año 1 = Required Curriculum (RC), 13 cursos obligatorios idénticos para toda la sección: otoño Finance I, Financial Reporting & Control, LEAD, Marketing, Technology & Operations Management, Strategy; primavera Data Science & AI for Leaders (DSAIL), BGIE, The Entrepreneurial Manager, Finance II, Leadership & Corporate Accountability, FIELD Global Capstone y The Purpose of the Firm [doc, F1GMAT]. Año 2 = Elective Curriculum (EC): desaparece la sección, más de 100 electivos en diez áreas, 30 créditos, hasta 5 cursos por semestre, sin concentraciones; cross-registration de hasta 6 créditos por término en otras escuelas de Harvard, MIT Sloan o Fletcher [doc]. El handbook oficial confirma el requisito: completar RC términos 1 y 2 más 30 créditos de EC [doc].",
+    "method": "Método del caso casi puro: ~2-3 casos por día, discusión guiada por el profesor, cold call al inicio (algunos profesores con generador aleatorio, otros eligen por el caso) [doc]. La participación pesa en la nota. El vídeo oficial 'Inside the HBS Case Method' y el de Tsedal Neeley en la página de admisiones muestran el formato. Desde 2025-26 HBS integra simulaciones, avatares y ejercicios en vivo con IA en casos de marketing, emprendimiento y comportamiento organizacional (Crimson, abril 2026) [doc].",
+    "signature": [
+      {"name": "FIELD Global Capstone / FIELD Global Immersion", "what": "Curso obligatorio de primavera del RC: inmersión de una semana con una empresa socia en el extranjero para desarrollar un producto o servicio; HBS paga viaje y alojamiento; 13-15 ciudades por año; 2012-2024 más de 29 países y 158+ proyectos [doc].", "url": "https://www.f1gmat.com/harvard-mba-curriculum-analysis"},
+      {"name": "Data Science & AI for Leaders (DSAIL)", "what": "Curso core de primer año creado por Karim Lakhani e Iavor Bojinov (2024-25); sin código; los estudiantes trabajan a diario con agentes de IA, un Tutorbot y Julius.ai, y terminan diseñando y desplegando sus propios agentes [doc].", "url": "https://www.hbs.edu/news/articles/Pages/mba-ai-course.aspx"},
+      {"name": "Immersive Field Courses (IFC)", "what": "Electivos de segundo año de 6-14 días en el terreno: Ghana, India, Japón, Arabia Saudita, Benelux/Dinamarca, Italia y 'Disrupting Silicon Valley with AI' [doc, F1GMAT].", "url": "https://www.f1gmat.com/harvard-mba-curriculum-analysis"},
+      {"name": "Cross-registration MIT Sloan / Harvard", "what": "Hasta 6 créditos por término fuera de HBS; es la vía para lo técnico que el core no da [doc].", "url": "https://www.hbs.edu/mba/handbook/academic-information-and-policies/cross-registration"}
+    ],
+    "grading": "Curva forzada obligatoria. Categoría I al 15-20% superior de la sección RC (15-25% en EC), Categoría II al siguiente 70-75% (65-75% en EC), Categoría III al ~10% inferior; IV = logro mínimo con crédito; X = sin crédito. Los profesores no pueden pedir ajustes a la distribución [doc, handbook]. No encontré en el handbook una política formal de grade non-disclosure hacia reclutadores [pendiente]; blogs de estudiantes (GMAT Club) cuentan que acumular cinco '3' en un año obliga a explicarse ante un comité [doc].",
+    "cohorts": "Diez secciones de ~90 personas (letras A-J) que toman juntas todo el RC en la misma aula de Aldrich Hall; la sección elige ~20 líderes (presidente, tesorero, social chair, senador) y tiene tradiciones propias [doc]. En segundo año la sección se disuelve y se recompone por electivos.",
+    "class_size": 943
+  },
+  "ai": {
+    "verdict": "Fuerte y real, pero de corte 'IA para líderes', no técnico. Lo concreto: curso core obligatorio de IA para los ~940 de primer año (DSAIL), acceso institucional a ChatGPT, Claude, Claude Code, Lovable, Julius, Manus y Gamma, ejercicios de IA en vivo en casos de otras materias, y un instituto dedicado (D^3, renombrado HBS AI Institute en 2026) con Karim Lakhani a la cabeza [doc]. Lo que no es: no hay track de IA, no hay cursos de ML con código, y la profundidad técnica se consigue en MIT Sloan por cross-registration. Para alguien que viene de una rotación de capacitación en IA para consultores, HBS es el lugar para aprender a decidir con IA y a enseñar a otros a usarla, no para construir modelos. P&Q (abril 2026) considera que Stanford va ganando la carrera de IA entre MBAs [doc]; HBS queda claramente en el grupo de cabeza.",
+    "centers": [
+      {"name": "HBS AI Institute (antes Digital, Data, and Design Institute, D^3)", "what": "Centro de investigación lanzado en 2022 como D^3 y convertido en AI Institute en 2026; premisa: 'AI technology is only half the answer'; labs como el Digital Reskilling Lab (Raffaella Sadun, John Winsor); seminarios públicos y eventos [doc].", "url": "https://aiinstitute.hbs.edu/"},
+      {"name": "Rock Center for Entrepreneurship / Harvard Innovation Lab (Batten Hall)", "what": "Apoyo a startups y aulas 'hive'; punto de encuentro para proyectos de IA aplicada [doc, tour virtual].", "url": "https://www.hbs.edu/mba/visit/campus-tour"}
+    ],
+    "courses": "RC: Data Science & AI for Leaders (obligatorio, primavera). EC nombrados por F1GMAT: 'AI Systems and Bayesian Strategy', 'AI-Driven Marketing for Entrepreneurs and Enterprises', IFC 'Disrupting Silicon Valley with AI' [doc]. DSAIL se reestructuró tras ChatGPT en tres módulos: transformación del trabajo, modelos de negocio con IA, seguridad y soberanía de la IA (Crimson) [doc]. La página oficial del MBA lo resume como 'AI Fluency is Woven In' con curso, hackathons y mentores [doc].",
+    "faculty": [
+      {"name": "Karim R. Lakhani", "why": "Co-creador de DSAIL y cabeza del D^3/AI Institute; cita: \"this century will be defined by MBAs working hand-in-hand with AI agents\" [doc].", "url": "https://www.hbs.edu/news/articles/Pages/mba-ai-course.aspx"},
+      {"name": "Iavor I. Bojinov", "why": "Co-creador de DSAIL; citado en Crimson sobre la reestructuración del curso [doc].", "url": "https://www.thecrimson.com/article/2026/4/11/hbs-ai-integration/"},
+      {"name": "Mitchell B. Weiss", "why": "Ejercicios de IA en vivo en clase: \"We have a lot of live AI case exercises we've built and deployed in class\" [doc].", "url": "https://www.thecrimson.com/article/2026/4/11/hbs-ai-integration/"},
+      {"name": "Raffaella Sadun", "why": "Digital Reskilling Lab del AI Institute; relevante para quien viene de capacitar consultores en IA [doc].", "url": "https://aiinstitute.hbs.edu/"}
+    ],
+    "clubs": [
+      {"name": "AI Club", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/ai-club"},
+      {"name": "Tech Club", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/tech-club"}
+    ],
+    "notes": "Hackathons: HBS IT ha organizado AI showcases, un HBS IT Hackathon y Prompt-a-Thons; la página del MBA menciona hackathons para estudiantes [doc]. Nombres y fechas de hackathons estudiantiles 2025-26 [pendiente]. Más de 5,000 miembros de la comunidad con acceso a ChatGPT Edu, Copilot y Harvard AI Sandbox [doc]."
+  },
+  "life": {
+    "campus": "Campus propio de 36 edificios en Allston, al sur del río Charles, separado del campus principal de Cambridge por un puente a pie. Aldrich Hall (aulas RC), Hawes Hall (electivos), Spangler Center (comedor, 29 salas de proyecto, auditorio de 350), Baker Library | Bloomberg Center, Shad Hall (gimnasio con canchas y pista), Batten Hall (i-Lab), Rock Center, capilla de 1959 [doc, tour virtual]. Es un campus cerrado, cuidado, casi de club: todo a cinco minutos a pie. La sensación es de burbuja; Boston está a un puente pero la vida del RC ocurre dentro.",
+    "city": "Boston/Cambridge: ciudad universitaria densa, caminable, con MIT, Harvard y decenas de startups y fondos a media hora. Invierno largo y con nieve; el Harbus publica guías de 'cómo vestirse para el invierno de Boston' y el campus presume de barrer las banquetas \"at the first shudder of a snowflake\" [doc]. Para alguien que viene de CDMX: ciudad más chica, más cara por metro cuadrado, muy segura, con poca vida nocturna comparada.",
+    "housing": "Más de 65% vive en campus: cinco o seis residencias (dorms) para solteros y apartamentos de Harvard University Housing de 1-3 recámaras en Soldiers Field Park y One Western Avenue (dentro del campus), 10 Akron Street y Peabody Terrace (Cambridge) [doc]. Los apartamentos son sin amueblar, admiten mascotas, incluyen servicios, sin depósito, y son los preferidos de parejas y familias [doc]. El resto renta en Allston, Cambridge o Brookline.",
+    "cost_feel": "Caro. El presupuesto oficial 2026-27 para soltero es $130,318 al año (colegiatura $84,760 + seguro médico $4,954 + housing $18,600 + comida $9,400 + otros), con pareja $159,592, con un hijo $179,402 [doc]. Dos años: $273,524 soltero, $337,922 casado, antes de becas. La mitad recibe beca por necesidad, promedio ~$100k en dos años, 10% colegiatura completa [doc]. Las cifras duras viven en Finanzas.",
+    "weather": "Cuatro estaciones marcadas: otoño espectacular (sept-oct), invierno de diciembre a marzo con nieve y temperaturas bajo cero, primavera tardía, verano húmedo. Llevar abrigo serio [doc, Harbus].",
+    "week_rhythm": "Ejemplo oficial (Ben Hsieh, MBA 2025): levantarse 6:30, bici al campus 9:00, dos clases de 80 min (9:30-12:30), comida con amigos, sesión de carrera 14:00, leer casos del día siguiente en el i-Lab a las 16:00, cena y llamada con pareja a las 18:00, tenis a las 20:00 [doc]. Traducido: 2-3 casos por noche, discussion group antes de clase, clases en bloque de mañana, tardes para clubs, reclutamiento y preparación. Intenso en RC, más controlable en EC.",
+    "traditions": [
+      {"name": "Section Olympics", "what": "Más de 20 años: durante START week las secciones compiten en tug-of-war, carreras de costales, dizzy bat; lo organizan los EC para los nuevos [doc]."},
+      {"name": "Section Elections", "what": "Cada sección elige ~20 cargos (presidente, tesorero, social chair, senador) en otoño [doc]."},
+      {"name": "MyTakes", "what": "Paneles de 30-40 minutos donde compañeros cuentan momentos decisivos de su vida ante la sección, a menudo en meses de herencia cultural [doc]."},
+      {"name": "Newport Ball", "what": "Baile de primavera en una mansión de Newport, Rhode Island; muchos se quedan el fin de semana [doc, mbaMission]."},
+      {"name": "Priscilla Ball", "what": "Fiesta temática de disfraces de la sección/escuela, célebre y criticada por exceso; la escuela la moderó en 2013 [doc, P&Q]."},
+      {"name": "HBS-MIT LatAm Conference", "what": "Conferencia anual estudiantil con MIT Sloan; la edición 2026 fue 6-7 de marzo en Sloan con tema de liderazgo en la era de la tecnología [doc]."}
+    ],
+    "partners": "Existe un Partners' Club reconocido; todos los clubs están abiertos a 'registered partners' [doc]. Los apartamentos HUH son la opción natural para parejas y el Graduate Commons Program organiza eventos (charlas con profesores, yoga, noches de juegos) [doc]. Presupuesto oficial con pareja: +$29k al año frente a soltero [doc]. Visa de acompañante y trabajo de la pareja [pendiente]."
+  },
+  "students": {
+    "profile": {
+      "class_size": 943,
+      "intl_pct": 37,
+      "women_pct": 44,
+      "avg_age": null,
+      "avg_work_years": 4.9,
+      "avg_gmat": 730,
+      "countries": 62,
+      "source_url": "https://www.hbs.edu/mba/admissions/class-profile",
+      "year": 2027
+    },
+    "latam": "Dos clubs distintos: LatAm Club (región: conferencia con MIT, retiro de otoño en Cape Cod, ski retreat de primavera, BBQ de bienvenida, reclutamiento en LatAm; co-presidentes 2025-26 Lina Varela, Sócrates Álvarez Florián, Montse Miguez) y LASO, la Latino Student Organization (latinos en EE.UU.: conferencia Adelante, Taco Tuesday, LASO Scholars con preparatorianos, vínculo con la HBS Latino Alumni Association) [doc]. El blog oficial tiene spotlights de miembros de LASO 2025-2026. Entre los estudiantes estadounidenses, 9% se identifica hispano/latino [doc]. Número de mexicanos por generación [pendiente]; existe Harvard Club of Mexico para alumni [doc].",
+    "culture": "Verbal, competitiva en clase pero con norma explícita de generosidad dentro de la sección (\"generosity over posturing\", \"learning over performance\" según estudiantes en P&Q) [doc]. Gente que llega con perfiles fuertes de PE/VC (16%), consultoría (19%) y tech (13%); 24% ingenieros de licenciatura, 10% primera generación [doc]. Edad promedio no publicada; experiencia 4.9 años, rango 3-7 [doc]. Adjetivos honestos: seguros de sí mismos, articulados, orientados a red, con tendencia a sobreprogramarse."
+  },
+  "clubs": [
+    {"name": "Management Consulting Club", "kind": "consulting", "what": "Preparación de casos, contacto con firmas, comunidad de ex y futuros consultores [doc].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/management-consulting-club", "for_you": "Si vuelves a McKinsey con sponsorship, este club es donde das casos a los demás; si no vuelves, es donde comparas ofertas de MBB vs otras y entiendes el mercado de consultoría en EE.UU."},
+    {"name": "AI Club", "kind": "tech", "what": "Reúne a los 'technologists' de HBS para mantener habilidades técnicas y rendir cuentas de aprender y construir durante el MBA [doc].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/ai-club", "for_you": "Tu rotación de IA es credencial directa: podrías liderar sesiones de build, conectar con el AI Institute y con hackathons de HBS IT."},
+    {"name": "Tech Club", "kind": "tech", "what": "Comunidad de tech y nuevos medios, networking con ejecutivos y VCs, apoyo al reclutamiento en tecnología [doc].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/tech-club", "for_you": "Vía si exploras salir de consultoría hacia producto/estrategia en tech (22% de la clase 2025 fue a tech)."},
+    {"name": "LatAm Club", "kind": "latam", "what": "Representa la región, promueve negocio y cultura latinoamericana, reclutamiento en LatAm, conferencia HBS-MIT, retiros [doc].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/latam-club", "for_you": "Tu red natural: organizar el panel de México en la conferencia o traer a clientes de McKinsey México como speakers."},
+    {"name": "Latino Student Organization (LASO)", "kind": "latam", "what": "Comunidad latina en EE.UU.: conferencia Adelante, mentoría LASO Scholars, Taco Tuesday, alianza con alumni latinos [doc].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/latino-student-organization", "for_you": "Si te importa el lado comunitario y la red latina de EE.UU., aquí; si te importa la región, LatAm Club. Muchos están en ambos."},
+    {"name": "Energy & Climate Club", "kind": "infra", "what": "Representa energía, clean tech y medio ambiente en HBS [doc].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/energy-climate-club", "for_you": "Puente con tu pasado de ingeniería estructural: infraestructura energética y proyectos de capital."},
+    {"name": "Logistics & Infrastructure Club", "kind": "infra", "what": "Club de logística e infraestructura [doc, listado oficial].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/infrastructure-club", "for_you": "El único club donde el puente AISC es tema de conversación; útil si piensas en infra/PE de activos reales."},
+    {"name": "Real Estate Club", "kind": "infra", "what": "Club de bienes raíces [doc, listado oficial].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/real-estate-club", "for_you": "Opción lateral desde estructuras; menos prioritario."},
+    {"name": "Entrepreneurship Club", "kind": "entrepreneurship", "what": "Acceso a recursos de emprendimiento, red con emprendedores, ideas [doc]; conecta con Rock Center e i-Lab.", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/entrepreneurship-club", "for_you": "17% de la clase 2025 fundó algo; si la rotación de IA te deja una idea, aquí la pruebas sin apostar la carrera."},
+    {"name": "Outdoors Club", "kind": "sports", "what": "Club de actividades al aire libre [doc, listado oficial].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/outdoors-club", "for_you": "Nueva Inglaterra en otoño y esquí en invierno; forma barata de conocer gente fuera de la sección."},
+    {"name": "Rugby Football Club", "kind": "sports", "what": "Club histórico de rugby de HBS [doc, listado oficial].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/rugby-football-club", "for_you": "Solo si quieres deporte de equipo intenso; alternativa: tenis bajo techo en Shad."},
+    {"name": "Partners' Club", "kind": "other", "what": "Club para parejas registradas de estudiantes [doc, listado oficial].", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/partners-club", "for_you": "Para tu pareja: comunidad propia desde la semana uno; pregúntale a un alumni qué tan activa es."}
+  ],
+  "careers": {
+    "report_url": "https://www.hbs.edu/recruiting/employment-data/Pages/default.aspx",
+    "industries": "Clase 2025 (929 graduados, 65% buscó empleo): servicios financieros 34% (PE 14%, hedge funds/IM 7%, banca 6%, VC 4%), tecnología 22%, consultoría 21%, salud 6%, manufactura 5% [doc, Clear Admit]. 17% fundó empresa y 17% se unió a una startup en 3 meses; ~155 fundadores nuevos [doc, P&Q]. 14% fueron patrocinados o ya empleados [doc].",
+    "employers": "HBS no publica lista de empleadores top con conteos en las fuentes vistas; Clear Admit y P&Q tampoco nombran a McKinsey/Bain/BCG por número [pendiente]. La página de reclutamiento de HBS dice que Big Tech y las tres grandes de consultoría han sido históricamente fuertes patrocinadoras de internacionales [doc].",
+    "consulting_share": "21% de la clase 2025 a consultoría (22% según P&Q para la clase 2025 en el artículo de la 2027); mediana base $190,000, signing bonus mediano $30,000 (91% lo recibió), performance bonus ~$40,000 [doc]. Peso de McKinsey específico [pendiente].",
+    "salary": "Mediana base general $184,500 (venía de $175,000 tres años seguidos), compensación total mediana $232,800; 58% recibió signing bonus, mediana $30,000 [doc]. Por industria: consultoría $190,000; PE $188,000 con bono de desempeño mediano de $150,000; tech $178,000 [doc].",
+    "intl_recruiting": "90% de quienes buscaban tenía oferta a 3 meses (85% en 2024), 84% aceptada; 92% se quedó en EE.UU. (48% Noreste, 24% Oeste), solo 8% fuera (Asia 3%, Europa 2%), menos que el 12% de 2024 [doc]. El MBA tiene designación STEM: F-1 con 12 meses de OPT + 24 de extensión = hasta 36 meses sin patrocinio; la práctica de verano se cubre con CPT y no requiere visa del empleador [doc]. Para regresar a McKinsey México el tema visa desaparece; para quedarte en EE.UU. tienes 3 años de margen antes de H-1B."
+  },
+  "for_you": {
+    "fit": "Encaja con casi todo lo que pediste: dos años completos, red enorme y transversal, sección que te obliga a conocer a 90 personas a fondo, y una apuesta institucional por IA que es exactamente 'IA para líderes', tu ángulo actual. Tu perfil (ingeniero UNAM, 4.5 años McKinsey, 9 proyectos, rotación de IA) cae en el centro de la clase: 24% ingenieros, 19% consultoría, 4.9 años de experiencia [doc]. El método del caso premia a quien ha estado en la sala con clientes y sabe tomar postura con datos incompletos. El riesgo de ajuste no es admisión sino propósito: HBS no te va a hacer más técnico en IA; te va a hacer mejor decisor y comunicador. Si lo que quieres es construir, MIT Sloan por cross-registration o la rotación de IA que ya tienes pueden rendir más. Y con 34% de la clase yéndose a finanzas, la conversación dominante en EC es PE/VC, no IA.",
+    "watch_outs": [
+      "Deadlines duros: R1 9 sep 2026 (decisión 10 dic), R2 5 ene 2027 (decisión 25 mar), mediodía ET; no se puede aplicar en ambas rondas [doc]. Para 2027-R2 con go/no-go en noviembre, el 5 de enero es la fecha que manda.",
+      "TOEFL pendiente: sin él no hay aplicación; resolverlo antes del go/no-go.",
+      "Costo: $130,318/año soltero, $159,592 con pareja; $273-338k en dos años antes de becas [doc]. Si vas con sponsorship, leer la letra chica del retorno; si no, la beca por necesidad cubre ~$100k a la mitad de la clase [doc].",
+      "GMAT: mediana 730 (10ª ed.) / 685 Focus; 44% usó GRE [doc]. Tu puntaje define si esto es viable.",
+      "Tres ensayos cortos (300/250/250) + career goals de 500 caracteres [doc, Stacy Blackman]: poco espacio, cero relleno.",
+      "Invierno y burbuja de Allston: pregúntale a tu pareja si quiere dos inviernos de Boston.",
+      "Visa: OPT STEM de 36 meses da margen, pero P&Q reporta 'trepidation' creciente entre internacionales y solo 8% de la clase 2025 se colocó fuera de EE.UU. [doc]."
+    ],
+    "essay_angles": "Ensayos 2026-27 [doc, Stacy Blackman]: (1) Business-minded, 300 palabras: 'how your choices have influenced your career path and aspirations' — la tesis sectorial de retail y la decisión de dejar puentes por McKinsey, y de McKinsey a la rotación de IA: una cadena de elecciones, no un CV. (2) Leadership-focused, 250: 'how you invest in others and how you lead' — PepsiCo, el proyecto que salió mal: qué hiciste por el equipo cuando el cliente no estaba contento; o la rotación de IA capacitando consultores. (3) Growth-oriented, 250: 'curiosity… and how that has influenced your growth' — el puente AISC 2021 como curiosidad de ingeniero, o SMNYL entrando a un sector que no conocías. Evita contar los nueve proyectos; elige uno por ensayo.",
+    "ask_an_alum": [
+      "¿Cuánto de lo que aprendiste de IA en HBS venía de DSAIL y del AI Institute, y cuánto lo tuviste que buscar en MIT o por tu cuenta?",
+      "Si volviste a consultoría con sponsorship, ¿qué tan distinto fue tu segundo año frente al de quienes estaban reclutando, y te arrepentiste de no reclutar?",
+      "¿Cómo fue la vida de tu pareja en Allston durante el RC: en qué semana encontró su comunidad y qué hubiera hecho distinto?"
+    ]
+  },
+  "links": [
+    {"label": "HBS MBA — sitio oficial", "url": "https://www.hbs.edu/mba", "kind": "official", "guide": "Portada del programa; el bloque 'AI Fluency is Woven In' y enlaces a admisiones, vida estudiantil y blog."},
+    {"label": "Admisiones", "url": "https://www.hbs.edu/mba/admissions", "kind": "admissions", "guide": "Proceso, vídeo de Tsedal Neeley sobre el método del caso, eventos y requisitos."},
+    {"label": "Class Profile (Clase 2027)", "url": "https://www.hbs.edu/mba/admissions/class-profile", "kind": "admissions", "guide": "Todas las cifras oficiales: 943, 37% internacional, 44% mujeres, GMAT 730/685, 4.9 años, 62 países."},
+    {"label": "Blog de admisiones / MBA Voices", "url": "https://www.hbs.edu/mba/blog", "kind": "blog", "guide": "Spotlights de estudiantes (incluye LASO), 'day in the life', noticias de empleo."},
+    {"label": "Costo de asistencia 2026-27", "url": "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance", "kind": "official", "guide": "Presupuesto oficial soltero/casado/con hijos; base para Finanzas."},
+    {"label": "Employment data (oficial)", "url": "https://www.hbs.edu/recruiting/employment-data/Pages/default.aspx", "kind": "report", "guide": "Reporte de empleo por clase; la página requiere navegar (el fetch devolvió vacío)."},
+    {"label": "Clear Admit — Employment Report Clase 2025", "url": "https://www.clearadmit.com/2025/12/hbs-mba-class-of-2025-employment-report/", "kind": "press", "guide": "Desglose por industria, salarios y geografía en una página."},
+    {"label": "Poets&Quants — Meet the Class of 2027", "url": "https://poetsandquants.com/2026/02/28/meet-harvard-business-schools-mba-class-of-2027/", "kind": "press", "guide": "Perfiles de estudiantes y citas sobre cultura de sección."},
+    {"label": "Clear Admit — deadlines 2026-27", "url": "https://www.clearadmit.com/mba-application-deadlines/harvard-business-school-mba-deadlines/", "kind": "admissions", "guide": "Fechas R1/R2 y calendario típico de invitaciones a entrevista."},
+    {"label": "Stacy Blackman — ensayos 2026-27", "url": "https://www.stacyblackman.com/blog/harvard-hbs-mba-essay/", "kind": "press", "guide": "Texto exacto de los tres prompts y el short answer de career goals."},
+    {"label": "Handbook: Grading", "url": "https://www.hbs.edu/mba/handbook/academic-information-and-policies/grading", "kind": "official", "guide": "Curva forzada Categoría I/II/III/IV/X con porcentajes."},
+    {"label": "Handbook: Degree Requirements", "url": "https://www.hbs.edu/mba/handbook/academic-information-and-policies/degree-requirements", "kind": "official", "guide": "RC completo + 30 créditos EC."},
+    {"label": "Residential Life", "url": "https://www.hbs.edu/mba/student-life/campus-experience/residence-life", "kind": "official", "guide": "Dorms vs apartamentos HUH; opciones para parejas y familias."},
+    {"label": "Student Clubs (listado completo)", "url": "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs", "kind": "club", "guide": "~150 clubs alfabéticos con página propia cada uno."},
+    {"label": "HBS AI Institute", "url": "https://aiinstitute.hbs.edu/", "kind": "official", "guide": "Investigación, labs, eventos virtuales sobre IA y negocio."},
+    {"label": "Crimson — integración de IA en el MBA (abr 2026)", "url": "https://www.thecrimson.com/article/2026/4/11/hbs-ai-integration/", "kind": "press", "guide": "Cómo se usa IA en clase y qué herramientas dan a los estudiantes."},
+    {"label": "Hiring International Students (HBS Recruiting)", "url": "https://www.hbs.edu/recruiting/find-talent/hiring-international", "kind": "official", "guide": "STEM, OPT 36 meses, CPT para prácticas."},
+    {"label": "Tour virtual del campus", "url": "https://www.hbs.edu/mba/visit/campus-tour", "kind": "tour", "guide": "Spangler, Aldrich, Hawes, Shad, Baker, Batten, capilla; fotos grandes de cada edificio."},
+    {"label": "Cold Call (podcast oficial)", "url": "https://podcasts.apple.com/us/podcast/cold-call/id1156646189", "kind": "podcast", "guide": "Profesores discuten sus propios casos; sirve para oír cómo piensan antes de aplicar."},
+    {"label": "YouTube oficial", "url": "https://www.youtube.com/user/HarvardBSchool", "kind": "video", "guide": "Canal institucional: casos, campus, eventos."},
+    {"label": "Instagram @harvardhbs", "url": "https://www.instagram.com/harvardhbs/", "kind": "social", "guide": "Campus y vida diaria."},
+    {"label": "Instagram @hbsadmissions", "url": "https://www.instagram.com/hbsadmissions/", "kind": "social", "guide": "Avisos de deadlines, eventos de admisión."},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/school/harvard-business-school/", "kind": "social", "guide": "Buscar alumni mexicanos y ex-McKinsey para las tres preguntas."},
+    {"label": "The Harbus (periódico estudiantil)", "url": "https://www.harbus.org/", "kind": "student", "guide": "Vida real del campus desde hace 80 años; guías de invierno, opinión."},
+    {"label": "HBS-MIT LatAm Conference", "url": "https://events.hbs.edu/event/hbsmit-latin-america-conference", "kind": "club", "guide": "Conferencia anual; la forma más rápida de ver la red LatAm de HBS+Sloan."}
+  ],
+  "videos": [
+    {"title": "Inside the HBS Case Method", "url": "https://www.youtube.com/watch?v=eA5R41F7d9Q", "guide": "Vídeo oficial sobre cómo se vive una clase por caso: cold call, debate, cierre del profesor.", "minutes": null},
+    {"title": "A Day in the Life of a Harvard Business School Student (2023)", "url": "https://www.youtube.com/watch?v=M3fuTZlyc7M", "guide": "Vlog de estudiante (no oficial) con el ritmo real de un día de RC.", "minutes": null},
+    {"title": "Cold Call: The Official HBS Podcast (playlist)", "url": "https://www.youtube.com/playlist?list=PLPndSdqaaC1bsfI96CoT4A8Xww97sFWjZ", "guide": "Episodios en vídeo del podcast; elige uno de Lakhani o de estrategia con IA.", "minutes": null}
+  ],
+  "gallery": [
+    {"url": "http://127.0.0.1:8120/static/img/hbs/g1.jpg", "placeholder": "Aula de Aldrich Hall en gradas, en forma de herradura, con 90 estudiantes y un profesor al centro durante un caso.", "query": "Harvard Business School Aldrich Hall classroom case method section"},
+    {"url": "http://127.0.0.1:8120/static/img/hbs/g2.jpg", "placeholder": "Baker Library | Bloomberg Center con su cúpula desde Baker Lawn, otoño.", "query": "Baker Library Bloomberg Center Harvard Business School exterior"},
+    {"url": "http://127.0.0.1:8120/static/img/hbs/g3.jpg", "placeholder": "Interior del Spangler Center: comedor lleno al mediodía, ventanales, estudiantes con laptops.", "query": "Spangler Center Harvard Business School interior dining"},
+    {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/John_W._Weeks_Footbridge_at_the_Charles_River_in_a_snowstorm_%2851307017133%29.jpg/1280px-John_W._Weeks_Footbridge_at_the_Charles_River_in_a_snowstorm_%2851307017133%29.jpg", "placeholder": "Puente peatonal sobre el río Charles entre Allston y Cambridge, remeros abajo, nieve en las orillas.", "query": "Charles River footbridge Harvard Business School Allston winter"},
+    {"url": "http://127.0.0.1:8120/static/img/hbs/g5.jpg", "placeholder": "Section Olympics: equipos con camisetas de colores jugando tug-of-war en el césped durante START week.", "query": "HBS Section Olympics tug of war START week"},
+    {"url": "https://www.huhousing.harvard.edu/sites/default/files/styles/max_2600x2600/public/2023-03/1WA%20Hsg%20Bklt%20photo.jpg?itok=MhnTCjRr", "placeholder": "Apartamentos de Soldiers Field Park y One Western Avenue desde Western Ave, edificios de ladrillo/concreto con el campus detrás.", "query": "Soldiers Field Park One Western Avenue Harvard housing exterior"},
+    {"url": null, "placeholder": "Panel de la HBS-MIT LatAm Conference 2026 en Sloan, público con banderas de países latinoamericanos.", "query": "HBS MIT LatAm Conference 2026 panel"},
+    {"url": null, "placeholder": "Estudiantes en el Harvard Innovation Lab (Batten Hall) trabajando en pizarras con diagramas de agentes de IA.", "query": "Harvard Innovation Lab Batten Hall students whiteboard"}
+  ],
+  "sources": [
+    "https://www.hbs.edu/mba/admissions/class-profile",
+    "https://www.clearadmit.com/2025/11/harvard-mba-class-of-2027-profile/",
+    "https://poetsandquants.com/2026/02/28/meet-harvard-business-schools-mba-class-of-2027/",
+    "https://poetsandquants.com/2025/10/03/because-its-harvard-hbs-is-still-the-most-desired-mba/",
+    "https://poetsandquants.com/2025/12/02/harvard-business-school-class-of-2025-jobs-report-offers-rebound-pay-soars/",
+    "https://www.clearadmit.com/2025/12/hbs-mba-class-of-2025-employment-report/",
+    "https://www.hbs.edu/mba/blog/class-of-2025-employment-report",
+    "https://www.hbs.edu/recruiting/employment-data/Pages/default.aspx",
+    "https://www.hbs.edu/recruiting/find-talent/hiring-international",
+    "https://www.clearadmit.com/mba-application-deadlines/harvard-business-school-mba-deadlines/",
+    "https://www.stacyblackman.com/blog/harvard-hbs-mba-essay/",
+    "https://www.f1gmat.com/harvard-mba-curriculum-analysis",
+    "https://www.f1gmat.com/harvard-mba-cost",
+    "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance",
+    "https://www.hbs.edu/mba/handbook/academic-information-and-policies/grading",
+    "https://www.hbs.edu/mba/handbook/academic-information-and-policies/degree-requirements",
+    "https://www.hbs.edu/mba/handbook/academic-information-and-policies/cross-registration",
+    "https://www.hbs.edu/news/articles/Pages/mba-ai-course.aspx",
+    "https://www.thecrimson.com/article/2026/4/11/hbs-ai-integration/",
+    "https://aiinstitute.hbs.edu/",
+    "https://www.hbs.edu/mba",
+    "https://www.hbs.edu/mba/student-life/campus-experience/residence-life",
+    "https://www.hbs.edu/mba/visit/campus-tour",
+    "https://www.hbs.edu/mba/blog/mba-section-experience",
+    "https://www.hbs.edu/mba/blog/a-day-in-the-life-ben-hsieh",
+    "https://www.hbs.edu/mba/blog/meet-laso-the-hbs-latino-student-organization",
+    "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs",
+    "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/latam-club",
+    "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/ai-club",
+    "https://events.hbs.edu/event/hbsmit-latin-america-conference",
+    "https://www.mbamission.com/blog/beyond-the-mba-classroom-formal-events-at-hbs/",
+    "https://poetsandquants.com/2013/09/23/hbs-scales-back-its-wildest-party/",
+    "https://www.harbus.org/post/how-to-dress-for-a-boston-winter-1",
+    "https://gmatclub.com/blog/harvard-business-school-an-insiders-guide/",
+    "https://www.hbs.edu/news/releases/Pages/cold-call-launch.aspx",
+    "https://podcasts.apple.com/us/podcast/cold-call/id1156646189"
+  ]
+}

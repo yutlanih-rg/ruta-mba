@@ -1,0 +1,198 @@
+{
+  "id": "columbia",
+  "checked_on": "2026-08-19",
+  "hero": {
+    "tagline": "At the very center of business: el MBA que usa Nueva York como campus extendido.",
+    "subtitle": "Columbia Business School — MBA full-time de dos años (entrada en agosto) con una vía acelerada de 16 meses en enero (J-Term). Campus nuevo en Manhattanville, Harlem, desde 2022.",
+    "image": {
+      "url": "http://127.0.0.1:8120/static/img/columbia/hero.jpg",
+      "placeholder": "Fachada de vidrio de Henry R. Kravis Hall y David Geffen Hall en el campus de Manhattanville, con el parque 'The Square' entre ambos y el viaducto de Riverside Drive al fondo; estudiantes cruzando con café en mano.",
+      "query": "Columbia Business School Manhattanville campus Kravis Hall Geffen Hall exterior"
+    }
+  },
+  "fame": {
+    "is": "[doc] Es la escuela de finanzas de Nueva York. Clear Admit la describe como \"especially strong in finance\" y los propios estudiantes en GMAT Club dicen que \"primarily feels like a finance school\": 35.4% de la promoción 2025 se fue a servicios financieros y 30% de la entrante viene de ahí. Su segundo pilar es la ciudad: el lema oficial es \"At the Very Center of Business\" y la promesa concreta es que los ejecutivos vienen a clase, que se hacen prácticas durante el semestre (in-semester internships) y que los Immersion Seminars te llevan a las oficinas de las empresas sin salir de Manhattan. También es, en números, una escuela de consultoría: McKinsey y BCG contrataron 62 egresados cada una en 2025, los dos mayores empleadores. Y es grande: 982 alumnos en la clase de 2027 (758 en agosto + 224 en enero), el 41% internacional.",
+    "is_not": "[doc] No es un campus-burbuja tipo Tuck o Darden: la vida social compite con la ciudad, la vivienda universitaria es limitada y muchos viven lejos del campus. No es una escuela de marketing ni de liderazgo 'soft' —reseñas de estudiantes señalan esos cursos como flojos frente a HBS o Wharton. No es un lugar donde todo gire alrededor del MBA: con 900+ personas y NYC afuera, la comunidad depende mucho del cluster y de los clubs que elijas. Y no es barata: colegiatura 2026-27 de USD 93,908 y presupuesto total del primer año de USD 143,030 según Clear Admit; los estudiantes hablan de \"pay a premium for being in NY\".",
+    "adjectives": ["financiera", "urbana", "ambiciosa", "colaborativa-por-cluster", "grande", "cara", "conectada"],
+    "notes": "[inferido] Para un consultor de McKinsey que valora la red y la vida real en la ciudad, CBS ofrece lo que pocas: dos años en Manhattan con recruiting presencial constante. El precio es literal (costo) y figurado (menos sensación de comunidad cerrada). El sesgo a finanzas es real pero no excluyente: consultoría es un tercio de la clase."
+  },
+  "program": {
+    "structure": "[doc] Dos años, 60 créditos en tres semestres (otoño-primavera-otoño según Clear Admit). Primer año: core obligatorio tomado con tu cluster; según Menlo Coaching el primer término incluye ocho cursos de medio semestre y dos de semestre completo (Managerial Statistics, Strategy Formulation, Corporate Finance, etc.). Hay exámenes de exención para sustituir core por electivas si ya dominas la materia. Después del core, más de 200 electivas (Menlo dice \"over 325 courses\"), acceso a cursos de posgrado de toda la Universidad de Columbia y 17 'pathways' o concentraciones sugeridas. Los cursos se ofrecen en formato Block Week (intensivos de una semana), A-term, B-term o semestre completo. [doc] J-Term: entrada en enero, 16 meses, sin verano de internship; orientación en primavera, core en verano y en el otoño del segundo año se funden con la cohorte de agosto (MBA & Beyond). Según esa fuente J-Term no califica a merit fellowships y atrae a patrocinados, emprendedores y gente que no cambia de industria. Para Yutlanih, que quiere dos años y probablemente un internship, la vía es agosto; J-Term solo tendría sentido si McKinsey lo patrocina y él se compromete a volver.",
+    "method": "[doc] Mixto: casos, cátedra y mucho práctico apoyado en la ciudad. Clases con adjuntos que son ejecutivos en activo (Angela Lee de 37 Angels es el ejemplo que cita P&Q), Immersion Seminars en oficinas de empresas (finanzas, consultoría, lujo, tech), Master Classes de segundo año basadas en proyectos con empresas reales, e in-semester internships con compañías del área de NYC. El trabajo del core se hace en learning teams de 4-5 personas elegidas por diversidad de perfil.",
+    "signature": [
+      { "name": "Cluster system + learning teams", "what": "Clusters de 65-70 personas que toman todo el core juntos; dentro, equipos de 4-5. El cluster se mantiene los dos años y es la unidad social básica (happy hours, CBS Matters).", "url": "https://business.columbia.edu/clusters-learning-teams" },
+      { "name": "Master Classes", "what": "Electivas de segundo año por proyecto, con empresas reales, por industria (medios, real estate, consultoría…), con adjuntos y alumni.", "url": "https://business.columbia.edu/directory/departments/masterclass" },
+      { "name": "Immersion Seminars", "what": "Visitas a oficinas de empresas en NYC para conversaciones con ejecutivos senior.", "url": null },
+      { "name": "In-semester internships", "what": "Prácticas durante el semestre con empresas del área de Nueva York; posible gracias a la ubicación.", "url": null },
+      { "name": "Chazen Global Study Tours", "what": "Viajes de estudio internacionales organizados por estudiantes; puedes organizar el de tu país (México sería candidato natural).", "url": "https://business.columbia.edu/chazen/students" },
+      { "name": "Value Investing Program", "what": "Programa selectivo con aplicación tras la matrícula; la marca histórica de la escuela en finanzas.", "url": null },
+      { "name": "NYC Build With AI Hackathon / AI Club x Iterate", "what": "Hackathons de IA en campus con 150-270 participantes y premios; organizados con Google Cloud y el AI Club.", "url": "https://business.columbia.edu/insights/prototyping-future-applied-AI-NYC-build-with-AI-hackathon" }
+    ],
+    "grading": "[doc] Grade non-disclosure por norma estudiantil votada en referéndum: no se revelan calificaciones, GPA ni transcripts a empleadores hasta aceptar una oferta full-time; sí se pueden mencionar honores (Dean's List). Fuente: página de estándares académicos de CBS Students y Freakonomics (2011).",
+    "cohorts": "[doc] Entrada de agosto: ~10 clusters de 65-70. J-Term: ~4 clusters. Total clase de 2027: 982 (758 agosto + 224 enero). Los dos grupos se mezclan en electivas de segundo año.",
+    "class_size": 982
+  },
+  "ai": {
+    "verdict": "[doc/inferido] Real y en expansión, pero más orientado a 'negocio de la IA' que a construir modelos. En abril de 2024 la escuela declaró la \"fluency with AI\" como competencia de todo MBA y lanzó 'The Business of AI: Shaping the Future of Business with Generative AI'. En octubre de 2025 reconvirtió el Digital Future Initiative en el AI in Business Initiative, dirigido por Omar Besbes (profesor de Decision, Risk & Operations). Existe un AI Club con 912 miembros y 124 eventos históricos, hackathons grandes en campus (NYC Build With AI, 270+ participantes) y Google Cloud como socio. Lo que falta en las fuentes públicas: un listado claro de cursos de IA para MBA y una concentración formal en IA; la página oficial de currículo del DFI no pudo leerse (403). Veredicto: fuerte en ecosistema (clubs, hackathons, adjuntos de NYC, iniciativa con director de facultad) y mediano-por-verificar en currículo estructurado. No es solo marketing, pero habría que confirmar con un alumni qué cursos concretos se toman.",
+    "centers": [
+      { "name": "AI in Business Initiative (ex Digital Future Initiative)", "what": "Lanzada oct-2025; investigación, docencia y vínculo con industria en IA; director Omar Besbes.", "url": "https://business.columbia.edu/ai-in-business" },
+      { "name": "Digital Future Initiative — áreas", "what": "Finanzas digitales (Briger Family Digital Finance Lab), economía algorítmica, plataformas, retail y cadenas digitales, IA y automatización, medios.", "url": "https://business.columbia.edu/dfi/curriculum" },
+      { "name": "Eugene M. Lang Entrepreneurship Center", "what": "Centro de emprendimiento; punto de entrada para ventures de IA.", "url": null }
+    ],
+    "courses": "[doc] Programa 'The Business of AI' (2024). Según la página del DFI, en primavera 2023 había 44 secciones y 2,270 inscripciones en cursos de aprendizaje digital, product management, tech, analytics y programación. [pendiente] Lista concreta de electivas de IA del MBA 2026-27 y si existe pathway formal de IA/analytics.",
+    "faculty": [
+      { "name": "Omar Besbes", "why": "Vikram S. Pandit Professor, división Decision, Risk & Operations; Faculty Director del AI in Business Initiative.", "url": "https://business.columbia.edu/ai-in-business/faculty" }
+    ],
+    "clubs": [
+      { "name": "Artificial Intelligence Club (AIC)", "url": "https://groups.gsb.columbia.edu/AIC/" },
+      { "name": "Technology and Data Analytics Association (TDA)", "url": null }
+    ],
+    "notes": "[doc] El AI Club organiza hackathons con Iterate (150 hackers, 10 horas, USD 10k+ en premios) y colabora con el Tech Club y el Columbia Entrepreneurs Organization. Para Yutlanih, el ángulo natural es unirse al AIC desde el primer semestre y usar el hackathon como escaparate de su rotación de IA. [pendiente] Verificar página oficial de cursos (business.columbia.edu devolvió 403)."
+  },
+  "life": {
+    "campus": "[doc] Desde enero de 2022 la escuela ocupa dos edificios nuevos en Manhattanville (Henry R. Kravis Hall y David Geffen Hall), 492,000 pies cuadrados diseñados por Diller Scofidio + Renfro con FXCollaborative, más del doble del espacio anterior, con un parque público de 40,000 pies cuadrados entre ambos. Está diez cuadras al norte del campus principal de Morningside Heights, en el borde de Harlem. Las quejas históricas por instalaciones viejas (GMAT Club 2017: \"Facilities...suck\") quedaron resueltas; el campus es ahora uno de los más nuevos de las M7.",
+    "city": "[doc/inferido] Nueva York entera es el argumento: cada industria tiene oficina aquí, los coffee chats no requieren viaje y los adjuntos vienen de las firmas. El reverso: la ciudad fragmenta la atención (estudiantes lo mencionan como contra), el campus queda en el norte de Manhattan y la vida social se reparte entre Harlem, Upper West Side y Midtown/Downtown. Para un mexicano, NYC ofrece comunidad latina grande y vuelos directos a CDMX.",
+    "housing": "[doc] Columbia ofrece vivienda universitaria limitada (Columbia Residential gestiona 150+ edificios entre las calles 103 y 125 —Morningside Heights, Manhattan Valley, Manhattanville— y en Riverdale, Bronx), con rangos citados por GMAC de USD 1,550 (estudio) a 2,500 (dos recámaras) al mes; la mayoría de los MBA rentan por su cuenta. [inferido] Barrios típicos: Upper West Side, Harlem/Morningside, y quienes priorizan vida nocturna se van a Midtown o Downtown y conmutan. [pendiente] Dato actualizado de reparto por barrio.",
+    "cost_feel": "[doc] Caro, sin atenuantes. Colegiatura 2026-27 USD 93,908; presupuesto total primer año USD 143,030 (Clear Admit). GMAC estima el gasto de vida en ~USD 64,000 para los dos años, lo que muchos consideran optimista para Manhattan. Números duros completos en Finanzas.",
+    "weather": "[inferido] Cuatro estaciones marcadas: inviernos fríos con nieve (enero en torno a 0 °C), veranos húmedos y calurosos, otoño agradable. Para alguien de CDMX el invierno es el ajuste real. [pendiente] No se verificó fuente específica.",
+    "week_rhythm": "[doc] Clases con el cluster, reuniones de learning team, eventos de clubs y sesiones de recruiting; la escuela bloquea un 'Club Time' en el horario. Jueves: happy hour semanal precedido de CBS Matters, donde 1-2 compañeros del cluster cuentan su vida. Los cursos en Block Week y half-terms hacen que la carga cambie cada 6-7 semanas.",
+    "traditions": [
+      { "name": "CBS Matters", "what": "Compañeros del cluster presentan quiénes son y qué les importa, antes del happy hour de los jueves." },
+      { "name": "Follies", "what": "Show de variedades de fin de semestre que parodia la vida en CBS (incluye sketches sobre la colegiatura y los romances)." },
+      { "name": "Happy hour de los jueves", "what": "Semanal, en campus; el punto de encuentro más fiable en una escuela dispersa por la ciudad." },
+      { "name": "Fall Ball", "what": "Gala de otoño para toda la comunidad." },
+      { "name": "Chazen Global Study Tours", "what": "Viajes internacionales organizados por estudiantes para mostrar su país." },
+      { "name": "Pink parties (Cluster Q)", "what": "Fiestas del club LGBTQ+." }
+    ],
+    "partners": "[doc] Better Halves Club: club oficial para parejas, cónyuges e hijos, con sitio propio (cbsbetterhalvesclub.com), eventos y la posibilidad de que las parejas tomen clases. Un estudiante lo cita como una de sus tres sorpresas positivas. [inferido] Para la pareja de Yutlanih, NYC da opciones de trabajo/estudio más amplias que un campus rural, pero el visado de acompañante (F-2) no permite trabajar; revificar."
+  },
+  "students": {
+    "profile": {
+      "class_size": 982,
+      "intl_pct": 41,
+      "women_pct": 46,
+      "avg_age": null,
+      "avg_work_years": 5,
+      "avg_gmat": 734,
+      "countries": null,
+      "source_url": "https://www.clearadmit.com/2025/11/columbia-mba-class-of-2027-profile/",
+      "year": 2027
+    },
+    "latam": "[doc] LABA (Latin American Business Association) tiene 264 miembros, fue creada en 1999 y en su web histórica se describe como el segundo club más grande de la escuela, con \"more than eight percent of the student body\" latinoamericano; organiza una Latin American Business Conference, treks a la región y el 'Labasado'. Aparte existe la Hispanic Business Association (117 miembros) para hispanos/latinx de EE.UU. y aliados. Hispanic/Latinx representa 12% de la clase de 2027 en cifras federales (Clear Admit). [pendiente] Número de mexicanos por promoción; preguntar a LABA.",
+    "culture": "[doc] Colaborativa dentro del cluster, dispersa fuera de él. Adjetivos que usan estudiantes y ex-oficiales de admisiones: \"kindest, most supportive, and motivated\" (Stacy Blackman), alta 'warmth factor' y disposición a abrir redes (Cambridge Coaching), \"surprisingly strong connection\" (GMAT Club). Contras que ellos mismos dicen: sesgo financiero, distracción de la ciudad, costo. [inferido] Perfil de entrada: 30% finanzas, 23% consultoría, 19% ingenieros de licenciatura; Yutlanih no sería raro."
+  },
+  "clubs": [
+    { "name": "Management Consulting Association (MCA)", "kind": "consulting", "what": "435 miembros, 71 oficiales, 224 eventos. Mentoría, revisión de CV, case prep, eventos con firmas y conferencia anual.", "url": "https://groups.gsb.columbia.edu/mca/home/", "for_you": "Si vuelve a McKinsey puede ser mentor y case coach desde el primer año; si no, es el mejor radar de alternativas (BCG/Bain contrataron 62 y 33 en 2025)." },
+    { "name": "Artificial Intelligence Club (AIC)", "kind": "tech", "what": "912 miembros, 124 eventos, hackathons con Iterate y Google Cloud, speaker series y apoyo de carrera en IA.", "url": "https://groups.gsb.columbia.edu/AIC/", "for_you": "Llevar su rotación de IA a un rol de liderazgo del club y al hackathon NYC Build With AI; puente entre consultoría y producto." },
+    { "name": "Technology and Data Analytics Association (TDA)", "kind": "tech", "what": "Club de tech y analytics; aparece en el listado oficial de clubs. [pendiente] URL y tamaño.", "url": null, "for_you": "Recruiting tech si decide no volver a consultoría." },
+    { "name": "Latin American Business Association (LABA)", "kind": "latam", "what": "264 miembros, conferencia anual de América Latina, treks a la región, 'Labasado'.", "url": "https://groups.gsb.columbia.edu/LABA/", "for_you": "Su comunidad natural; organizar el trek a México o traer ponentes de McKinsey México/Chedraui/PepsiCo." },
+    { "name": "Hispanic Business Association (HBA)", "kind": "latam", "what": "117 miembros; comunidad hispana/latinx de EE.UU. y aliados; eventos conjuntos con BBSA y ABC.", "url": "https://groups.gsb.columbia.edu/hba/home/", "for_you": "Entender el mercado hispano de EE.UU., distinto al latinoamericano." },
+    { "name": "Energy & Infrastructure Club", "kind": "infra", "what": "197 miembros; comunidad de energía e infraestructura, networking con profesionales y alumni.", "url": "https://groups.gsb.columbia.edu/energy/", "for_you": "Conectar su pasado de puentes con infra/energía; ángulo diferenciador frente a consultores genéricos." },
+    { "name": "Real Estate Association (REA)", "kind": "infra", "what": "300 miembros, 335 eventos, tours, viajes y recruiting en real estate; conferencia anual.", "url": "https://groups.gsb.columbia.edu/rea/", "for_you": "Si el ingeniero estructural quiere ver el lado de desarrollo inmobiliario en NYC." },
+    { "name": "Columbia Entrepreneurs Organization (CEO)", "kind": "entrepreneurship", "what": "Club de emprendimiento; colabora con el AI Club; ecosistema con Lang Center (Away, Untuckit, Thursday Boots salieron de CBS).", "url": "https://groups.gsb.columbia.edu/ceo/", "for_you": "Probar una idea de IA aplicada a retail/consumo con su tesis sectorial." },
+    { "name": "Snow Sports Club", "kind": "sports", "what": "Viajes de esquí de fin de semana; uno de los clubs sociales más citados.", "url": null, "for_you": "Pareja incluida; la manera de conocer gente fuera del cluster." },
+    { "name": "Better Halves Club", "kind": "other", "what": "Club de parejas y familias; eventos y clases.", "url": "https://www.cbsbetterhalvesclub.com/", "for_you": "Para su pareja desde el día uno." }
+  ],
+  "careers": {
+    "report_url": "https://business.columbia.edu/recruiters/employment-report",
+    "industries": "[doc] Clase de 2025: servicios financieros 35.4% (banca de inversión 17.1%, PE 4.5%, VC 2.5%), consultoría 33.2% (Clear Admit cita 30.6%; P&Q y Menlo 33.2%), tecnología 10.2% (pico pandémico 19.8% en 2020), real estate 3.8%, consumo 3.7%. 82% se queda en EE.UU.; 5% va a Centro/Sudamérica.",
+    "employers": "[doc] McKinsey 62, BCG 62, Bain 33, PwC 24, Deloitte 23, JPMorgan 22, Amazon 21. 346 organizaciones contrataron; 200+ por primera vez.",
+    "consulting_share": "[doc] Un tercio de la clase; McKinsey y BCG son los mayores empleadores. Mediana de consultoría USD 190,000 (la más alta por industria).",
+    "salary": "[doc] Mediana base USD 175,000 (sin cambio cuatro años), signing bonus mediano USD 30,000 (68.9% lo recibe), compensación total mediana USD 200,630. Unos USD 10k por debajo de HBS/Wharton en base.",
+    "intl_recruiting": "[doc] MBA con designación STEM (retroactiva a 2019): OPT de hasta 3 años para F-1. 92% con oferta a 3 meses y 90.2% aceptó; 18% de la clase aceptó empleos fuera de EE.UU. La página oficial de contratación internacional dice que F-1/J-1 permiten trabajar con poco esfuerzo del empleador. [inferido] Para un patrocinado de McKinsey, el recruiting es irrelevante; para un cambio de rumbo, NYC concentra tech y finanzas, pero el H-1B sigue siendo la lotería de siempre."
+  },
+  "for_you": {
+    "fit": "[inferido] Encaja bien en tres cosas que pidió: dos años, red densa y vida real de ciudad. La red de CBS es grande (982 por promoción, 41% internacional, 8%+ latinoamericanos según LABA) y está en la ciudad donde McKinsey, BCG, bancos y big tech tienen oficina; el recruiting presencial no requiere viajar. La IA tiene club grande, hackathons y una iniciativa con director de facultad, aunque el currículo formal hay que verificarlo. Su perfil de ingeniero-consultor es estándar aquí (19% ingenieros, 23% consultores), así que destacará por la historia (puentes, PepsiCo, IA) más que por el sector. Lo que encaja menos: si busca burbuja de campus y comunidad total, CBS es dispersa; y es la opción más cara de su lista junto con NYC.",
+    "watch_outs": [
+      "Deadlines agosto 2027: R1 9-sep-2026, R2 5-ene-2027, R3 29-mar-2027, todas a las 12:00 ET. R1 está a tres semanas de hoy; realista es R2, que choca con Navidad.",
+      "TOEFL pendiente: requisito para no-angloparlantes; cerrar antes de R2.",
+      "Costo: USD 93,908 de colegiatura + presupuesto 143,030 el primer año; dos años en Manhattan con pareja fácilmente 300k+. Evaluar con y sin sponsorship.",
+      "J-Term es una trampa dulce para patrocinados: 16 meses, sin internship, sin merit fellowships; solo si está seguro de volver a McKinsey.",
+      "Ensayo 2 (250 palabras) pide un ejemplo de hacer un equipo más colaborativo/inclusivo; ensayo 3 (250) pide cómo co-crearía su experiencia en CBS con nombres concretos de clubs/cursos.",
+      "Visa: F-1 con OPT-STEM de 3 años; la pareja en F-2 no puede trabajar. Verificar.",
+      "Entrevista por alumni, normalmente en persona o por videollamada; la decisión llega en ~10 semanas."
+    ],
+    "essay_angles": "[inferido] Essay 1 (500 palabras: metas a 3-5 años y trabajo soñado): la rotación de IA como bisagra entre consultoría tradicional y liderar adopción de IA en empresas de consumo/retail en LatAm; la tesis sectorial de retail da el 'dónde'. Short answer de verano: internship en tech/IA o en consultoría de IA, dicho en 50 caracteres. Essay 2 (colaboración/inclusión): PepsiCo —el proyecto que salió mal— y cómo rearmó al equipo, o el equipo AISC de puentes como historia de construir un equipo desde cero. Essay 3 (co-crear su experiencia): AI Club + hackathon NYC Build With AI, LABA con un Chazen tour a México, MCA como mentor, Energy & Infrastructure por su pasado estructural; cuanto más nombres propios, mejor.",
+    "ask_an_alum": [
+      "¿Qué cursos de IA tomaste realmente y cuáles valían la pena frente a lo que ofrece el AI Club o Columbia Engineering?",
+      "¿Cómo se siente la comunidad fuera del cluster: cuánta gente vive cerca del campus y cuánta en Midtown/Brooklyn, y cómo afecta a tu vida social y a tu pareja?",
+      "Como patrocinado de McKinsey, ¿cuánta libertad real tuviste para explorar tech/IA sin quemar el puente, y qué hicieron los que decidieron no volver?"
+    ]
+  },
+  "links": [
+    { "label": "MBA — CBS Academics (oficial)", "url": "https://academics.business.columbia.edu/mba", "kind": "official", "guide": "Portal oficial del MBA: currículo, cluster system, student life. La web principal bloquea lectura automatizada; entra desde el navegador." },
+    { "label": "Opciones y deadlines (August / January entry)", "url": "https://academics.business.columbia.edu/admissions/mba/options-deadlines", "kind": "admissions", "guide": "Fechas oficiales de las dos vías y descripción del J-Term." },
+    { "label": "FAQ de admisiones", "url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions", "kind": "admissions", "guide": "Respuestas oficiales sobre tests, TOEFL, recomendaciones, reaplicantes." },
+    { "label": "Clear Admit — deadlines CBS 2026-27", "url": "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/", "kind": "press", "guide": "Tabla con deadlines, fechas de entrevista y decisión por ronda." },
+    { "label": "Clear Admit — perfil clase 2027", "url": "https://www.clearadmit.com/2025/11/columbia-mba-class-of-2027-profile/", "kind": "press", "guide": "Cifras del class profile con desglose por carrera e industria." },
+    { "label": "Clear Admit — employment report clase 2025", "url": "https://www.clearadmit.com/2025/12/cbs-mba-class-of-2025-employment-report/", "kind": "report", "guide": "Resumen del reporte de empleo con empleadores y medianas por industria." },
+    { "label": "Employment report oficial", "url": "https://business.columbia.edu/recruiters/employment-report", "kind": "report", "guide": "PDF oficial (puede requerir navegador)." },
+    { "label": "P&Q — Meet the Class of 2027", "url": "https://poetsandquants.com/2026/03/06/meet-columbia-business-schools-mba-class-of-2027/", "kind": "press", "guide": "Perfiles de estudiantes, contexto de la escuela, campus y cultura." },
+    { "label": "P&Q — empleo 2025", "url": "https://poetsandquants.com/2026/01/12/what-job-market-slump-offers-acceptances-pay-all-rose-for-columbia-in-2025/", "kind": "press", "guide": "Análisis del reporte de empleo 2025 comparado con HBS/Wharton/GSB." },
+    { "label": "mbaMission — ensayos 2026-27", "url": "https://www.mbamission.com/blog/how-to-get-into-columbia-business-school-cbs-essay-tips-and-examples/", "kind": "blog", "guide": "Prompts exactos de short answers y ensayos (agosto y enero) con consejos." },
+    { "label": "AI in Business Initiative", "url": "https://business.columbia.edu/ai-in-business", "kind": "official", "guide": "Iniciativa de IA (oct-2025), director, facultad y programas." },
+    { "label": "Clusters & Learning Teams", "url": "https://business.columbia.edu/clusters-learning-teams", "kind": "official", "guide": "Cómo funcionan clusters de 65-70 y equipos de 4-5." },
+    { "label": "Student Clubs (CBS Students)", "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs", "kind": "club", "guide": "Listado oficial de 80+ clubs." },
+    { "label": "Grade non-disclosure (Academic Standards)", "url": "https://students.business.columbia.edu/office-of-student-affairs/academic-essentials/policy-library/academic-policies/academic-standards", "kind": "official", "guide": "Texto de la norma estudiantil de no divulgación de notas." },
+    { "label": "YouTube — Columbia Business School", "url": "https://www.youtube.com/columbiabusiness", "kind": "video", "guide": "Canal oficial: tours, vida MBA, facultad." },
+    { "label": "Instagram @columbia_biz", "url": "https://www.instagram.com/columbia_biz/?hl=en", "kind": "social", "guide": "Vida de campus día a día." },
+    { "label": "LinkedIn — Columbia Business School", "url": "https://www.linkedin.com/school/columbia-business-school/", "kind": "social", "guide": "Buscar alumni mexicanos y ex-McKinsey." },
+    { "label": "GMAT Club — reseñas de estudiantes", "url": "https://gmatclub.com/reviews/business_school/cbs-7", "kind": "student", "guide": "Reseñas con pros y contras sinceros (finanzas, costo, distracción NYC)." },
+    { "label": "Tour virtual 360", "url": "https://www.youvisit.com/tour/gsb.columbia/144078?pl=v&m_prompt=1", "kind": "tour", "guide": "Recorrido inmersivo del campus." },
+    { "label": "Better Halves Club", "url": "https://www.cbsbetterhalvesclub.com/", "kind": "club", "guide": "Club de parejas: eventos, recursos, clases." },
+    { "label": "LABA", "url": "https://groups.gsb.columbia.edu/LABA/", "kind": "club", "guide": "Club latinoamericano: conferencia, treks, directiva." },
+    { "label": "Podcast — análisis empleo consultoría CBS 2025 (Atul Jose)", "url": "https://www.ivoox.com/en/consulting-salary-placements-2025-columbia-mba-employment-audios-mp3_rf_167794827_1.html", "kind": "podcast", "guide": "Episodio sobre colocación en consultoría del reporte 2025." }
+  ],
+  "videos": [
+    { "title": "Take a student-led tour of Columbia Business School", "url": "https://www.youtube.com/watch?v=PDIgGSALwzw", "guide": "Tres estudiantes recorren Manhattanville (2022).", "minutes": null },
+    { "title": "An 8K Tour of Columbia Business School's New Manhattanville Campus", "url": "https://www.youtube.com/watch?v=NdLy8v-3EqI", "guide": "Recorrido visual de Kravis y Geffen Hall (2022).", "minutes": null },
+    { "title": "First Looks — CBS's new Manhattanville Facilities", "url": "https://www.youtube.com/watch?v=CnVm9mURkKA", "guide": "Cuatro estudiantes entran por primera vez al campus nuevo (2021).", "minutes": null },
+    { "title": "MBA Life at Columbia Business School", "url": "https://www.youtube.com/watch?v=QsNk4gH0RqY", "guide": "Vídeo oficial de vida MBA.", "minutes": null },
+    { "title": "Welcome to Columbia Business School", "url": "https://www.youtube.com/watch?v=LO4miOp84oA", "guide": "Presentación institucional.", "minutes": null },
+    { "title": "Columbia Business School — 'Very Center of Business'", "url": "https://www.youtube.com/watch?v=YFyBmvnqGkk", "guide": "El lema en vídeo: cómo se vende la ciudad como campus.", "minutes": null }
+  ],
+  "gallery": [
+    { "url": "http://127.0.0.1:8120/static/img/columbia/g1.jpg", "placeholder": "Kravis Hall visto desde The Square, cristal y escaleras visibles, tarde de otoño.", "query": "Henry R. Kravis Hall Columbia Business School exterior" },
+    { "url": "http://127.0.0.1:8120/static/img/columbia/g2.jpg", "placeholder": "Aula en gradas de Geffen Hall con un cluster de ~70 en clase de core.", "query": "Columbia Business School Geffen Hall classroom" },
+    { "url": null, "placeholder": "Happy hour de jueves en el atrio, estudiantes con gafetes de cluster.", "query": "Columbia Business School Thursday happy hour students" },
+    { "url": "https://business.columbia.edu/sites/default/files-efs/articles/images_upload/DSC03864.jpg", "placeholder": "Hackathon NYC Build With AI en campus, mesas con laptops y pantallas.", "query": "NYC Build With AI hackathon Columbia Business School" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/IRT_Broadway_Line_near_125_St_vc.jpg", "placeholder": "Calle 125 y Broadway bajo el viaducto del metro, entrada a Manhattanville.", "query": "125th Street Broadway Manhattanville viaduct" },
+    { "url": null, "placeholder": "Skyline de Manhattan desde Riverside Park en invierno con nieve.", "query": "Riverside Park Manhattan winter snow skyline" },
+    { "url": null, "placeholder": "Conferencia de LABA con banderas latinoamericanas y panel.", "query": "Columbia Business School Latin American Business Conference LABA" },
+    { "url": "https://poetsandquants.com/wp-content/uploads/sites/5/2022/01/Follies-Live-Show-Fall-2021-Closer.jpeg", "placeholder": "Escenario de Follies, sketch con estudiantes disfrazados.", "query": "Columbia Business School Follies show" }
+  ],
+  "sources": [
+    "https://www.clearadmit.com/2025/11/columbia-mba-class-of-2027-profile/",
+    "https://www.clearadmit.com/2025/12/cbs-mba-class-of-2025-employment-report/",
+    "https://www.clearadmit.com/mba-application-deadlines/columbia-business-school-mba-deadlines/",
+    "https://www.clearadmit.com/schools/columbia/",
+    "https://www.clearadmit.com/2025/11/ai-offerings-at-top-business-schools/",
+    "https://poetsandquants.com/2026/03/06/meet-columbia-business-schools-mba-class-of-2027/",
+    "https://poetsandquants.com/2026/01/12/what-job-market-slump-offers-acceptances-pay-all-rose-for-columbia-in-2025/",
+    "https://menlocoaching.com/top-mba-programs/columbia/",
+    "https://www.mbaandbeyond.com/blog/columbia-mba-j-term-program",
+    "https://www.mbamission.com/blog/how-to-get-into-columbia-business-school-cbs-essay-tips-and-examples/",
+    "https://gmatclub.com/reviews/business_school/cbs-7",
+    "https://blog.cambridgecoaching.com/what-surprised-me-the-most-about-columbia-business-school",
+    "https://www.stacyblackman.com/blog/cbs-mba-applicants-advice/",
+    "https://groups.gsb.columbia.edu/LABA/",
+    "https://groups.gsb.columbia.edu/hba/home/",
+    "https://groups.gsb.columbia.edu/mca/home/",
+    "https://groups.gsb.columbia.edu/AIC/",
+    "https://groups.gsb.columbia.edu/rea/",
+    "https://groups.gsb.columbia.edu/energy/",
+    "https://groups.gsb.columbia.edu/ceo/",
+    "https://www0.gsb.columbia.edu/students/organizations/laba/about_us.html",
+    "https://business.columbia.edu/ai-in-business",
+    "https://business.columbia.edu/dfi/curriculum",
+    "https://business.columbia.edu/insights/prototyping-future-applied-AI-NYC-build-with-AI-hackathon",
+    "https://events.business.columbia.edu/event/ai-club-x-iterate-nyc-hackathon",
+    "https://business.columbia.edu/press-release/cbs-press-releases/full-time-mba-and-emba-programs-awarded-stem-designation",
+    "https://business.columbia.edu/recruiters/recruit-at-cbs/international-hiring",
+    "https://students.business.columbia.edu/office-of-student-affairs/academic-essentials/policy-library/academic-policies/academic-standards",
+    "https://freakonomics.com/2011/10/why-do-only-top-mba-programs-practice-grade-non-disclosure/",
+    "https://www.gmac.com/resources/learners/how-to-apply/scholarships-financing/columbia-mba-cost",
+    "https://www.cbsbetterhalvesclub.com/",
+    "https://dsrny.com/press-release/columbia-business-school-opens-two-new-buildings-completing-the-first-phase-of-the-university-s-17-acre-manhattanville-campus"
+  ]
+}

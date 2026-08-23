@@ -1,0 +1,114 @@
+// Vista Calendario (v2): bandas por mes con cabecera editorial, marcador de hoy, gate, restricción activa dominante.
+import { api } from '../api.js';
+import { el, esc, fmtDate, fmtMonth, monthKey, days, daysShort, dateMark, frenteLabel, viaLabel, toast, tzShort } from '../util.js';
+
+let showDone = false, onlyCritical = false, school = '';
+const MES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+
+export async function render(root, params, ctx) {
+  const d = await api.get('/api/calendario');
+  ctx.setVia(d.via);
+  root.innerHTML = '';
+  const ac = d.active_constraint;
+  root.appendChild(el(`<div class="view-head">
+    <div><span class="eyebrow">${esc(viaLabel(d.via))}</span><h1 style="margin-top:.5rem">Calendario</h1></div>
+    <span class="spacer"></span>
+    <span class="sub">ancla ${d.anchor ? `${esc(d.anchor.school)} ${esc(d.anchor.round)} · ${dateMark({ date: d.anchor.deadline, source: d.anchor.source, basis: d.anchor.basis })}` : '—'} · ${d.anchor_mode === 'capturadas' ? 'tus aplicaciones' : 'todas las escuelas'}</span>
+    <span class="legend"><span class="date oficial">oficial</span><span class="date estimado">estimado</span></span>
+  </div>`));
+
+  if (ac) {
+    root.appendChild(el(`<section class="bento" style="margin-bottom:1.5rem"><div class="shell reveal b12 accent"><div class="core tight" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+      <div><span class="eyebrow">Restricción activa</span><p class="display m" style="margin-top:.4rem">${esc(ac.title)}</p></div>
+      <span class="spacer" style="flex:1"></span>
+      <div class="mini-kpi"><b class="num">${daysShort(ac.days_left)}</b><span class="xs faint">${dateMark({ date: ac.due, source: ac.source, basis: ac.basis })}</span></div>
+      <div class="mini-kpi"><b style="font-size:1.1rem">${esc(ac.anchor_title || '')}</b><span class="xs faint">ancla · ${ac.lead_days} d de margen${d.constraint_on_estimate ? ' · sobre estimado' : ''}</span></div>
+    </div></div></section>`));
+  }
+
+  const bar = el(`<div class="filters">
+    <button class="chip ${!onlyCritical ? 'on' : ''}" data-f="all">Todo</button>
+    <button class="chip ${onlyCritical ? 'on' : ''}" data-f="crit">Solo ruta crítica</button>
+    <label class="chip" style="display:inline-flex;align-items:center;gap:.4rem"><input type="checkbox" class="check" id="show-done" ${showDone ? 'checked' : ''}>mostrar hechos</label>
+    <span style="flex:1"></span>
+    <select id="school-sel"><option value="">Cadena global (ancla)</option>${d.per_school.map(s => `<option value="${s.school_id}" ${school === s.school_id ? 'selected' : ''}>${esc(s.school)} — ${esc(s.round)} ${esc(fmtDate(s.deadline))}</option>`).join('')}</select>
+  </div>`);
+  root.appendChild(bar);
+  bar.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { onlyCritical = b.dataset.f === 'crit'; rerender(); }));
+  bar.querySelector('#show-done').addEventListener('change', (e) => { showDone = e.target.checked; rerender(); });
+  bar.querySelector('#school-sel').addEventListener('change', (e) => { school = e.target.value; rerender(); });
+
+  let events = d.events, activeId = ac && ac.id;
+  if (school) {
+    const ps = await api.get('/api/calendario/escuela/' + school);
+    activeId = ps.active_constraint && ps.active_constraint.id;
+    events = [
+      { kind: 'deadline', date: ps.deadline, time: ps.deadline_time, tz: ps.deadline_tz, title: `${ps.school} — ${ps.round}`, source: ps.deadline_source, basis: ps.deadline_basis, days: ps.days_to_deadline, captured: ps.captured, round_id: ps.round_id },
+      ...ps.milestones.filter(m => m.due).map(m => ({ kind: 'milestone', date: m.due, title: m.title, id: m.id, frente: m.frente, source: m.source, basis: m.basis, critical: m.critical, done: m.done, skipped: m.skipped, overdue: m.overdue, days: m.days_left, anchor_title: m.anchor_title, evidence_key: m.evidence_key, is_active_constraint: activeId === m.id, description: m.description, done_source: m.done_source })),
+      ...d.events.filter(e => e.kind === 'gate'),
+    ].sort((a, b) => a.date.localeCompare(b.date));
+    root.appendChild(el(`<p class="note" style="margin-bottom:1.25rem">Cadena de <b>${esc(ps.school)}</b> (${esc(ps.round)}, ${dateMark({ date: ps.deadline, source: ps.deadline_source, basis: ps.deadline_basis })}${ps.deadline_time ? ' ' + esc(ps.deadline_time) + ' ' + esc(tzShort(ps.deadline_tz)) : ''}). ${ps.captured ? 'Aplicación capturada.' : 'Aún no capturada en Aplicaciones.'}</p>`));
+  }
+  events = events.filter(e => {
+    if (e.kind === 'milestone') {
+      if (!showDone && (e.done || e.skipped)) return false;
+      if (onlyCritical && !e.critical && !e.is_active_constraint) return false;
+    }
+    if (onlyCritical && e.kind === 'deadline' && !e.captured && d.anchor && e.round_id !== d.anchor.round_id) return false;
+    return true;
+  });
+
+  // agrupar por mes
+  const groups = [];
+  for (const e of events) {
+    const k = monthKey(e.date);
+    let g = groups[groups.length - 1];
+    if (!g || g.key !== k) { g = { key: k, items: [] }; groups.push(g); }
+    g.items.push(e);
+  }
+  const tl = el('<div class="tl"></div>');
+  let todayDrawn = false;
+  for (const g of groups) {
+    const [y, m] = g.key.split('-').map(Number);
+    const block = el(`<div class="tl-month reveal">
+      <div class="mh"><div class="mm">${MES_L[m - 1]}</div><div class="my">${y}</div><div class="mc">${g.items.length} ${g.items.length === 1 ? 'evento' : 'eventos'}</div></div>
+      <div class="tl-items"></div></div>`);
+    const items = block.querySelector('.tl-items');
+    for (const e of g.items) {
+      if (!todayDrawn && e.date > d.today) { items.appendChild(el(`<div class="tl-item" style="grid-template-columns:1fr;padding:.2rem 0;border:0"><span class="xs" style="color:var(--accent-2);letter-spacing:.14em;text-transform:uppercase;font-weight:600;border-top:1.5px solid var(--accent);padding-top:.25rem">hoy · ${esc(fmtDate(d.today))}</span></div>`)); todayDrawn = true; }
+      items.appendChild(renderEvent(e));
+    }
+    tl.appendChild(block);
+  }
+  root.appendChild(tl);
+  tl.querySelectorAll('[data-mark]').forEach(b => b.addEventListener('click', async (e) => {
+    const id = e.currentTarget.dataset.mark, st = e.currentTarget.dataset.status;
+    try { await api.put('/api/milestones/' + id, { status: st }); toast(st === 'hecho' ? 'Hito marcado a mano' : 'Hito reabierto'); rerender(); } catch (err) { toast(err.message); }
+  }));
+  function rerender() { render(root, params, ctx).then(() => ctx.reveal && ctx.reveal()); }
+}
+
+function renderEvent(e) {
+  const cls = ['tl-item', e.kind, e.source === 'estimado' ? 'estimado' : '', e.done ? 'done' : '', e.overdue ? 'overdue' : '', e.is_active_constraint ? 'active' : ''].join(' ');
+  if (e.kind === 'deadline') {
+    return el(`<div class="${cls}">
+      <span class="d">${dateMark({ date: e.date, source: e.source, basis: e.basis }, { year: false })}</span>
+      <span class="t"><b style="font-family:var(--serif);font-size:1.05rem;letter-spacing:-.01em">${esc(e.title)}</b>${e.time ? ` <span class="xs faint">${esc(e.time)} ${esc(tzShort(e.tz))}</span>` : ''}${e.captured ? ' <span class="tag accent">aplicando</span>' : ''}</span>
+      <span class="r">${daysShort(e.days)}</span></div>`);
+  }
+  if (e.kind === 'gate') {
+    return el(`<div class="${cls}">
+      <span class="d">${dateMark({ date: e.date, source: e.source || 'oficial', basis: e.basis }, { year: false })}</span>
+      <span class="t"><b style="font-family:var(--serif);font-size:1.05rem">${esc(e.title)}</b><small>${esc(e.estado)}${e.resultado ? ' · ' + esc(e.resultado) : ''}</small></span>
+      <span class="r">${daysShort(e.days)}</span></div>`);
+  }
+  const evid = e.evidence_key && e.evidence_key.startsWith('gmat_');
+  const action = e.done
+    ? (e.done_source === 'manual' ? `<button class="btn ghost xs" data-mark="${e.id}" data-status="pendiente">reabrir</button>` : `<span class="xs faint">evidencia</span>`)
+    : (evid ? `<span class="xs faint" title="Lo resuelve GMAT-Tutor">por evidencia</span>` : `<button class="btn ghost xs" data-mark="${e.id}" data-status="hecho">hecho</button>`);
+  return el(`<div class="${cls}">
+    <span class="d">${dateMark({ date: e.date, source: e.source, basis: e.basis }, { year: false })}</span>
+    <span class="t"><span class="fr ${esc(e.frente)}"></span>${e.is_active_constraint ? '<span class="tag accent">restricción activa</span> ' : ''}${e.critical && !e.is_active_constraint ? '<span class="tag">ruta crítica</span> ' : ''}${esc(e.title)}
+      <small>${esc(frenteLabel(e.frente))} · desde ${esc(e.anchor_title || '')}${e.description ? ' · ' + esc(e.description) : ''}</small></span>
+    <span class="r">${daysShort(e.days)} ${action}</span></div>`);
+}

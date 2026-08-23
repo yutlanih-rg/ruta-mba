@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta MBA</title>
+<link rel="stylesheet" href="/static/css/app.css">
+<script>
+  // Evita el parpadeo: aplica el tema guardado antes de pintar.
+  try { var q = new URLSearchParams(location.search).get('theme'); var t = q || localStorage.getItem('theme'); if (!t && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark'; if (t) document.documentElement.setAttribute('data-theme', t); if (q) localStorage.setItem('theme', q); } catch (e) {}
+</script>
+</head>
+<body>
+<div id="app"><main><p class="faint">Ruta MBA — cargando…</p></main></div>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "description": "Patrocinio (sponsorship) del MBA por McKinsey. Hechos con la disciplina del segundo cerebro: [dicho] lo dijo él, [inferido] deducción, [pendiente] falta verificar. Los nombres de personas NO van aquí: van en la tabla contact de la app (los captura él). Fuente: 19.Second-brain/wiki/me/plan-mba.md, red-profesional.md, orgs/mckinsey.md.",
+    "schema_version": 1,
+    "checked_on": "2026-08-19"
+  },
+  "firm": "McKinsey & Company",
+  "evaluation": {
+    "title": "Evaluación que define el sponsorship",
+    "date": "2026-10-15",
+    "date_source": "estimado",
+    "date_basis": "Él dijo 'octubre de 2026' y que 'podría moverse de fecha' [dicho]. Sin día publicado; se toma la mitad del mes como fecha de planificación. Cuando tenga la fecha real, cambiarla aquí.",
+    "source_url": null,
+    "checked_on": "2026-08-19",
+    "if_ok": "Medio año más en la firma (hasta ~abril 2027) y luego el MBA [dicho].",
+    "if_not": "[pendiente] No lo ha dicho. Implica financiar el MBA sin la firma → módulo Finanzas."
+  },
+  "mechanics": [
+    {"tag": "dicho", "text": "McKinsey patrocina la matrícula a cambio de un mínimo de tiempo de regreso en la firma como asociado."},
+    {"tag": "dicho", "text": "Planea además pedir un préstamo a McKinsey."},
+    {"tag": "pendiente", "text": "¿El préstamo y el sponsorship son el mismo instrumento o dos distintos con condiciones distintas?"},
+    {"tag": "pendiente", "text": "¿Cuánto tiempo exige exactamente el compromiso de regreso?"},
+    {"tag": "dicho", "text": "No está seguro de querer volver a la firma después del MBA; cree que la consultoría será muy distinta en dos años por la IA."},
+    {"tag": "inferido", "text": "Aplicar en R1 'mejora las posibilidades de beca' y así depender menos del sponsorship. Con la vía 2027-R2 esa ventaja no existe; con la vía 2028-R1 sí."}
+  ],
+  "critical_mass": {
+    "text": "Tiene 'un par' de socios ya contactados y a favor; falta 'asegurar masa crítica de socios' [dicho].",
+    "target_note": "Cuántos hacen masa crítica lo define él (setting sponsorship_target). Sin ese número el contador muestra [pendiente], no una meta inventada.",
+    "groups": [
+      {"id": "socios", "label": "Socios y APs que respaldan el sponsorship", "priority": 1, "roles": ["socio", "ap"], "note": "Prioridad máxima, deadline octubre."},
+      {"id": "managers", "label": "Managers con los que conectó bien", "priority": 2, "roles": ["manager"], "note": "Posibles recomendadores."},
+      {"id": "colegas-mba", "label": "Compañeros que ya hicieron su MBA y volvieron", "priority": 2, "roles": ["colega-mba"], "note": "Fuente directa sobre el proceso: justo lo que dice no tener claro."},
+      {"id": "clientes", "label": "Contrapartes de cliente (SMNYL, Chedraui, Tec de Monterrey…)", "priority": 3, "roles": ["cliente"], "note": "Historias y, quizá, una carta externa."},
+      {"id": "externos", "label": "Fuera de McKinsey (Puentes de Acero, FI UNAM, Guelaguetza, familia)", "priority": 4, "roles": ["externo"], "note": "Red que ya existe; se inventaría antes de 'ampliarla'."}
+    ]
+  },
+  "open_questions": [
+    {"id": "q-prestamo-vs-sponsorship", "text": "¿Préstamo y sponsorship son lo mismo? ¿Condiciones de cada uno?"},
+    {"id": "q-tiempo-regreso", "text": "¿Cuántos meses/años de regreso exige el sponsorship?"},
+    {"id": "q-fecha-evaluacion", "text": "¿Fecha exacta de la evaluación de octubre? ¿Quién evalúa?"},
+    {"id": "q-que-pasa-si-no", "text": "Si la evaluación no sale: ¿plan B de financiamiento y de tiempo en la firma?"},
+    {"id": "q-lista-personas", "text": "La lista de personas que él ofreció pasar (nombre, rol, proyecto, relación, reach out, respuesta, ¿carta?)."},
+    {"id": "q-masa-critica", "text": "¿Cuántos socios a favor son 'masa crítica'? Fijar el número."}
+  ],
+  "talking_points": [
+    "Por qué ahora: el punto de decisión es octubre; después ya no hay colchón para R2 de enero.",
+    "Qué pido: respaldo explícito en la evaluación + una conversación sobre condiciones de regreso.",
+    "Qué ofrezco: plan concreto (escuelas, fechas, GMAT/TOEFL en calendario, banco de historias), no una idea vaga.",
+    "Qué no digo todavía: si volveré o no. Primero entender las condiciones reales."
+  ]
+}

@@ -1,0 +1,283 @@
+// Micrositio por escuela: #escuela/<id>. Página larga, lenta, con aire. Contenido de content/schools/<id>.json.
+// Las imágenes son huecos descritos (placeholder + query) salvo que el JSON traiga url.
+import { api } from '../api.js';
+import { el, esc, fmtDate, dateMark, money, num, viaLabel, tzShort, days } from '../util.js';
+
+const CHAPTERS = [
+  ['fama', 'La fama'], ['programa', 'El programa'], ['ia', 'Inteligencia artificial'], ['vida', 'La vida ahí'],
+  ['estudiantes', 'Quiénes son'], ['clubs', 'Clubs'], ['carreras', 'Después'], ['tu', 'Tú ahí'], ['explora', 'Explora'], ['galeria', 'Galería'],
+];
+const KIND_ES = { consulting: 'consultoría', tech: 'tech · IA', latam: 'LatAm', infra: 'infraestructura', entrepreneurship: 'emprendimiento', sports: 'deporte', other: 'otros',
+  official: 'oficial', admissions: 'admisiones', blog: 'blog', video: 'vídeo', social: 'redes', podcast: 'podcast', student: 'estudiantes', report: 'reporte', tour: 'tour', press: 'prensa', club: 'club' };
+const CHEV_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>';
+const CHEV_R = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+
+export async function render(root, params, ctx) {
+  const sid = params && params[0];
+  if (!sid) { return renderIndex(root, ctx); }
+  let d;
+  try { d = await api.get('/api/sitios/' + sid); } catch (e) { root.innerHTML = `<div class="note warn">${esc(e.message)}</div>`; return; }
+  ctx.setVia(d.via);
+  const s = d.school, site = d.site, t = d.target;
+  root.innerHTML = '';
+  const wrap = el('<article class="site"></article>');
+  root.appendChild(wrap);
+
+  if (!site) {
+    wrap.appendChild(el(`<div class="hero"><div class="ph" style="aspect-ratio:21/9"><div class="desc">Portada de ${esc(s.short_name)} — aún sin investigar.</div></div>
+      <div class="hero-text"><div><span class="eyebrow">${esc(s.city || '')} · ${esc(s.country)}</span><h1>${esc(s.short_name || s.name)}</h1><p class="tagline">El micrositio de esta escuela todavía no existe. Cuando se investigue, aparecerá aquí: <code>content/schools/${esc(s.id)}.json</code>.</p></div>
+      ${facts(s, t)}</div></div>
+      <p class="small muted" style="margin-top:2rem">${esc(s.fit_notes || '')}</p>
+      <p style="margin-top:1rem"><a class="btn ghost sm" href="#escuelas/${esc(s.id)}">Ficha en Escuelas <span class="arr">→</span></a></p>`));
+    return;
+  }
+
+  // ---------- hero
+  const h = site.hero || {};
+  wrap.appendChild(el(`<div class="hero reveal">
+    ${heroCarousel(heroImages(site), h.image, s.short_name || s.name)}
+    <div class="hero-text">
+      <div><span class="eyebrow">${esc(s.city || '')} · ${esc(s.country)} · ${s.duration_months} meses</span>
+        <h1>${esc(s.short_name || s.name)}</h1>
+        <p class="tagline">${esc(h.tagline || '')}</p>
+        ${h.subtitle ? `<p class="small muted" style="margin-top:.6rem;max-width:52ch">${esc(h.subtitle)}</p>` : ''}</div>
+      ${facts(s, t, site)}
+    </div>
+    <nav class="site-nav">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</nav>
+  </div>`));
+
+  const f = site.fame || {};
+  wrap.appendChild(chapter('fama', '01', 'La fama: qué es y qué no es', `
+    <p>${esc(f.is || '')}</p>
+    ${f.is_not ? `<span class="k">Lo que no es</span><p>${esc(f.is_not)}</p>` : ''}
+    ${f.adjectives && f.adjectives.length ? `<p style="margin-top:1rem">${f.adjectives.map(a => `<span class="tag">${esc(a)}</span>`).join(' ')}</p>` : ''}
+    ${f.notes ? `<p class="small muted" style="margin-top:1rem">${esc(f.notes)}</p>` : ''}`));
+
+  const pr = site.program || {};
+  wrap.appendChild(chapter('programa', '02', 'El programa por dentro', `
+    <span class="k">Estructura</span><p>${esc(pr.structure || '')}</p>
+    <span class="k">Método</span><p>${esc(pr.method || '')}</p>
+    ${pr.grading ? `<span class="k">Calificaciones</span><p>${esc(pr.grading)}</p>` : ''}
+    ${pr.cohorts ? `<span class="k">Cohortes</span><p>${esc(pr.cohorts)}</p>` : ''}`,
+    pr.signature && pr.signature.length ? `<div class="sig">${pr.signature.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.what || '')}</p>${x.url ? `<a class="xs" href="${esc(x.url)}" target="_blank" rel="noopener">ver ↗</a>` : ''}</div>`).join('')}</div>` : ''));
+
+  const ai = site.ai || {};
+  wrap.appendChild(chapter('ia', '03', 'Inteligencia artificial aquí', `
+    ${ai.verdict ? `<div class="verdict">${esc(ai.verdict)}</div>` : ''}
+    ${ai.courses ? `<span class="k">Cursos y concentraciones</span><p>${esc(ai.courses)}</p>` : ''}
+    ${ai.notes ? `<span class="k">Notas</span><p>${esc(ai.notes)}</p>` : ''}`,
+    `${ai.centers && ai.centers.length ? `<span class="k">Centros e iniciativas</span><div class="sig">${ai.centers.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.what || '')}</p>${x.url ? `<a class="xs" href="${esc(x.url)}" target="_blank" rel="noopener">ver ↗</a>` : ''}</div>`).join('')}</div>` : ''}
+     ${ai.faculty && ai.faculty.length ? `<span class="k" style="margin-top:1.5rem">Profesores visibles</span><div class="sig">${ai.faculty.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.why || '')}</p>${x.url ? `<a class="xs" href="${esc(x.url)}" target="_blank" rel="noopener">ver ↗</a>` : ''}</div>`).join('')}</div>` : ''}
+     ${ai.clubs && ai.clubs.length ? `<p class="small" style="margin-top:1.25rem"><span class="k">Clubs de IA y tech</span>${ai.clubs.map(x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : esc(x.name)).join(' · ')}</p>` : ''}`));
+
+  const li = site.life || {};
+  wrap.appendChild(chapter('vida', '04', 'La vida ahí', `
+    <span class="k">Campus</span><p>${esc(li.campus || '')}</p>
+    <span class="k">Ciudad</span><p>${esc(li.city || '')}</p>
+    ${li.housing ? `<span class="k">Dónde viven</span><p>${esc(li.housing)}</p>` : ''}
+    ${li.cost_feel ? `<span class="k">Costo de vida, en sensación</span><p>${esc(li.cost_feel)}</p>` : ''}
+    ${li.weather ? `<span class="k">Clima</span><p>${esc(li.weather)}</p>` : ''}
+    ${li.week_rhythm ? `<span class="k">Ritmo de la semana</span><p>${esc(li.week_rhythm)}</p>` : ''}
+    ${li.partners ? `<span class="k">Parejas y familia</span><p>${esc(li.partners)}</p>` : ''}`,
+    `${li.traditions && li.traditions.length ? `<span class="k">Tradiciones</span><div class="sig">${li.traditions.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.what || '')}</p></div>`).join('')}</div>` : ''}
+     ${galleryPick(site, 0, 2)}`));
+
+  const st = site.students || {}, p = st.profile || {};
+  const pv = (v, suf = '') => v == null ? '—' : (typeof v === 'number' ? num(v, Number.isInteger(v) ? 0 : 1) + suf : esc(String(v)));
+  wrap.appendChild(chapter('estudiantes', '05', 'Quiénes son los estudiantes', `
+    <div class="prof">
+      <div class="p"><b>${pv(p.class_size)}</b><span>clase</span></div>
+      <div class="p"><b>${pv(p.intl_pct, '%')}</b><span>internacionales</span></div>
+      <div class="p"><b>${pv(p.women_pct, '%')}</b><span>mujeres</span></div>
+      <div class="p"><b>${pv(p.avg_age)}</b><span>edad</span></div>
+      <div class="p"><b>${pv(p.avg_work_years)}</b><span>años de trabajo</span></div>
+      <div class="p"><b>${pv(p.avg_gmat)}</b><span>GMAT</span></div>
+      <div class="p"><b>${pv(p.countries)}</b><span>países</span></div>
+    </div>
+    <p class="xs faint">${p.source_url ? `Class profile ${esc(p.year || '')} · <a href="${esc(p.source_url)}" target="_blank" rel="noopener">fuente ↗</a>` : '<span class="pending"></span> class profile sin fuente verificada'}</p>
+    ${st.latam ? `<span class="k">Latinoamérica y México</span><p>${esc(st.latam)}</p>` : ''}
+    ${st.culture ? `<span class="k">Cultura, en honesto</span><p>${esc(st.culture)}</p>` : ''}`));
+
+  const clubs = site.clubs || [];
+  wrap.appendChild(chapter('clubs', '06', 'Clubs y comunidades', `<p>Lo que harías fuera del aula. Cada tarjeta dice qué es y qué harías tú ahí.</p>`,
+    `<div class="clubs">${clubs.map(c => `<div class="club"><span class="kind">${esc(KIND_ES[c.kind] || c.kind || '')}</span><b>${esc(c.name)}</b><p>${esc(c.what || '')}</p>${c.for_you ? `<div class="fy">${esc(c.for_you)}</div>` : ''}${c.url ? `<a class="btn ghost xs" href="${esc(c.url)}" target="_blank" rel="noopener">ir ↗</a>` : ''}</div>`).join('')}</div>`));
+
+  const ca = site.careers || {};
+  wrap.appendChild(chapter('carreras', '07', 'Después: carreras', `
+    ${ca.industries ? `<span class="k">Industrias</span><p>${esc(ca.industries)}</p>` : ''}
+    ${ca.employers ? `<span class="k">Empleadores</span><p>${esc(ca.employers)}</p>` : ''}
+    ${ca.consulting_share ? `<span class="k">Consultoría</span><p>${esc(ca.consulting_share)}</p>` : ''}
+    ${ca.salary ? `<span class="k">Salario</span><p>${esc(ca.salary)}</p>` : ''}
+    ${ca.intl_recruiting ? `<span class="k">Recruiting para internacionales</span><p>${esc(ca.intl_recruiting)}</p>` : ''}
+    ${ca.report_url ? `<p style="margin-top:1rem"><a class="btn ghost sm" href="${esc(ca.report_url)}" target="_blank" rel="noopener">Employment report <span class="arr">↗</span></a></p>` : ''}`));
+
+  const fy = site.for_you || {};
+  const essays = d.essays || [];
+  wrap.appendChild(chapter('tu', '08', 'Tú ahí', `
+    <p>${esc(fy.fit || '')}</p>
+    ${fy.watch_outs && fy.watch_outs.length ? `<span class="k">Ojo con</span><ul style="margin:.25rem 0 0 1.1rem;padding:0">${fy.watch_outs.map(w => `<li style="margin-bottom:.35rem">${esc(w)}</li>`).join('')}</ul>` : ''}
+    ${fy.essay_angles ? `<span class="k">Ángulos de ensayo con tus historias</span><p>${esc(fy.essay_angles)}</p>` : ''}
+    ${fy.ask_an_alum && fy.ask_an_alum.length ? `<span class="k">Pregúntale a un alumni</span><ol style="margin:.25rem 0 0 1.1rem;padding:0">${fy.ask_an_alum.map(w => `<li style="margin-bottom:.35rem">${esc(w)}</li>`).join('')}</ol>` : ''}`,
+    `${t ? `<div class="sig"><div class="s"><b>Tu deadline</b><p>${dateMark({ date: t.deadline, source: t.source, basis: t.basis }, { long: true })}${t.time ? ` · ${esc(t.time)} ${esc(tzShort(t.tz))}` : ''} · ${esc(t.label)} · ${esc(viaLabel(d.via))}</p></div>
+       <div class="s"><b>Inglés</b><p>${esc((s.toefl || {}).policy || '—')}</p></div>
+       <div class="s"><b>Costo</b><p>${s.tuition && s.tuition.amount != null ? money(s.tuition.amount, s.tuition.currency) + (s.tuition.period === 'year' ? ' / año' : ' programa') : '<span class="pending"></span>'} · detalle en <a href="#finanzas">Finanzas</a></p></div>
+       <div class="s"><b>Aplicación</b><p>${d.app ? `capturada · ${esc(d.app.status)} · <a href="#aplicaciones">ver</a>` : `sin capturar · <a href="#aplicaciones">capturar</a>`}</p></div></div>` : ''}
+     ${essays.length ? `<span class="k" style="margin-top:1.5rem">Los ensayos que pide</span><div class="prose" style="max-width:none">${essays.map(e => `<p style="margin-top:.6rem"><span class="xs faint" style="font-family:var(--sans)">${esc(e.title || e.kind)}${e.word_limit ? ' · ' + e.word_limit + ' palabras' : ''}</span><br><span class="q" style="font-style:italic;color:var(--ink-2)">${esc(e.prompt)}</span> <a class="xs" href="#ensayos/${esc(e.id)}">escribir →</a></p>`).join('')}</div>` : ''}`));
+
+  const links = site.links || [], vids = site.videos || [];
+  wrap.appendChild(chapter('explora', '09', 'Explora', `<p>Cada enlace dice qué vas a encontrar ahí, para que no abras diez pestañas a ciegas.</p>
+    <ul class="links">${links.map(l => `<li><span class="kind">${esc(KIND_ES[l.kind] || l.kind || '')}</span><div><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a><span class="guide">${esc(l.guide || '')}</span></div></li>`).join('')}</ul>`,
+    vids.length ? `<span class="k" style="margin-top:2rem">Vídeos</span><div class="videos">${vids.map(v => videoCard(v)).join('')}</div>` : ''));
+
+  const gal = site.gallery || [];
+  wrap.appendChild(chapter('galeria', '10', 'Galería', `<p class="small muted">Huecos descritos: cada uno dice qué imagen iría y qué buscar. Cuando tengas la imagen, pon su ruta o URL en <code>url</code> dentro de <code>content/schools/${esc(s.id)}.json</code> y aparecerá aquí.</p>`,
+    `<div class="gallery">${gal.map(g => `<div class="g">${img(g, 'sm')}</div>`).join('')}</div>`));
+
+  wrap.appendChild(el(`<div class="site-end">Verificado el ${esc(site.checked_on || '')}. Fuentes: ${(site.sources || []).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//, '').slice(0, 48))}</a>`).join(' · ')}<br><br>
+    <a class="btn ghost sm" href="#escuela">Todas las escuelas <span class="arr">→</span></a> <a class="btn ghost sm" href="#escuelas/${esc(s.id)}">Ficha comparativa <span class="arr">→</span></a></div>`));
+
+  // saltos de capítulo
+  wrap.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', (e) => { e.preventDefault(); const tgt = wrap.querySelector('#ch-' + a.dataset.jump); if (tgt) tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  if (params[1]) { setTimeout(() => { const tgt = wrap.querySelector('#ch-' + params[1]); if (tgt) tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300); }
+
+  initCarousel(wrap);
+}
+
+// ---------- carrusel de portada: hero.image + galería con url, scroll horizontal infinito
+function heroImages(site) {
+  const seen = new Set(), list = [];
+  const add = (b) => { if (b && b.url && !seen.has(b.url)) { seen.add(b.url); list.push(b); } };
+  add((site.hero || {}).image);
+  (site.gallery || []).forEach(add);
+  return list;
+}
+
+function heroCarousel(images, fallback, alt) {
+  if (!images.length) return img(fallback, '', 'aspect-ratio:21/9');
+  if (images.length === 1) {
+    return `<div class="hc" data-count="1"><div class="hc-track"><div class="hc-slide"><img src="${esc(images[0].url)}" alt="${esc(images[0].placeholder || alt || '')}" loading="eager" draggable="false"></div></div></div>`;
+  }
+  const n = images.length;
+  const seq = [images[n - 1], ...images, images[0]];
+  const slides = seq.map((im, i) => `<div class="hc-slide"><img src="${esc(im.url)}" alt="${esc(im.placeholder || alt || '')}" loading="${i === 1 ? 'eager' : 'lazy'}" draggable="false"></div>`).join('');
+  const dots = images.map((_, i) => `<button type="button" class="hc-dot${i === 0 ? ' on' : ''}" data-i="${i}" aria-label="Foto ${i + 1} de ${n}"></button>`).join('');
+  return `<div class="hc" data-count="${n}" tabindex="0" role="group" aria-label="Fotos de ${esc(alt || '')}, ${n} en total, se puede navegar con las flechas del teclado">
+    <div class="hc-track">${slides}</div>
+    <button type="button" class="hc-arrow prev" aria-label="Foto anterior">${CHEV_L}</button>
+    <button type="button" class="hc-arrow next" aria-label="Foto siguiente">${CHEV_R}</button>
+    <div class="hc-dots">${dots}</div>
+  </div>`;
+}
+
+function initCarousel(root) {
+  const hc = root.querySelector('.hc');
+  if (!hc) return;
+  const track = hc.querySelector('.hc-track');
+  const n = Number(hc.dataset.count) || 0;
+  if (n < 2) return; // una sola foto (o ninguna): sin loop, sin flechas
+  const dots = Array.from(hc.querySelectorAll('.hc-dot'));
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const width = () => track.clientWidth;
+  const setPos = (idx, smooth) => {
+    const left = idx * width();
+    if (smooth && !reduceMotion) track.scrollTo({ left, behavior: 'smooth' });
+    else track.scrollLeft = left; // asignación directa: más fiable que scrollTo(auto) justo tras montar
+  };
+
+  let current = 0;
+  const updateDots = () => dots.forEach((d, i) => d.classList.toggle('on', i === current));
+  setPos(1, false); // arranca en la primera foto real (índice 1: hay un clon antes)
+
+  let scrollTimer;
+  const onScrollSettled = () => {
+    const idx = Math.round(track.scrollLeft / width());
+    if (idx <= 0) { current = n - 1; setPos(n, false); }
+    else if (idx >= n + 1) { current = 0; setPos(1, false); }
+    else { current = idx - 1; }
+    updateDots();
+  };
+  track.addEventListener('scroll', () => { clearTimeout(scrollTimer); scrollTimer = setTimeout(onScrollSettled, 120); }, { passive: true });
+
+  const go = (dir) => setPos(Math.round(track.scrollLeft / width()) + dir, true);
+  hc.querySelector('.hc-arrow.prev').addEventListener('click', () => go(-1));
+  hc.querySelector('.hc-arrow.next').addEventListener('click', () => go(1));
+  dots.forEach(d => d.addEventListener('click', () => setPos(Number(d.dataset.i) + 1, true)));
+  hc.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+  });
+
+  // arrastre con mouse (touch/trackpad ya funcionan nativos con overflow-x scroll)
+  let dragging = false, startX = 0, startScroll = 0, moved = false;
+  track.addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'touch') return;
+    dragging = true; moved = false; startX = e.clientX; startScroll = track.scrollLeft;
+    track.setPointerCapture(e.pointerId); track.classList.add('dragging');
+  });
+  track.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - startX;
+    if (Math.abs(dx) > 4) moved = true;
+    track.scrollLeft = startScroll - dx;
+  });
+  const endDrag = () => { if (dragging) { dragging = false; track.classList.remove('dragging'); } };
+  track.addEventListener('pointerup', endDrag);
+  track.addEventListener('pointerleave', endDrag);
+  track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+
+  let resizeTimer;
+  window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => setPos(current + 1, false), 150); });
+}
+
+function facts(s, t, site) {
+  const cs = site && site.program && site.program.class_size;
+  return `<div class="facts">
+    <div class="f"><b>${s.duration_months || '—'}</b><span>meses</span></div>
+    <div class="f"><b>${cs || '—'}</b><span>por generación</span></div>
+    <div class="f"><b>${t ? esc(fmtDate(t.deadline, { year: false })) : '—'}</b><span>${t ? esc(t.label) : 'deadline'}</span></div>
+  </div>`;
+}
+
+function chapter(id, num, title, prose, extra) {
+  return el(`<section class="chap reveal" id="ch-${id}"><div class="num">${num}</div><div><h2>${title}</h2><div class="prose">${prose || ''}</div>${extra || ''}</div></section>`);
+}
+
+function img(block, cls = '', style = '') {
+  block = block || {};
+  if (block.url) return `<img src="${esc(block.url)}" alt="${esc(block.placeholder || '')}" loading="lazy" style="${style}">`;
+  return `<div class="ph ${cls}" style="${style}"><div class="desc">${esc(block.placeholder || 'Imagen pendiente')}</div>${block.query ? `<div class="qry">buscar: ${esc(block.query)}</div>` : ''}</div>`;
+}
+
+function galleryPick(site, from, to) {
+  const g = (site.gallery || []).slice(from, to);
+  if (!g.length) return '';
+  return `<div class="fig" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">${g.map(x => img(x, 'sm', 'aspect-ratio:4/3;width:100%')).join('')}</div>`;
+}
+
+function ytId(url) {
+  try { const u = new URL(url); if (u.hostname.includes('youtu.be')) return u.pathname.slice(1); if (u.searchParams.get('v')) return u.searchParams.get('v'); const m = u.pathname.match(/\/(embed|shorts|live)\/([\w-]+)/); return m ? m[2] : null; } catch (e) { return null; }
+}
+function videoCard(v) {
+  const id = ytId(v.url || '');
+  const thumb = id ? `<img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
+  return `<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener"><div class="thumb">${thumb}</div><div class="t"><b>${esc(v.title)}</b><span>${esc(v.guide || '')}${v.minutes ? ' · ' + v.minutes + ' min' : ''}</span></div></a>`;
+}
+
+// ---------- índice: las 15 portadas
+async function renderIndex(root, ctx) {
+  const d = await api.get('/api/sitios');
+  ctx.setVia(d.via);
+  root.innerHTML = '';
+  root.appendChild(el(`<div class="view-head"><div><span class="eyebrow">${d.schools.length} escuelas</span><h1 style="margin-top:.5rem">Las escuelas, por dentro</h1></div>
+    <span class="spacer"></span><span class="sub">una página larga por escuela: fama, programa, IA, vida, gente, clubs, carreras, tú ahí</span></div>`));
+  const grid = el('<div class="covers"></div>');
+  for (const s of d.schools) {
+    grid.appendChild(el(`<a class="cover reveal" href="#escuela/${esc(s.id)}">
+      ${img(s.hero_image || { placeholder: `${s.short_name} — portada pendiente`, query: '' })}
+      <h3>${esc(s.short_name || s.name)}</h3>
+      <p>${esc(s.tagline || s.fame || (s.has_site ? '' : 'Micrositio pendiente de investigación.'))}</p>
+      <div class="meta">${esc(s.city || '')} · ${s.duration_months} m${s.target ? ' · ' + esc(fmtDate(s.target.deadline, { year: false })) : ''}${s.has_site ? ` · ${s.links} enlaces · ${s.videos} vídeos · ${s.clubs} clubs` : ''}${s.app ? ' · ' + esc(s.app.status) : ''}</div>
+    </a>`));
+  }
+  root.appendChild(grid);
+}
