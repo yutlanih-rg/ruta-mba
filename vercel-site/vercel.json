@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/sitios", "destination": "/data/sitios.json" },
-    { "source": "/api/sitios/:id", "destination": "/data/sitios/:id.json" }
+    { "source": "/api/sitios", "destination": "/static/data/sitios.json" },
+    { "source": "/api/sitios/:id", "destination": "/static/data/sitios/:id.json" }
   ]
 }
