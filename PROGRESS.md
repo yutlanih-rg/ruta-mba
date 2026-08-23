@@ -590,8 +590,9 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   1. **`[pendiente]` se borraba de la pantalla.** `api.js` quitaba todas las etiquetas entre corchetes, y
      como la etiqueta suele encabezar la oración, dejaba frases colgando en minúscula ("…y ya. cifras de
      cuánto se gasta"). Peor: ocultaba justo el marcador que la app promete mostrar. Ahora `[doc]` e
-     `[inferido]` se siguen quitando (son rastro de investigación) pero `[pendiente]` se traduce a texto
-     legible: "Pendiente: …" si encabeza, "(pendiente)" si va al final.
+     `[inferido]` se siguen quitando (son rastro de investigación) pero `[pendiente]` se deja tal cual,
+     que además es el token que la hoja de estilo ya pintaba con `.pending::before`: una sola convención
+     en tablas y en prosa.
   2. **"cero" y "no disponible" se dibujaban igual** en la tarjeta de GMAT: ambos un guion. Va contra la
      regla explícita del contrato. Ahora: **"Nunca"** + días desde el arranque cuando la base se leyó y no
      hay intentos; guion y etiqueta "no disponible" solo cuando de verdad no se pudo leer.
@@ -609,6 +610,11 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
      se apaga con `prefers-reduced-motion`.
   7. Faltas en mi propio texto de la sección de frescura (sin acentos, "1 escuelas", y un "Si" que debía
      ser "Sí"), y el tiempo de traslado de los viajes estaba en el tono más claro siendo dato.
+  8. **La tabla de Escuelas escondía dos columnas.** 10 columnas en 1238 px dentro de un marco de 1118:
+     "Cartas" y "Estado" quedaban fuera, con `overflow-x: auto` pero sin ninguna señal de que había más.
+     Se apretó el padding de celda (.85 → .56 rem) y se acortó la barra de duración (64 → 44 px): de
+     **120 px ocultos a 7**. Para ventanas más estrechas se añadió sombra de desplazamiento sin JS (capa
+     `local` sobre capa `scroll`), que se apaga sola al llegar al final. La primera columna ya era sticky.
   Falsas alarmas descartadas por medición, no por intuición: el móvil **no** desborda (era el método de
   captura), el gate **sí** confirma antes de resolver, y los 72 "desbordes" eran el carrusel del hero.
 
