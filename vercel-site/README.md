@@ -15,9 +15,10 @@ personal — solo la información de cada escuela.
 - `vercel.json` — reescribe `/api/sitios` y `/api/sitios/:id` hacia los archivos de `static/data/`,
   para que `api.js` y `views/escuela.js` funcionen exactamente igual que en la app real sin tocarlos.
 
-Para regenerar `data/` después de editar `content/schools/*.json`: levanta el servidor real
-(`python app/server.py --port 8120`) y vuelve a correr el script de export (ver PROGRESS.md o
-pídele a Claude que lo repita).
+Para regenerar `static/data/` después de editar `content/schools/*.json`: levanta el servidor real
+(`python app/server.py --port 8120`) y corre `python tools/export_vercel_static.py` desde la raíz
+del proyecto. Ese script también quita el prefijo `http://127.0.0.1:8120` de las imágenes locales
+(en la app real las URLs de imagen son absolutas a localhost; aquí tienen que quedar relativas).
 
 Despliegue: proyecto de Vercel con **Root Directory = `vercel-site`**, sin build command (sitio
 estático).
