@@ -284,3 +284,11 @@ iconos de librería, framework CSS.
 - `BLOQUEADO` solo ante una decisión humana real, con la pregunta concreta. Una fecha no publicada
   no bloquea: se estima.
 - Comandos: `python tools/validate.py` · `python app/server.py --port 8120` · `run.bat`.
+- Dos revisiones más, ambas sin dependencias y ambas nacidas de defectos reales:
+  - `python tools/frescura.py` — qué del contenido está por confirmarse: fechas `estimado` vigentes,
+    `checked_on` viejo, escuelas sin ronda para una vía, montos en `null`, `[pendiente]` por micrositio.
+    También vive en `GET /api/frescura` y al pie de Calendario. No corta; solo dice qué hay que volver a mirar.
+  - `python tools/uicheck.py` — abre Chrome headless y recorre las 25 rutas: errores de JS, peticiones
+    fallidas, vistas vacías, desborde a 390 px, columnas escondidas en la tabla, contraste del texto pequeño
+    y, cortando los dominios externos, imágenes rotas sin reponer. Sale ≠0 si algo rompe el contrato.
+    Necesita el servidor levantado.

@@ -634,6 +634,14 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
      ya está cubierto.
   De paso, en Hoy la tarjeta de evidencia dejaba un hueco muerto al fondo: la explicación se ancla ahora
   al pie de la tarjeta y las dos columnas quedan a la misma altura sin espacio muerto.
+- [x] **K8.** El arnés de auditoría se vuelve herramienta del repo: `python tools/uicheck.py`. Encontró ocho
+  defectos reales pero vivía en un temporal, así que la revisión no era repetible. Ahora es stdlib pura
+  (cliente WebSocket a mano, ~330 líneas), encuentra Chrome o Edge solo, y revisa cinco cosas: recorrido de
+  las 25 rutas, desborde a 390 px, columnas escondidas en la tabla de Escuelas, contraste del texto pequeño
+  contra su fondo real, e imágenes rotas con los dominios externos cortados. Sale ≠0 si algo rompe el
+  contrato; el contraste y el ancho de la tabla se reportan pero no cortan, porque son juicio de diseño.
+  *Prueba:* `python tools/uicheck.py` → **TODO EN VERDE**, exit 0. Documentado en `CLAUDE.md` y `AGENTS.md`
+  junto con `tools/frescura.py`. **Hecho 2026-08-23.**
 
 ---
 
@@ -641,6 +649,8 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
 
+- 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
+  documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
   a rutas relativas, y toda imagen que falle cae al hueco descrito. 15 escuelas, 0 rotas sin red.
 - 2026-08-23 — K6: auditoría de UI con Chrome headless + CDP propio. 7 defectos corregidos (el más grave:
