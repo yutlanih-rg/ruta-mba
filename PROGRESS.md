@@ -642,6 +642,12 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   contrato; el contraste y el ancho de la tabla se reportan pero no cortan, porque son juicio de diseño.
   *Prueba:* `python tools/uicheck.py` → **TODO EN VERDE**, exit 0. Documentado en `CLAUDE.md` y `AGENTS.md`
   junto con `tools/frescura.py`. **Hecho 2026-08-23.**
+- [x] **K9.** Estado vacío de Ensayos. Con cero aplicaciones capturadas, la vista decía "abajo están todos
+  los prompts" y lo único que había abajo era un `<details>` cerrado: la página entera se veía vacía y la
+  frase quedaba sin cumplir. Ahora el desplegable llega abierto cuando no hay escuelas capturadas, que es
+  justo cuando es el único contenido. Además la lista mostraba el id crudo de la escuela (`booth`, `hbs`);
+  la API devuelve ahora el nombre corto y se muestra "Booth", como en el resto de la app.
+  *Prueba:* la vista pasa de 212 a ~1,900 caracteres visibles; `/api/ensayos` trae `school`. **Hecho 2026-08-23.**
 
 ---
 

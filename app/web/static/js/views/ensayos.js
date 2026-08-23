@@ -14,14 +14,14 @@ export async function render(root, params, ctx) {
   // lista de prompts
   const byCaptured = [d.essays.filter(e => e.captured), d.essays.filter(e => !e.captured)];
   const item = (e) => `<li class="${sel === e.id ? 'active' : ''}" style="cursor:pointer" data-open="${e.id}">
-    <span class="when">${esc(e.school_id)}</span>
+    <span class="when">${esc(e.school || e.school_id)}</span>
     <span class="what">${esc(e.title || e.kind)} <span class="xs faint">${esc(e.kind)}${e.word_limit ? ' · ' + e.word_limit + ' pal.' : ''}${e.char_limit ? ' · ' + e.char_limit + ' car.' : ''}</span></span>
     <span class="who">${e.latest ? `v${e.latest.version} · ${e.latest.word_count} pal.${e.latest.feedback_at ? ' · con feedback' : ''}` : 'sin borrador'}</span></li>`;
   root.appendChild(el(`<section class="bento">
     <div class="shell reveal b4"><div class="core">
       <span class="eyebrow">Prompts</span>
       ${byCaptured[0].length ? `<ul class="list" style="margin-top:.5rem">${byCaptured[0].map(item).join('')}</ul>` : '<p class="empty" style="margin-top:.5rem">Aún no hay aplicaciones capturadas; abajo están todos los prompts.</p>'}
-      <details style="margin-top:.75rem"><summary>Otras escuelas (${byCaptured[1].length})</summary><ul class="list">${byCaptured[1].map(item).join('')}</ul></details>
+      <details style="margin-top:.75rem" ${byCaptured[0].length ? '' : 'open'}><summary>Otras escuelas (${byCaptured[1].length})</summary><ul class="list">${byCaptured[1].map(item).join('')}</ul></details>
     </div></div>
     <div class="shell reveal b8"><div class="core" id="editor"><p class="empty">Elige un prompt a la izquierda.</p></div></div>
   </section>`));

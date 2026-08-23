@@ -28,6 +28,9 @@ def register(router, ApiError):
     def api_list(c, p, q, body):
         es = essays(c)
         apps = {a["school_id"]: a for a in rows(c.execute("SELECT school_id, status, priority FROM application"))}
+        # nombre corto de la escuela: la lista mostraba el id crudo ("booth", "hbs") y el resto de la app
+        # usa siempre el nombre corto
+        nombres = {s["id"]: (s["short_name"] or s["name"]) for s in rows(c.execute("SELECT id, name, short_name FROM school"))}
         latest = {}
         for d in rows(c.execute("SELECT essay_id, MAX(version) v, COUNT(*) n FROM essay_draft GROUP BY essay_id")):
             latest[d["essay_id"]] = d
@@ -35,7 +38,8 @@ def register(router, ApiError):
         for e in es:
             l = latest.get(e["id"])
             dr = row(c.execute("SELECT id, version, word_count, feedback_at, created_at FROM essay_draft WHERE essay_id=? ORDER BY version DESC LIMIT 1", (e["id"],))) if l else None
-            out.append(dict(e, captured=e["school_id"] in apps, app=apps.get(e["school_id"]), latest=dr, versions=(l or {}).get("n", 0)))
+            out.append(dict(e, captured=e["school_id"] in apps, app=apps.get(e["school_id"]), latest=dr,
+                             versions=(l or {}).get("n", 0), school=nombres.get(e["school_id"], e["school_id"])))
         # escuelas capturadas primero, luego el resto
         out.sort(key=lambda x: (0 if x["captured"] else 1, (x["app"] or {}).get("priority") or 99, x["school_id"], x["kind"] != "required"))
         return {"essays": out, "ai": ai.status(c), "stories_ready": row(c.execute("SELECT COUNT(*) n FROM story WHERE status IN ('borrador','lista')"))["n"]}
