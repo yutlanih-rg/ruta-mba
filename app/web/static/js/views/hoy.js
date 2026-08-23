@@ -29,22 +29,37 @@ export async function render(root, params, ctx) {
     const d0 = w.week_start.slice(5).replace('-', '/');
     return `<div class="wb ${i === weeks.length - 1 ? 'cur' : ''} ${!w.evidence ? 'empty' : ''}" title="Semana del ${fmtDate(w.week_start)}: ${num(w.evidence, 1)} h de ${num(w.planned, 1)} planeadas"><i style="height:${w.evidence ? h : 2}%"></i><span>${d0}</span></div>`;
   }).join('');
-  const pad = Array.from({ length: Math.max(0, 8 - weeks.length) }, () => '<div class="wb empty" style="opacity:.4"><i></i></div>').join('');
-  const sinceTxt = !ev.available ? '—' : (ev.days_since_last_attempt == null ? '—' : ev.days_since_last_attempt);
-  const sinceNote = !ev.available
+  // "no disponible" y "cero" NO se dibujan igual (CLAUDE.md): si la base de GMAT-Tutor no se pudo leer
+  // se muestra un guion; si se leyó y no hay intentos, el dato existe y es "Nunca", con los días que van.
+  const noDisponible = !ev.available;
+  const nunca = ev.available && ev.days_since_last_attempt == null;
+  const diasDePlan = ev.plan_start
+    ? Math.max(0, Math.round((new Date(d.today) - new Date(ev.plan_start)) / 86400000))
+    : null;
+  const sinceTxt = noDisponible ? '—' : (nunca ? 'Nunca' : ev.days_since_last_attempt);
+  const sinceNote = noDisponible
     ? `GMAT-Tutor no se pudo leer: ${esc(ev.error || '')}. Se muestra como no disponible, no como cero.`
-    : ev.days_since_last_attempt == null
-      ? `Ningún intento de GMAT registrado en GMAT-Tutor. ${ev.attempts === 0 ? 'Cero intentos en total.' : ''}`
+    : nunca
+      ? `Cero intentos registrados en GMAT-Tutor.${diasDePlan != null ? ` Van ${diasDePlan} ${plural(diasDePlan, 'día', 'días')} desde el arranque del plan sin uno solo.` : ''}`
       : `${ev.attempts} ${plural(ev.attempts, 'intento', 'intentos')} en total · último ${esc((ev.last_attempt_at || '').slice(0, 10))}`;
+
+  // La gráfica solo se dibuja cuando hay historia real: rellenar ocho semanas con celdas vacías
+  // inventa un pasado que no existe (el plan arrancó hace poco).
+  const semanasConDatos = weeks.length;
+  const hayGrafica = ev.available && semanasConDatos >= 3;
+  const todoCero = ev.available && semanasConDatos > 0 && weeks.every(w => !w.evidence);
+  const chartHtml = hayGrafica
+    ? `<div class="week-chart" style="grid-template-columns:repeat(${semanasConDatos},1fr)"><span class="goal">${num(planned, 0)} h / semana</span>${bars}${todoCero ? `<span class="none">${semanasConDatos} ${plural(semanasConDatos, 'semana', 'semanas')} sin una sola hora con evidencia</span>` : ''}</div>`
+    : `<p class="chart-none">${noDisponible
+        ? 'Sin gráfica: la evidencia no se pudo leer.'
+        : `Sin gráfica todavía: solo hay ${semanasConDatos} ${plural(semanasConDatos, 'semana', 'semanas')} de historia desde el arranque del plan. Aparece a partir de la tercera. La referencia sigue siendo ${num(planned, 0)} h por semana.`}</p>`;
 
   root.appendChild(el(`<section class="bento">
     <div class="shell reveal b8"><div class="core">
       <span class="eyebrow">Evidencia de la semana</span>
       <div class="hero-num" style="margin-top:1rem">
         <div class="display xl ${!weekH ? 'zero' : ''} num">${ev.available ? num(weekH, 1) : '—'}<span class="unit">/ ${num(planned, 0)} h</span></div>
-        <div style="flex:1;min-width:220px">
-          <div class="week-chart"><span class="goal">${num(planned, 0)} h / semana</span>${pad}${bars}</div>
-        </div>
+        <div style="flex:1;min-width:220px">${chartHtml}</div>
       </div>
       <p class="lede" style="margin-top:2rem">${ev.available
         ? `Horas reales leídas de GMAT-Tutor: intentos y sesiones cerradas. Desde el ${esc(fmtDate(ev.plan_start))}: <b>${num(ev.evidence_hours, 1)} h</b> con evidencia de ${num(ev.planned, 0)} planeadas.`
@@ -53,7 +68,8 @@ export async function render(root, params, ctx) {
     <div class="shell reveal b4"><div class="core" style="display:flex;flex-direction:column;gap:1.5rem">
       <div>
         <span class="eyebrow">Último intento de GMAT</span>
-        <div class="display l ${sinceTxt === '—' ? 'zero' : ''} num" style="margin-top:.75rem">${sinceTxt}<span class="unit">${sinceTxt === '—' ? '' : plural(ev.days_since_last_attempt, 'día', 'días')}</span></div>
+        <div class="display l ${noDisponible || nunca ? 'zero' : ''} ${nunca ? 'word' : 'num'}" style="margin-top:.75rem">${sinceTxt}<span class="unit">${noDisponible || nunca ? '' : plural(ev.days_since_last_attempt, 'día', 'días')}</span></div>
+        ${noDisponible ? '<span class="tag" style="margin-top:.5rem;display:inline-block">no disponible</span>' : ''}
         <p class="small muted" style="margin-top:.5rem">${sinceNote}</p>
       </div>
       <div style="border-top:1px solid var(--ink-4);padding-top:1.25rem">

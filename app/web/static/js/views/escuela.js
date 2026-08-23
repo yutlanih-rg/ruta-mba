@@ -89,8 +89,8 @@ export async function render(root, params, ctx) {
     ${li.connectivity ? `<p>${esc(li.connectivity)}</p>` : ''}
     ${li.plans_typical ? `<span class="k">Los planes de siempre</span><p>${esc(li.plans_typical)}</p>` : ''}
     ${li.plans_underground ? `<div class="verdict">${esc(li.plans_underground)}</div>` : ''}`,
-    `${li.day_trips && li.day_trips.length ? `<span class="k">Escapes cercanos</span><div class="sig">${li.day_trips.map(t => `<div class="s"><b>${esc(t.place)}</b><p>${t.time ? `<span class="faint">${esc(t.time)}</span> — ` : ''}${esc(t.what || '')}</p></div>`).join('')}</div>` : ''}
-     ${li.farther_trips && li.farther_trips.length ? `<span class="k" style="margin-top:1.5rem">Más lejos, pero se puede</span><div class="sig">${li.farther_trips.map(t => `<div class="s"><b>${esc(t.place)}</b><p>${t.how ? `<span class="faint">${esc(t.how)}</span> — ` : ''}${esc(t.what || '')}</p></div>`).join('')}</div>` : ''}`));
+    `${li.day_trips && li.day_trips.length ? `<span class="k">Escapes cercanos</span><div class="sig">${li.day_trips.map(t => `<div class="s"><b>${esc(t.place)}</b><p>${t.time ? `<span class="trip-when">${esc(t.time)}</span> — ` : ''}${esc(t.what || '')}</p></div>`).join('')}</div>` : ''}
+     ${li.farther_trips && li.farther_trips.length ? `<span class="k" style="margin-top:1.5rem">Más lejos, pero se puede</span><div class="sig">${li.farther_trips.map(t => `<div class="s"><b>${esc(t.place)}</b><p>${t.how ? `<span class="trip-when">${esc(t.how)}</span> — ` : ''}${esc(t.what || '')}</p></div>`).join('')}</div>` : ''}`));
 
   const st = site.students || {}, p = st.profile || {};
   const pv = (v, suf = '') => v == null ? '—' : (typeof v === 'number' ? num(v, Number.isInteger(v) ? 0 : 1) + suf : esc(String(v)));

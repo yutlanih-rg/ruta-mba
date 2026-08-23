@@ -1,6 +1,6 @@
 // Vista Calendario (v2): bandas por mes con cabecera editorial, marcador de hoy, gate, restricción activa dominante.
 import { api } from '../api.js';
-import { el, esc, fmtDate, fmtMonth, monthKey, days, daysShort, dateMark, frenteLabel, viaLabel, toast, tzShort } from '../util.js';
+import { el, esc, fmtDate, fmtMonth, monthKey, days, daysShort, dateMark, frenteLabel, viaLabel, toast, tzShort, plural } from '../util.js';
 
 let showDone = false, onlyCritical = false, school = '';
 const MES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
@@ -31,7 +31,7 @@ export async function render(root, params, ctx) {
     <button class="chip ${onlyCritical ? 'on' : ''}" data-f="crit">Solo ruta crítica</button>
     <label class="chip" style="display:inline-flex;align-items:center;gap:.4rem"><input type="checkbox" class="check" id="show-done" ${showDone ? 'checked' : ''}>mostrar hechos</label>
     <span style="flex:1"></span>
-    <a class="btn ghost xs" id="ics-btn" href="/api/export/ics" download title="Descarga deadlines, cadena de hitos y go/no-go como calendario. Las fechas estimadas llevan (est.) en el titulo.">calendario .ics</a>
+    <a class="btn ghost xs" id="ics-btn" href="/api/export/ics" download title="Descarga deadlines, cadena de hitos y go/no-go como calendario. Las fechas estimadas llevan (est.) en el título.">calendario .ics</a>
     <select id="school-sel"><option value="">Cadena global (ancla)</option>${d.per_school.map(s => `<option value="${s.school_id}" ${school === s.school_id ? 'selected' : ''}>${esc(s.school)} — ${esc(s.round)} ${esc(fmtDate(s.deadline))}</option>`).join('')}</select>
   </div>`);
   root.appendChild(bar);
@@ -127,22 +127,22 @@ async function renderFrescura(root, d, ctx) {
   const est = (f.estimadas || []);
   const sec = el(`<section class="bento" style="margin-top:3.5rem"><div class="shell reveal b12"><div class="core">
     <span class="eyebrow">Lo que falta por confirmar</span>
-    <p class="note" style="margin-top:.6rem">El calendario se dibuja con lo que hay. Esto es lo que todavia no esta publicado por la escuela o lleva tiempo sin re-verificarse.</p>
+    <p class="note" style="margin-top:.6rem">El calendario se dibuja con lo que hay. Esto es lo que todavía no ha publicado la escuela o lleva tiempo sin re-verificarse.</p>
     <div style="display:flex;gap:2rem;flex-wrap:wrap;margin:1.1rem 0 .4rem">
-      <div class="mini-kpi"><b class="num">${t.estimadas_vigentes}</b><span class="xs faint">fechas estimadas vigentes<br>de ${t.fechas} con procedencia</span></div>
-      <div class="mini-kpi"><b class="num">${t.verificacion_vieja}</b><span class="xs faint">verificadas hace<br>${f.umbral_dias} dias o mas</span></div>
-      <div class="mini-kpi"><b class="num">${huecos.length}</b><span class="xs faint">escuelas sin ronda<br>para ${esc(viaLabel(via))}</span></div>
-      <div class="mini-kpi"><b class="num">${t.montos_nulos}</b><span class="xs faint">montos de dinero<br>todavia en blanco</span></div>
+      <div class="mini-kpi"><b class="num">${t.estimadas_vigentes}</b><span class="xs faint">${plural(t.estimadas_vigentes, 'fecha estimada vigente', 'fechas estimadas vigentes')}<br>de ${t.fechas} con procedencia</span></div>
+      <div class="mini-kpi"><b class="num">${t.verificacion_vieja}</b><span class="xs faint">${plural(t.verificacion_vieja, 'verificada hace', 'verificadas hace')}<br>${f.umbral_dias} días o más</span></div>
+      <div class="mini-kpi"><b class="num">${huecos.length}</b><span class="xs faint">${plural(huecos.length, 'escuela sin ronda', 'escuelas sin ronda')}<br>para ${esc(viaLabel(via))}</span></div>
+      <div class="mini-kpi"><b class="num">${t.montos_nulos}</b><span class="xs faint">${plural(t.montos_nulos, 'monto de dinero', 'montos de dinero')}<br>todavía en blanco</span></div>
     </div>
     <div id="fr-body"></div>
   </div></div></section>`);
   const body = sec.querySelector('#fr-body');
   for (const c of huecos) {
     const otra = Object.keys(c.tiene).find(k => k !== via && c.tiene[k]);
-    body.appendChild(el(`<p class="note warn" style="margin-top:.9rem"><b>${esc(c.school)}</b> no tiene ronda para ${esc(viaLabel(via))}, asi que el motor la deja fuera de este plan.${otra ? ` Si sirve a ${esc(viaLabel(otra))}: ${esc(c.tiene[otra].round)}, ${esc(fmtDate(c.tiene[otra].deadline))}.` : ''}</p>`));
+    body.appendChild(el(`<p class="note warn" style="margin-top:.9rem"><b>${esc(c.school)}</b> no tiene ronda para ${esc(viaLabel(via))}, así que el motor la deja fuera de este plan.${otra ? ` Sí sirve a ${esc(viaLabel(otra))}: ${esc(c.tiene[otra].round)}, ${esc(fmtDate(c.tiene[otra].deadline))}.` : ''}</p>`));
   }
   if (est.length) {
-    const det = el(`<details style="margin-top:1rem"><summary class="xs" style="cursor:pointer;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)">ver las ${est.length} fechas estimadas</summary>
+    const det = el(`<details style="margin-top:1rem"><summary class="xs" style="cursor:pointer;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)">ver ${est.length === 1 ? 'la fecha estimada' : `las ${est.length} fechas estimadas`}</summary>
       <div class="tl-items" style="margin-top:.6rem"></div></details>`);
     const box = det.querySelector('.tl-items');
     for (const e of est) {

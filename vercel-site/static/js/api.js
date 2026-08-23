@@ -1,11 +1,24 @@
 // Cliente mínimo de la API local. Sin dependencias.
 
-// Quita etiquetas de procedencia entre corchetes ([doc], [inferido], [pendiente], [doc, Clear Admit]...)
-// de todo texto que llega del servidor. El JSON fuente en content/ las conserva intactas (son rastro
-// de investigación); esto solo limpia lo que se muestra en pantalla.
+// Etiquetas de procedencia entre corchetes. [doc] e [inferido] son rastro de investigación y se quitan
+// de la pantalla (el JSON en content/ las conserva intactas). [pendiente] NO se quita: marca un hueco de
+// dato, y ocultarlo va contra la regla de la app — "si un dato no existe, se muestra vacío y marcado como
+// pendiente". Además, borrarlo dejaba frases colgando en minúscula ("…y ya. cifras de cuánto se gasta"),
+// porque la etiqueta suele encabezar la oración. Por eso se traduce a texto legible en vez de borrarse.
 function cleanText(s) {
   return s
-    .replace(/\[[^\]]*\]/g, '')
+    .replace(/\[([^\]]*)\]/g, (m, inner, off, full) => {
+      const t = inner.trim().toLowerCase();
+      if (!t.includes('pendiente')) return '';
+      const resto = t.startsWith('pendiente')
+        ? inner.trim().slice('pendiente'.length).replace(/^[:\s—-]+/, '').trim()
+        : '';
+      const antes = full.slice(0, off).replace(/\s+$/, '');
+      const despues = full.slice(off + m.length).replace(/^\s+/, '');
+      const encabeza = despues.length > 0 && (antes === '' || /[.;:!?]$/.test(antes));
+      if (encabeza) return (resto ? 'Pendiente ' + resto : 'Pendiente') + ':';
+      return resto ? '(pendiente: ' + resto + ')' : '(pendiente)';
+    })
     .replace(/ {2,}/g, ' ')
     .replace(/[ \t]+([.,;:!?])/g, '$1')
     .trim();

@@ -44,16 +44,32 @@ def _walk_dates(obj, path, out):
             _walk_dates(v, "%s[%d]" % (path, i), out)
 
 
-def _via_de_ronda(r):
-    """Misma regla que el motor: `via` explícita manda; si no, R2 de 2027-fall y R1 de 2028-fall."""
-    if r.get("via") in VIAS:
-        return r["via"]
-    intake, rnd = r.get("intake"), (r.get("round") or "").upper()
-    if intake == "2027-fall" and rnd == "R2":
-        return "2027-r2"
-    if intake == "2028-fall" and rnd == "R1":
-        return "2028-r1"
-    return None
+# Misma definicion que la tabla `track`: cada via es (intake, round_key).
+TRACK = {"2027-r2": ("2027-fall", "R2"), "2028-r1": ("2028-fall", "R1")}
+
+
+def _rondas_por_via(escuela):
+    """Que ronda sirve a cada via, con la regla EXACTA de engine.target_rounds():
+    si la escuela declara `via` en alguna ronda, solo cuentan sus rondas explicitas
+    (INSEAD R3, Cambridge R3, HEC R5, IE rolling, IMD ene-2028); si no, vale el patron
+    intake+round de la via. Entre varias candidatas gana la de deadline mas temprano.
+
+    Se replica aqui en vez de importar el motor porque esto lee `content/`, no la base:
+    tiene que poder decir la verdad del archivo aunque la base este sin sembrar."""
+    rondas = escuela.get("rounds", [])
+    explicita = any(r.get("via") in VIAS for r in rondas)
+    out = {}
+    for r in sorted(rondas, key=lambda x: ((x.get("deadline") or {}).get("date") or "9999-12-31")):
+        if explicita:
+            v = r.get("via") if r.get("via") in VIAS else None
+        else:
+            v = next((k for k, (i, rk) in TRACK.items()
+                      if r.get("intake") == i and (r.get("round") or "").upper() == rk), None)
+        if v and v not in out:
+            out[v] = {"round_id": r.get("id"), "round": r.get("round"),
+                      "deadline": (r.get("deadline") or {}).get("date"),
+                      "source": (r.get("deadline") or {}).get("date_source")}
+    return {v: out.get(v) for v in VIAS}
 
 
 def report(hoy=None, dias=DIAS_VIEJO):
@@ -86,13 +102,7 @@ def report(hoy=None, dias=DIAS_VIEJO):
     # cobertura: cada escuela debería servir a las dos vías
     cobertura = []
     for s in escuelas:
-        tiene = {v: None for v in VIAS}
-        for r in s.get("rounds", []):
-            v = _via_de_ronda(r)
-            if v and tiene[v] is None:
-                tiene[v] = {"round_id": r.get("id"), "round": r.get("round"),
-                            "deadline": (r.get("deadline") or {}).get("date"),
-                            "source": (r.get("deadline") or {}).get("date_source")}
+        tiene = _rondas_por_via(s)
         faltan = [v for v in VIAS if tiene[v] is None]
         if faltan:
             cobertura.append({"school_id": s["id"], "school": s.get("short_name") or s.get("name"),
