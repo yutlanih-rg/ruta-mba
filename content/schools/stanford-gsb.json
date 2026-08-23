@@ -5,7 +5,7 @@
     "tagline": "Change lives. Change organizations. Change the world. — la escuela chica, introspectiva y tecnológica en el corazón de Silicon Valley",
     "subtitle": "Stanford Graduate School of Business · Stanford, California (Palo Alto, Bahía de San Francisco) · MBA full-time de dos años, 6 trimestres",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/stanford-gsb/hero.jpg",
+      "url": "/static/img/stanford-gsb/hero.jpg",
       "placeholder": "Vista del Knight Management Center al atardecer: patios abiertos, arcadas de piedra clara, techos de teja, palmeras y estudiantes cruzando entre edificios con mochilas.",
       "query": "Stanford GSB Knight Management Center courtyard sunset"
     }
@@ -212,12 +212,12 @@
     {"title": "The Hispanic Business Student Association and Latin American Student Association at Stanford GSB", "url": "https://www.youtube.com/watch?v=SMKuxPxYsX8", "guide": "Vídeo de los clubs latinos de la escuela; URL vista en resultados de búsqueda (duración [pendiente]).", "minutes": null}
   ],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/stanford-gsb/g1.jpg", "placeholder": "Patio central del Knight Management Center con arcadas y estudiantes sentados al sol entre clases.", "query": "Stanford GSB Knight Management Center courtyard students"},
-    {"url": "http://127.0.0.1:8120/static/img/stanford-gsb/g2.jpg", "placeholder": "Aula en herradura de la GSB con pantallas y ventanales; profesor de pie y grupo pequeño en discusión.", "query": "Stanford GSB classroom interior"},
-    {"url": "http://127.0.0.1:8120/static/img/stanford-gsb/g3.jpg", "placeholder": "Schwab Residential Center: fachada de colores terrosos de Legorreta con estudiantes entrando con bicicletas.", "query": "Schwab Residential Center Stanford Legorreta"},
+    {"url": "/static/img/stanford-gsb/g1.jpg", "placeholder": "Patio central del Knight Management Center con arcadas y estudiantes sentados al sol entre clases.", "query": "Stanford GSB Knight Management Center courtyard students"},
+    {"url": "/static/img/stanford-gsb/g2.jpg", "placeholder": "Aula en herradura de la GSB con pantallas y ventanales; profesor de pie y grupo pequeño en discusión.", "query": "Stanford GSB classroom interior"},
+    {"url": "/static/img/stanford-gsb/g3.jpg", "placeholder": "Schwab Residential Center: fachada de colores terrosos de Legorreta con estudiantes entrando con bicicletas.", "query": "Schwab Residential Center Stanford Legorreta"},
     {"url": "https://stanforddaily.com/wp-content/uploads/2026/06/image-16.png", "placeholder": "Sesión de TALK: un estudiante de pie frente a compañeros sentados en semicírculo en una sala con luz cálida.", "query": "Stanford GSB TALK tradition students"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Stanford_University_Hoover_Tower.JPG/960px-Stanford_University_Hoover_Tower.JPG", "placeholder": "Torre Hoover y Main Quad de Stanford con palmeras, cielo azul; bicicletas por todas partes.", "query": "Stanford University Main Quad Hoover Tower palm trees"},
-    {"url": "http://127.0.0.1:8120/static/img/stanford-gsb/g6.jpg", "placeholder": "Startup Garage o hackathon de IA: equipos con laptops y post-its en una sala del GSB.", "query": "Stanford GSB Startup Garage hackathon"},
+    {"url": "/static/img/stanford-gsb/g6.jpg", "placeholder": "Startup Garage o hackathon de IA: equipos con laptops y post-its en una sala del GSB.", "query": "Stanford GSB Startup Garage hackathon"},
     {"url": null, "placeholder": "Grupo de MBA en un sendero de los Dish trails o la costa de Half Moon Bay en fin de semana.", "query": "Stanford Dish trail hike students"},
     {"url": null, "placeholder": "Noche de FOAM o LPF: estudiantes con cervezas en el patio de la GSB al anochecer.", "query": "Stanford GSB LPF happy hour courtyard"}
   ],

@@ -617,6 +617,23 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
      `local` sobre capa `scroll`), que se apaga sola al llegar al final. La primera columna ya era sticky.
   Falsas alarmas descartadas por medición, no por intuición: el móvil **no** desborda (era el método de
   captura), el gate **sí** confirma antes de resolver, y los 72 "desbordes" eran el carrusel del hero.
+- [x] **K7.** "Funciona sin internet" comprobado y arreglado. Era una promesa del contrato que nadie había
+  medido. *Prueba:* con la red externa cortada por protocolo (se bloquean los 20 dominios de imagen que
+  aparecen en el contenido), recorrido de las 15 escuelas → **0 imágenes rotas visibles**, los 11 capítulos
+  completos y 134 huecos repuestos con su descripción. **Hecho 2026-08-23.**
+  Dos cosas que estaban mal:
+  1. **54 URLs de imagen estaban fijadas a `http://127.0.0.1:8120/static/img/…`** en el propio contenido.
+     Son archivos que sirve la app: si arranca en otro puerto, las 54 se rompen, y obligaba al export
+     estático a reescribir cadenas. Ahora son rutas relativas `/static/img/…`; `validate.py` las acepta
+     solo en la llave `url` (las fuentes siguen exigiendo `http`), y el espejo de Vercel queda sin rastro
+     de localhost.
+  2. **58 imágenes son enlaces a servidores ajenos** (Wikimedia y sitios de las escuelas). Sin red daban
+     el icono roto. Ahora cualquier imagen que falle se sustituye por el mismo hueco descrito que se usa
+     cuando no hay foto, rotulado "imagen no disponible" y conservando la consulta de búsqueda sugerida.
+     La primera versión no cubría el carrusel de portada —lo más visible de la página— y dejaba 11 rotas;
+     ya está cubierto.
+  De paso, en Hoy la tarjeta de evidencia dejaba un hueco muerto al fondo: la explicación se ancla ahora
+  al pie de la tarjeta y las dos columnas quedan a la misma altura sin espacio muerto.
 
 ---
 
@@ -624,6 +641,8 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
 
+- 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
+  a rutas relativas, y toda imagen que falle cae al hueco descrito. 15 escuelas, 0 rotas sin red.
 - 2026-08-23 — K6: auditoría de UI con Chrome headless + CDP propio. 7 defectos corregidos (el más grave:
   `[pendiente]` invisible y "cero" indistinguible de "no disponible"). 25 rutas sin errores.
 - 2026-08-22 — K5: `living_cost` de Oxford y Cambridge con fuente oficial; LBS, IESE e IE siguen en null con

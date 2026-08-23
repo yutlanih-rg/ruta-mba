@@ -5,7 +5,7 @@
     "tagline": "At the very center of business: el MBA que usa Nueva York como campus extendido.",
     "subtitle": "Columbia Business School — MBA full-time de dos años (entrada en agosto) con una vía acelerada de 16 meses en enero (J-Term). Campus nuevo en Manhattanville, Harlem, desde 2022.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/columbia/hero.jpg",
+      "url": "/static/img/columbia/hero.jpg",
       "placeholder": "Fachada de vidrio de Henry R. Kravis Hall y David Geffen Hall en el campus de Manhattanville, con el parque 'The Square' entre ambos y el viaducto de Riverside Drive al fondo; estudiantes cruzando con café en mano.",
       "query": "Columbia Business School Manhattanville campus Kravis Hall Geffen Hall exterior"
     }
@@ -199,8 +199,8 @@
     { "title": "Columbia Business School — 'Very Center of Business'", "url": "https://www.youtube.com/watch?v=YFyBmvnqGkk", "guide": "El lema en vídeo: cómo se vende la ciudad como campus.", "minutes": null }
   ],
   "gallery": [
-    { "url": "http://127.0.0.1:8120/static/img/columbia/g1.jpg", "placeholder": "Kravis Hall visto desde The Square, cristal y escaleras visibles, tarde de otoño.", "query": "Henry R. Kravis Hall Columbia Business School exterior" },
-    { "url": "http://127.0.0.1:8120/static/img/columbia/g2.jpg", "placeholder": "Aula en gradas de Geffen Hall con un cluster de ~70 en clase de core.", "query": "Columbia Business School Geffen Hall classroom" },
+    { "url": "/static/img/columbia/g1.jpg", "placeholder": "Kravis Hall visto desde The Square, cristal y escaleras visibles, tarde de otoño.", "query": "Henry R. Kravis Hall Columbia Business School exterior" },
+    { "url": "/static/img/columbia/g2.jpg", "placeholder": "Aula en gradas de Geffen Hall con un cluster de ~70 en clase de core.", "query": "Columbia Business School Geffen Hall classroom" },
     { "url": null, "placeholder": "Happy hour de jueves en el atrio, estudiantes con gafetes de cluster.", "query": "Columbia Business School Thursday happy hour students" },
     { "url": "https://business.columbia.edu/sites/default/files-efs/articles/images_upload/DSC03864.jpg", "placeholder": "Hackathon NYC Build With AI en campus, mesas con laptops y pantallas.", "query": "NYC Build With AI hackathon Columbia Business School" },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/IRT_Broadway_Line_near_125_St_vc.jpg", "placeholder": "Calle 125 y Broadway bajo el viaducto del metro, entrada a Manhattanville.", "query": "125th Street Broadway Manhattanville viaduct" },

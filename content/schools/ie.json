@@ -5,7 +5,7 @@
     "tagline": "El MBA de un año (o año y medio) más internacional de Europa, con sello emprendedor y tecnológico, en pleno Madrid.",
     "subtitle": "IE Business School — International MBA (IMBA). Madrid, España. 11, 15 o 19 meses; intakes en septiembre y enero; ~92-96 % de la clase viene de fuera de España y alrededor de una cuarta parte de Latinoamérica.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/ie/hero.jpg",
+      "url": "/static/img/ie/hero.jpg",
       "placeholder": "La IE Tower (torre de cristal en Paseo de la Castellana, norte de Madrid) o la fachada del campus de María de Molina, con estudiantes entrando por la mañana.",
       "query": "IE Business School Madrid IE Tower campus exterior students"
     }
@@ -193,11 +193,11 @@
     {"title": "week in my life at IE UNIVERSITY in Madrid — VLOG", "url": "https://www.youtube.com/watch?v=Dqs3qkakmt8", "guide": "Vlog de estudiante (no MBA) para la sensación de semana en Madrid.", "minutes": null}
   ],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/ie/g1.jpg", "placeholder": "Fachada del campus de María de Molina con estudiantes en la entrada.", "query": "IE Business School Maria de Molina campus entrance"},
+    {"url": "/static/img/ie/g1.jpg", "placeholder": "Fachada del campus de María de Molina con estudiantes en la entrada.", "query": "IE Business School Maria de Molina campus entrance"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Torre_Caleido_-_CTBA_-_Madrid_01.jpg/1280px-Torre_Caleido_-_CTBA_-_Madrid_01.jpg", "placeholder": "IE Tower en la Castellana al atardecer.", "query": "IE Tower Madrid Castellana building"},
-    {"url": "http://127.0.0.1:8120/static/img/ie/g3.jpg", "placeholder": "Aula en herradura durante una clase del IMBA con debate.", "query": "IE Business School MBA classroom discussion"},
+    {"url": "/static/img/ie/g3.jpg", "placeholder": "Aula en herradura durante una clase del IMBA con debate.", "query": "IE Business School MBA classroom discussion"},
     {"url": "https://images.thesaurus.ie.edu/c/cover/q/90/w/1200/h/800/p/center/f/jpeg/ie-business-school-startup-lab-2023-igniting-the-passion-and-potential-of-future-entrepreneurs-2", "placeholder": "Equipo del Start-Up Lab presentando un pitch.", "query": "IE Business School Startup Lab pitch students"},
-    {"url": "http://127.0.0.1:8120/static/img/ie/g5.jpg", "placeholder": "Calle de Chamberí o Salamanca con terrazas; vida de barrio.", "query": "Chamberi Madrid street cafe terrace"},
+    {"url": "/static/img/ie/g5.jpg", "placeholder": "Calle de Chamberí o Salamanca con terrazas; vida de barrio.", "query": "Chamberi Madrid street cafe terrace"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/RUNNING_RETIRO_-_panoramio.jpg/1280px-RUNNING_RETIRO_-_panoramio.jpg", "placeholder": "Parque del Retiro en otoño, estudiantes corriendo.", "query": "Retiro park Madrid autumn runners"},
     {"url": null, "placeholder": "Graduación del IMBA con banderas de decenas de países.", "query": "IE Business School International MBA graduation flags"},
     {"url": "https://images.thesaurus.ie.edu/techie-conference-2023-insights-on-cybersecurity-digital-literacy-and-entrepreneurship-body-2", "placeholder": "TechIE Conference o evento del Consulting Club en el campus.", "query": "IE Business School TechIE conference students"}

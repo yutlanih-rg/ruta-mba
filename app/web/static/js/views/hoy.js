@@ -55,13 +55,13 @@ export async function render(root, params, ctx) {
         : `Sin gráfica todavía: solo hay ${semanasConDatos} ${plural(semanasConDatos, 'semana', 'semanas')} de historia desde el arranque del plan. Aparece a partir de la tercera. La referencia sigue siendo ${num(planned, 0)} h por semana.`}</p>`;
 
   root.appendChild(el(`<section class="bento">
-    <div class="shell reveal b8"><div class="core">
+    <div class="shell reveal b8"><div class="core" style="display:flex;flex-direction:column">
       <span class="eyebrow">Evidencia de la semana</span>
       <div class="hero-num" style="margin-top:1rem">
         <div class="display xl ${!weekH ? 'zero' : ''} num">${ev.available ? num(weekH, 1) : '—'}<span class="unit">/ ${num(planned, 0)} h</span></div>
         <div style="flex:1;min-width:220px">${chartHtml}</div>
       </div>
-      <p class="lede" style="margin-top:2rem">${ev.available
+      <p class="lede" style="margin-top:auto;padding-top:2rem">${ev.available
         ? `Horas reales leídas de GMAT-Tutor: intentos y sesiones cerradas. Desde el ${esc(fmtDate(ev.plan_start))}: <b>${num(ev.evidence_hours, 1)} h</b> con evidencia de ${num(ev.planned, 0)} planeadas.`
         : 'Las horas se leen de GMAT-Tutor; marcar "estudié" a mano no cuenta.'}</p>
     </div></div>

@@ -5,7 +5,7 @@
     "tagline": "Noventa personas, doce meses, un psicoanalista y el lago Lemán: el MBA que se vende como un año de transformación de liderazgo, no de fundamentos de negocio.",
     "subtitle": "IMD Business School — MBA full-time de un año, Lausana (Suiza), enero–diciembre, con un mes en Singapur y Shenzhen en junio.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/imd/hero.jpg",
+      "url": "/static/img/imd/hero.jpg",
       "placeholder": "El campus de IMD visto desde el lago Lemán: edificios bajos de cristal y piedra, césped, y los Alpes de Saboya al fondo al atardecer.",
       "query": "IMD Lausanne campus Lake Geneva aerial"
     }
@@ -189,8 +189,8 @@
     {"url": "https://www.imd.org/wp-content/uploads/2024/04/Image-1-scaled.jpg.webp", "placeholder": "Equipo de ICP presentando entregables a ejecutivos de una multinacional.", "query": "IMD MBA International Consulting Project presentation"},
     {"url": "https://blogs.imd.org/wp-content/uploads/2025/06/Ameny_Class-visit-1024x461.jpg", "placeholder": "Clase del MBA en Singapur durante el Future Lab, visita a una empresa tecnológica.", "query": "IMD MBA Future Lab Singapore"},
     {"url": null, "placeholder": "Regata del MBA en el lago Lemán con veleros y los Alpes.", "query": "IMD MBA regatta Lake Geneva"},
-    {"url": "http://127.0.0.1:8120/static/img/imd/g6.jpg", "placeholder": "Puerto de Ouchy en Lausana al atardecer, paseo junto al lago.", "query": "Ouchy Lausanne lakeside promenade"},
-    {"url": "http://127.0.0.1:8120/static/img/imd/g7.jpg", "placeholder": "Final del MBA Venture Award: pitch ante jurado en el auditorio de IMD.", "query": "IMD MBA Venture Award pitch"},
+    {"url": "/static/img/imd/g6.jpg", "placeholder": "Puerto de Ouchy en Lausana al atardecer, paseo junto al lago.", "query": "Ouchy Lausanne lakeside promenade"},
+    {"url": "/static/img/imd/g7.jpg", "placeholder": "Final del MBA Venture Award: pitch ante jurado en el auditorio de IMD.", "query": "IMD MBA Venture Award pitch"},
     {"url": "https://www.imd.org/wp-content/uploads/2024/11/Ski_Picture3.jpg.webp", "placeholder": "Grupo de MBA esquiando en una estación de los Alpes de Vaud un fin de semana.", "query": "Lausanne ski weekend Alps Villars"}
   ],
   "sources": [

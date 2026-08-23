@@ -5,7 +5,7 @@
     "tagline": "El método del caso llevado al extremo: 90 personas, una sala, dos años de debate diario.",
     "subtitle": "Harvard Business School — Boston (Allston), MA. MBA full-time de dos años, ~940 estudiantes por clase, sin concentraciones, todo en secciones.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/hbs/hero.jpg",
+      "url": "/static/img/hbs/hero.jpg",
       "placeholder": "Baker Library | Bloomberg Center vista de frente desde el césped de Baker Lawn, con su cúpula blanca y columnas, cielo de otoño.",
       "query": "Harvard Business School Baker Library Bloomberg Center exterior autumn"
     }
@@ -200,11 +200,11 @@
     {"title": "Cold Call: The Official HBS Podcast (playlist)", "url": "https://www.youtube.com/playlist?list=PLPndSdqaaC1bsfI96CoT4A8Xww97sFWjZ", "guide": "Episodios en vídeo del podcast; elige uno de Lakhani o de estrategia con IA.", "minutes": null}
   ],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/hbs/g1.jpg", "placeholder": "Aula de Aldrich Hall en gradas, en forma de herradura, con 90 estudiantes y un profesor al centro durante un caso.", "query": "Harvard Business School Aldrich Hall classroom case method section"},
-    {"url": "http://127.0.0.1:8120/static/img/hbs/g2.jpg", "placeholder": "Baker Library | Bloomberg Center con su cúpula desde Baker Lawn, otoño.", "query": "Baker Library Bloomberg Center Harvard Business School exterior"},
-    {"url": "http://127.0.0.1:8120/static/img/hbs/g3.jpg", "placeholder": "Interior del Spangler Center: comedor lleno al mediodía, ventanales, estudiantes con laptops.", "query": "Spangler Center Harvard Business School interior dining"},
+    {"url": "/static/img/hbs/g1.jpg", "placeholder": "Aula de Aldrich Hall en gradas, en forma de herradura, con 90 estudiantes y un profesor al centro durante un caso.", "query": "Harvard Business School Aldrich Hall classroom case method section"},
+    {"url": "/static/img/hbs/g2.jpg", "placeholder": "Baker Library | Bloomberg Center con su cúpula desde Baker Lawn, otoño.", "query": "Baker Library Bloomberg Center Harvard Business School exterior"},
+    {"url": "/static/img/hbs/g3.jpg", "placeholder": "Interior del Spangler Center: comedor lleno al mediodía, ventanales, estudiantes con laptops.", "query": "Spangler Center Harvard Business School interior dining"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/John_W._Weeks_Footbridge_at_the_Charles_River_in_a_snowstorm_%2851307017133%29.jpg/1280px-John_W._Weeks_Footbridge_at_the_Charles_River_in_a_snowstorm_%2851307017133%29.jpg", "placeholder": "Puente peatonal sobre el río Charles entre Allston y Cambridge, remeros abajo, nieve en las orillas.", "query": "Charles River footbridge Harvard Business School Allston winter"},
-    {"url": "http://127.0.0.1:8120/static/img/hbs/g5.jpg", "placeholder": "Section Olympics: equipos con camisetas de colores jugando tug-of-war en el césped durante START week.", "query": "HBS Section Olympics tug of war START week"},
+    {"url": "/static/img/hbs/g5.jpg", "placeholder": "Section Olympics: equipos con camisetas de colores jugando tug-of-war en el césped durante START week.", "query": "HBS Section Olympics tug of war START week"},
     {"url": "https://www.huhousing.harvard.edu/sites/default/files/styles/max_2600x2600/public/2023-03/1WA%20Hsg%20Bklt%20photo.jpg?itok=MhnTCjRr", "placeholder": "Apartamentos de Soldiers Field Park y One Western Avenue desde Western Ave, edificios de ladrillo/concreto con el campus detrás.", "query": "Soldiers Field Park One Western Avenue Harvard housing exterior"},
     {"url": null, "placeholder": "Panel de la HBS-MIT LatAm Conference 2026 en Sloan, público con banderas de países latinoamericanos.", "query": "HBS MIT LatAm Conference 2026 panel"},
     {"url": null, "placeholder": "Estudiantes en el Harvard Innovation Lab (Batten Hall) trabajando en pizarras con diagramas de agentes de IA.", "query": "Harvard Innovation Lab Batten Hall students whiteboard"}

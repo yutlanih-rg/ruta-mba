@@ -5,7 +5,7 @@
     "tagline": "La escuela del trabajo en equipo: general management, marketing con fama y una cultura de gente que contesta el correo.",
     "subtitle": "Northwestern University · Evanston, Illinois (a 12 millas / ~30 min de downtown Chicago, a orillas del lago Michigan) · Two-Year Full-Time MBA, ~22 meses con verano de prácticas",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/kellogg/hero.jpg",
+      "url": "/static/img/kellogg/hero.jpg",
       "placeholder": "Fachada de cristal del Kellogg Global Hub vista desde la orilla del lago Michigan, cielo gris de otoño, estudiantes entrando con mochila.",
       "query": "Kellogg Global Hub Evanston exterior lake Michigan"
     }
@@ -205,13 +205,13 @@
   ],
   "gallery": [
     {"url": "https://www.kellogg.northwestern.edu/-/media/images/about/global-hub/jul-2022-updates/globa-hub-hero-carousel-01-1140x416.jpg", "placeholder": "Kellogg Global Hub desde el lago: fachada de cristal curva, atardecer.", "query": "Kellogg Global Hub exterior lakefront"},
-    {"url": "http://127.0.0.1:8120/static/img/kellogg/g2.jpg", "placeholder": "Atrio interior del Global Hub con escaleras abiertas y equipos trabajando en mesas.", "query": "Kellogg Global Hub atrium interior students"},
-    {"url": "http://127.0.0.1:8120/static/img/kellogg/g3.jpg", "placeholder": "Aula en herradura del Global Hub durante una clase de core.", "query": "Kellogg School of Management classroom tiered"},
+    {"url": "/static/img/kellogg/g2.jpg", "placeholder": "Atrio interior del Global Hub con escaleras abiertas y equipos trabajando en mesas.", "query": "Kellogg Global Hub atrium interior students"},
+    {"url": "/static/img/kellogg/g3.jpg", "placeholder": "Aula en herradura del Global Hub durante una clase de core.", "query": "Kellogg School of Management classroom tiered"},
     {"url": "https://www.kellogg.northwestern.edu/-/media/images/web2022/the-experience/global-opportunities/kwest/kwest_img.png", "placeholder": "Grupo KWEST con banderas en un aeropuerto o playa antes de empezar el año.", "query": "Kellogg KWEST trip students group"},
     {"url": null, "placeholder": "Ski Trip: cientos de estudiantes con chamarras Kellogg en la base de la montaña.", "query": "Kellogg MBA Ski Trip Aspen group photo"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Davis_Street_Stop.jpg/960px-Davis_Street_Stop.jpg", "placeholder": "Downtown Evanston: calle con cafés y el tren Purple Line; nieve ligera.", "query": "downtown Evanston Illinois street winter"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Chicago_Skyline_from_Lake_Michigan.jpg/1280px-Chicago_Skyline_from_Lake_Michigan.jpg", "placeholder": "Skyline de Chicago desde el lago en la boat party de Mi Gente Week.", "query": "Chicago skyline from Lake Michigan boat party"},
-    {"url": "http://127.0.0.1:8120/static/img/kellogg/g8.jpg", "placeholder": "Playa de Northwestern (Lakefill) en otoño con estudiantes sentados frente al lago.", "query": "Northwestern University Lakefill Evanston autumn"}
+    {"url": "/static/img/kellogg/g8.jpg", "placeholder": "Playa de Northwestern (Lakefill) en otoño con estudiantes sentados frente al lago.", "query": "Northwestern University Lakefill Evanston autumn"}
   ],
   "sources": [
     "https://www.kellogg.northwestern.edu/programs/full-time-mba/",

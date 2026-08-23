@@ -5,7 +5,7 @@
     "tagline": "Mens et manus: el MBA que se mide por lo que construyes, no por cómo te vistes.",
     "subtitle": "MIT Sloan School of Management · Cambridge, Massachusetts · MBA full-time de dos años, ~450 por generación, un solo semestre de core y después todo MIT abierto.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/mit-sloan/hero.jpg",
+      "url": "/static/img/mit-sloan/hero.jpg",
       "placeholder": "Fachada de vidrio del edificio E62 de MIT Sloan al atardecer, con el río Charles y el skyline de Boston detrás; estudiantes cruzando Memorial Drive.",
       "query": "MIT Sloan E62 building exterior Charles River Boston skyline"
     }

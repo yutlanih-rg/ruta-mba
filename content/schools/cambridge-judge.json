@@ -5,7 +5,7 @@
     "tagline": "Un año dentro de una universidad de 800 años, con el mapa de Silicon Fen al lado",
     "subtitle": "Cambridge Judge Business School — Cambridge MBA, 12 meses (septiembre a septiembre). Clase de ~217, 43 nacionalidades, 4 proyectos con cliente real. [doc]",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/cambridge-judge/hero.jpg",
+      "url": "/static/img/cambridge-judge/hero.jpg",
       "placeholder": "Fachada de Cambridge Judge Business School en Trumpington Street: el antiguo hospital Addenbrooke's reconvertido, con la fachada policromada de John Outram, y bicicletas en primer plano.",
       "query": "Cambridge Judge Business School building Trumpington Street exterior"
     }
@@ -190,8 +190,8 @@
   ],
   "videos": [],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/cambridge-judge/g1.jpg", "placeholder": "Fachada policromada de Cambridge Judge Business School en Trumpington Street, día gris, bicicletas.", "query": "Cambridge Judge Business School exterior John Outram"},
-    {"url": "http://127.0.0.1:8120/static/img/cambridge-judge/g2.jpg", "placeholder": "Atrio interior de la escuela con pasarelas y columnas de colores, estudiantes en grupos.", "query": "Cambridge Judge Business School atrium interior"},
+    {"url": "/static/img/cambridge-judge/g1.jpg", "placeholder": "Fachada policromada de Cambridge Judge Business School en Trumpington Street, día gris, bicicletas.", "query": "Cambridge Judge Business School exterior John Outram"},
+    {"url": "/static/img/cambridge-judge/g2.jpg", "placeholder": "Atrio interior de la escuela con pasarelas y columnas de colores, estudiantes en grupos.", "query": "Cambridge Judge Business School atrium interior"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cam_formal_dinner_st_johns_hall_2005.jpg/960px-Cam_formal_dinner_st_johns_hall_2005.jpg", "placeholder": "Formal hall en un college: mesas largas, velas, estudiantes con toga.", "query": "Cambridge college formal hall dinner gowns"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/KingsCollegeChapelWest.jpg/960px-KingsCollegeChapelWest.jpg", "placeholder": "Punting en el río Cam frente a King's College Chapel en primavera.", "query": "punting River Cam King's College Chapel"},
     {"url": "https://www.jbs.cam.ac.uk/wp-content/uploads/2023/06/mba-student-group-703x396-1.jpg", "placeholder": "Equipo de MBA presentando un Global Consulting Project ante un cliente.", "query": "Cambridge MBA Global Consulting Project presentation"},

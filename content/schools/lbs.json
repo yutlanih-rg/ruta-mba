@@ -5,7 +5,7 @@
     "tagline": "El MBA más internacional de Europa, con Londres como aula y un calendario que tú decides: 15, 18 o 21 meses.",
     "subtitle": "London Business School — MBA full-time, Regent's Park, Londres. Clase de ~514 con 80% internacional y 66 nacionalidades [doc].",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/lbs/hero.jpg",
+      "url": "/static/img/lbs/hero.jpg",
       "placeholder": "Fachada blanca del Ratcliffe Building (John Nash, años 1820) en Sussex Place vista desde Regent's Park, con estudiantes en el Front Lawn al atardecer.",
       "query": "London Business School Sussex Place Regent's Park Nash building front lawn"
     }
@@ -202,14 +202,14 @@
     {"title": "MBA student diary — Term five", "url": "https://www.youtube.com/watch?v=SS9Ie2cQ4K4", "guide": "Cierre del programa y salida.", "minutes": null}
   ],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g1.jpg", "placeholder": "Ratcliffe Building (Nash, estuco blanco) en Sussex Place con Regent's Park enfrente.", "query": "London Business School Sussex Place Nash building exterior"},
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g2.jpg", "placeholder": "Sammy Ofer Centre: antiguo Marylebone Town Hall restaurado, aula en herradura.", "query": "LBS Sammy Ofer Centre lecture theatre interior"},
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g3.jpg", "placeholder": "Sundowners en el Front Lawn al atardecer, cientos de estudiantes con bebidas.", "query": "London Business School Sundowners front lawn"},
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g4.jpg", "placeholder": "Tattoo: proyecciones láser sobre el edificio, puestos de comida por país, banda en vivo.", "query": "LBS Tattoo festival night projections Sussex building"},
+    {"url": "/static/img/lbs/g1.jpg", "placeholder": "Ratcliffe Building (Nash, estuco blanco) en Sussex Place con Regent's Park enfrente.", "query": "London Business School Sussex Place Nash building exterior"},
+    {"url": "/static/img/lbs/g2.jpg", "placeholder": "Sammy Ofer Centre: antiguo Marylebone Town Hall restaurado, aula en herradura.", "query": "LBS Sammy Ofer Centre lecture theatre interior"},
+    {"url": "/static/img/lbs/g3.jpg", "placeholder": "Sundowners en el Front Lawn al atardecer, cientos de estudiantes con bebidas.", "query": "London Business School Sundowners front lawn"},
+    {"url": "/static/img/lbs/g4.jpg", "placeholder": "Tattoo: proyecciones láser sobre el edificio, puestos de comida por país, banda en vivo.", "query": "LBS Tattoo festival night projections Sussex building"},
     {"url": null, "placeholder": "Study group de 5-6 personas en una sala con pizarra, vista al parque.", "query": "London Business School MBA study group classroom"},
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g6.jpg", "placeholder": "Regent's Park en otoño con corredores y el lago; Baker Street al fondo.", "query": "Regent's Park autumn lake London"},
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g7.jpg", "placeholder": "Calle de Marylebone High Street con cafés y tiendas independientes.", "query": "Marylebone High Street cafes"},
-    {"url": "http://127.0.0.1:8120/static/img/lbs/g8.jpg", "placeholder": "Stand del LatAm Club en la feria de clubs o fiesta de bienvenida latina.", "query": "LBS LatAm Club event"}
+    {"url": "/static/img/lbs/g6.jpg", "placeholder": "Regent's Park en otoño con corredores y el lago; Baker Street al fondo.", "query": "Regent's Park autumn lake London"},
+    {"url": "/static/img/lbs/g7.jpg", "placeholder": "Calle de Marylebone High Street con cafés y tiendas independientes.", "query": "Marylebone High Street cafes"},
+    {"url": "/static/img/lbs/g8.jpg", "placeholder": "Stand del LatAm Club en la feria de clubs o fiesta de bienvenida latina.", "query": "LBS LatAm Club event"}
   ],
   "sources": [
     "https://www.london.edu/masters-degrees/mba",

@@ -5,7 +5,7 @@
     "tagline": "Un campus-bosque a 17 km de París, 16 meses, 95 % internacionales: la escuela francesa que compite con INSEAD sin prisa de 10 meses.",
     "subtitle": "MBA full-time de HEC Paris en Jouy-en-Josas — formato de 16 meses (también 12 meses solo en enero), entradas en enero y septiembre, cohorte limitada a ~300 al año.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/hec-paris/hero.jpg",
+      "url": "/static/img/hec-paris/hero.jpg",
       "placeholder": "Vista aérea del campus de Jouy-en-Josas: el château, el lago y los edificios entre bosque, con el skyline de París lejano al fondo.",
       "query": "HEC Paris Jouy-en-Josas campus aerial chateau lake"
     }
@@ -422,7 +422,7 @@
   ],
   "gallery": [
     {
-      "url": "http://127.0.0.1:8120/static/img/hec-paris/g1.jpg",
+      "url": "/static/img/hec-paris/g1.jpg",
       "placeholder": "El château de HEC con el lago y el bosque en otoño.",
       "query": "HEC Paris chateau lake autumn"
     },
@@ -437,12 +437,12 @@
       "query": "HEC Paris MBA Saint-Cyr leadership seminar"
     },
     {
-      "url": "http://127.0.0.1:8120/static/img/hec-paris/g4.jpg",
+      "url": "/static/img/hec-paris/g4.jpg",
       "placeholder": "MBAT: canchas llenas, banderas de escuelas europeas.",
       "query": "MBAT HEC Paris tournament crowd"
     },
     {
-      "url": "http://127.0.0.1:8120/static/img/hec-paris/g5.jpg",
+      "url": "/static/img/hec-paris/g5.jpg",
       "placeholder": "Residencia del campus y senderos entre árboles.",
       "query": "HEC Paris campus residence Jouy-en-Josas"
     },

@@ -5,7 +5,7 @@
     "tagline": "The business school for the world: diez meses, dos campus, sin cultura dominante.",
     "subtitle": "MBA de 10 meses en Fontainebleau (Francia) y Singapur, con entradas en enero y agosto. El programa más internacional y más grande del mundo, con la consultoría como destino número uno.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/insead/hero.jpg",
+      "url": "/static/img/insead/hero.jpg",
       "placeholder": "Fachada de piedra y cristal del campus Europa en Boulevard de Constance, Fontainebleau, con el bosque al fondo y estudiantes cruzando en bici.",
       "query": "INSEAD Fontainebleau campus building exterior forest"
     }

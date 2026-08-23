@@ -5,7 +5,7 @@
     "tagline": "La escuela de finanzas que ya no quiere ser solo de finanzas: grande, analítica, y con el cluster como unidad de vida.",
     "subtitle": "The Wharton School, University of Pennsylvania — MBA full-time, Filadelfia (Pensilvania). Dos años, cuatro semestres, 19 unidades de crédito.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/wharton/hero.jpg",
+      "url": "/static/img/wharton/hero.jpg",
       "placeholder": "Fachada de Jon M. Huntsman Hall (2002, 320,000 ft²) desde la esquina de Walnut y 38th, con estudiantes entrando al atardecer; ladrillo y cristal, torre redonda.",
       "query": "Huntsman Hall Wharton exterior Walnut Street Philadelphia"
     }
@@ -203,14 +203,14 @@
     {"title": "University of Pennsylvania Campus Tour (From a Wharton MBA Student)", "url": "https://www.youtube.com/watch?v=W55xbqwkMPQ", "guide": "Campus de Penn completo visto por un MBA.", "minutes": null}
   ],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/wharton/g1.jpg", "placeholder": "Huntsman Hall: atrio central con escaleras y estudiantes entre clases; el 'forum' de la planta baja.", "query": "Huntsman Hall forum interior Wharton MBA"},
+    {"url": "/static/img/wharton/g1.jpg", "placeholder": "Huntsman Hall: atrio central con escaleras y estudiantes entre clases; el 'forum' de la planta baja.", "query": "Huntsman Hall forum interior Wharton MBA"},
     {"url": "https://technology.wharton.upenn.edu/wp-content/uploads/2019/01/JMHH-Academic-Tiered-Photo.jpg", "placeholder": "Aula de cohort en Huntsman Hall: gradas en herradura, ~70 asientos con placas de nombre.", "query": "Wharton Huntsman Hall classroom tiered cohort"},
-    {"url": "http://127.0.0.1:8120/static/img/wharton/g3.jpg", "placeholder": "MBA Pub un jueves en el 23rd Street Armory: cientos de estudiantes, mesas de clubs, banners.", "query": "Wharton MBA Pub 23rd Street Armory Thursday"},
-    {"url": "http://127.0.0.1:8120/static/img/wharton/g4.jpg", "placeholder": "Rittenhouse Square en otoño: parque con brownstones alrededor, gente caminando al campus.", "query": "Rittenhouse Square Philadelphia autumn brownstones"},
+    {"url": "/static/img/wharton/g3.jpg", "placeholder": "MBA Pub un jueves en el 23rd Street Armory: cientos de estudiantes, mesas de clubs, banners.", "query": "Wharton MBA Pub 23rd Street Armory Thursday"},
+    {"url": "/static/img/wharton/g4.jpg", "placeholder": "Rittenhouse Square en otoño: parque con brownstones alrededor, gente caminando al campus.", "query": "Rittenhouse Square Philadelphia autumn brownstones"},
     {"url": null, "placeholder": "Leadership Venture en la Patagonia o la Antártida: grupo de estudiantes con mochilas en paisaje de hielo/montaña.", "query": "Wharton Leadership Venture Antarctica Patagonia students"},
-    {"url": "http://127.0.0.1:8120/static/img/wharton/g6.jpg", "placeholder": "Wharton Follies en escena: número musical con vestuario, sala llena.", "query": "Wharton Follies musical performance"},
-    {"url": "http://127.0.0.1:8120/static/img/wharton/g7.jpg", "placeholder": "Locust Walk en Penn con hojas de otoño y el campus gótico de fondo.", "query": "Locust Walk University of Pennsylvania fall"},
-    {"url": "http://127.0.0.1:8120/static/img/wharton/g8.jpg", "placeholder": "Tangen Hall: sede de emprendimiento de Wharton/Penn, espacios de coworking y fachada moderna.", "query": "Tangen Hall Wharton entrepreneurship building"}
+    {"url": "/static/img/wharton/g6.jpg", "placeholder": "Wharton Follies en escena: número musical con vestuario, sala llena.", "query": "Wharton Follies musical performance"},
+    {"url": "/static/img/wharton/g7.jpg", "placeholder": "Locust Walk en Penn con hojas de otoño y el campus gótico de fondo.", "query": "Locust Walk University of Pennsylvania fall"},
+    {"url": "/static/img/wharton/g8.jpg", "placeholder": "Tangen Hall: sede de emprendimiento de Wharton/Penn, espacios de coworking y fachada moderna.", "query": "Tangen Hall Wharton entrepreneurship building"}
   ],
   "sources": [
     "https://mba.wharton.upenn.edu/class-profile/",

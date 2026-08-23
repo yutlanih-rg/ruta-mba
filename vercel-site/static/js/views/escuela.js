@@ -151,6 +151,7 @@ export async function render(root, params, ctx) {
   if (params[1]) { setTimeout(() => { const tgt = wrap.querySelector('#ch-' + params[1]); if (tgt) tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300); }
 
   initCarousel(wrap);
+  fallbackImgs(wrap);   // al final: antes wrap todavia estaba vacio y no habia imagenes que vigilar
 }
 
 // ---------- carrusel de portada: hero.image + galería con url, scroll horizontal infinito
@@ -162,14 +163,22 @@ function heroImages(site) {
   return list;
 }
 
+// Imagen del carrusel con la misma red de seguridad que el resto: si no carga (sin internet, enlace
+// caido), fallbackImgs la cambia por el hueco descrito en vez de dejar el icono roto en la portada.
+function hcImg(im, alt, eager) {
+  return `<img src="${esc(im.url)}" alt="${esc(im.placeholder || alt || '')}" loading="${eager ? 'eager' : 'lazy'}"`
+    + ` draggable="false" data-ph="${esc(im.placeholder || alt || '')}" data-q="${esc(im.query || '')}"`
+    + ` data-cls="hc-ph" data-st="width:100%;height:100%">`;
+}
+
 function heroCarousel(images, fallback, alt) {
   if (!images.length) return img(fallback, '', 'aspect-ratio:21/9');
   if (images.length === 1) {
-    return `<div class="hc" data-count="1"><div class="hc-track"><div class="hc-slide"><img src="${esc(images[0].url)}" alt="${esc(images[0].placeholder || alt || '')}" loading="eager" draggable="false"></div></div></div>`;
+    return `<div class="hc" data-count="1"><div class="hc-track"><div class="hc-slide">${hcImg(images[0], alt, true)}</div></div></div>`;
   }
   const n = images.length;
   const seq = [images[n - 1], ...images, images[0]];
-  const slides = seq.map((im, i) => `<div class="hc-slide"><img src="${esc(im.url)}" alt="${esc(im.placeholder || alt || '')}" loading="${i === 1 ? 'eager' : 'lazy'}" draggable="false"></div>`).join('');
+  const slides = seq.map((im, i) => `<div class="hc-slide">${hcImg(im, alt, i === 1)}</div>`).join('');
   const dots = images.map((_, i) => `<button type="button" class="hc-dot${i === 0 ? ' on' : ''}" data-i="${i}" aria-label="Foto ${i + 1} de ${n}"></button>`).join('');
   return `<div class="hc" data-count="${n}" tabindex="0" role="group" aria-label="Fotos de ${esc(alt || '')}, ${n} en total, se puede navegar con las flechas del teclado">
     <div class="hc-track">${slides}</div>
@@ -252,10 +261,29 @@ function chapter(id, num, title, prose, extra) {
   return el(`<section class="chap reveal" id="ch-${id}"><div class="num">${num}</div><div><h2>${title}</h2><div class="prose">${prose || ''}</div>${extra || ''}</div></section>`);
 }
 
+function phHtml(block, cls = '', style = '') {
+  return `<div class="ph ${cls}" style="${style}"><div class="desc">${esc(block.placeholder || 'Imagen pendiente')}</div>${block.query ? `<div class="qry">buscar: ${esc(block.query)}</div>` : ''}</div>`;
+}
+
 function img(block, cls = '', style = '') {
   block = block || {};
-  if (block.url) return `<img src="${esc(block.url)}" alt="${esc(block.placeholder || '')}" loading="lazy" style="${style}">`;
-  return `<div class="ph ${cls}" style="${style}"><div class="desc">${esc(block.placeholder || 'Imagen pendiente')}</div>${block.query ? `<div class="qry">buscar: ${esc(block.query)}</div>` : ''}</div>`;
+  if (!block.url) return phHtml(block, cls, style);
+  // Parte de las imagenes son enlaces a servidores ajenos: sin internet no cargan. En vez de dejar el
+  // icono roto, se guarda aqui la descripcion del hueco para reponerla si la carga falla (ver fallbackImgs).
+  const meta = `data-ph="${esc(block.placeholder || '')}" data-q="${esc(block.query || '')}" data-cls="${esc(cls)}" data-st="${esc(style)}"`;
+  return `<img src="${esc(block.url)}" alt="${esc(block.placeholder || '')}" loading="lazy" style="${style}" ${meta}>`;
+}
+
+// Repone el hueco descrito cuando una imagen no carga (sin red, enlace caido, imagen movida).
+function fallbackImgs(root) {
+  root.querySelectorAll('img[data-ph]').forEach(im => {
+    im.addEventListener('error', () => {
+      const rep = el(phHtml({ placeholder: im.dataset.ph || 'Imagen no disponible', query: im.dataset.q },
+                            im.dataset.cls || '', im.dataset.st || ''));
+      rep.classList.add('ph-fallo');
+      im.replaceWith(rep);
+    }, { once: true });
+  });
 }
 
 function galleryPick(site, from, to) {

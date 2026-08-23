@@ -290,7 +290,12 @@ def _walk_urls(obj, where, P):
     if isinstance(obj, dict):
         for k, v in obj.items():
             if k in ("url", "source_url", "report_url") and v is not None:
-                if not (isinstance(v, str) and v.startswith(("http://", "https://"))):
+                # Una imagen servida por la propia app va como ruta relativa (/static/img/...), no como
+                # URL absoluta: fijarla a http://127.0.0.1:8120 la rompe si el servidor corre en otro
+                # puerto y obliga al export estatico a reescribir cadenas. Las fuentes siguen siendo http.
+                ok = isinstance(v, str) and (v.startswith(("http://", "https://"))
+                                             or (k == "url" and v.startswith("/static/")))
+                if not ok:
                     P.add(where + "." + k, "URL inválida: %r" % (v,))
             else:
                 _walk_urls(v, where + "." + k, P)

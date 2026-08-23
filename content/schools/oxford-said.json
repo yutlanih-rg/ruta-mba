@@ -5,7 +5,7 @@
     "tagline": "Un MBA de doce meses dentro de una universidad de ochocientos años: impacto, colegios y una clase 96% internacional.",
     "subtitle": "University of Oxford — Saïd Business School — Oxford MBA (12 meses, inicio en septiembre). Park End Street, Oxford, Reino Unido.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/oxford-said/hero.jpg",
+      "url": "/static/img/oxford-said/hero.jpg",
       "placeholder": "Fachada de Saïd Business School en Park End Street con su anfiteatro griego exterior y la torre de ladrillo, un grupo de estudiantes saliendo con bicicletas; atardecer de otoño.",
       "query": "Saïd Business School Oxford Park End Street building exterior amphitheatre"
     }
@@ -195,8 +195,8 @@
     {"title": "A day in a life at Oxford | formal dinner, 48 hr vlog & campus tour", "url": "https://www.youtube.com/watch?v=bdCgEQ88xqI", "guide": "Vlog no oficial con cena formal y recorrido por la ciudad; útil para la sensación de colleges (no es MBA).", "minutes": null}
   ],
   "gallery": [
-    {"url": "http://127.0.0.1:8120/static/img/oxford-said/g1.jpg", "placeholder": "Fachada de Saïd Business School en Park End Street con su anfiteatro exterior y la torre.", "query": "Saïd Business School Oxford exterior amphitheatre Park End Street"},
-    {"url": "http://127.0.0.1:8120/static/img/oxford-said/g2.jpg", "placeholder": "Aula de MBA en Saïd con paredes de madera y ~80 alumnos en sesión de caso.", "query": "Saïd Business School lecture theatre MBA class"},
+    {"url": "/static/img/oxford-said/g1.jpg", "placeholder": "Fachada de Saïd Business School en Park End Street con su anfiteatro exterior y la torre.", "query": "Saïd Business School Oxford exterior amphitheatre Park End Street"},
+    {"url": "/static/img/oxford-said/g2.jpg", "placeholder": "Aula de MBA en Saïd con paredes de madera y ~80 alumnos en sesión de caso.", "query": "Saïd Business School lecture theatre MBA class"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/High_Table_St_Hugh%27s_Formal_Hall.jpg", "placeholder": "Comedor de un college en cena formal, velas y retratos.", "query": "Oxford college formal hall dinner candlelight"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sheldonian_matriculation_Oxford.jpg", "placeholder": "Matriculación en sub fusc frente al Sheldonian Theatre.", "query": "Oxford matriculation sub fusc Sheldonian Theatre"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg", "placeholder": "Radcliffe Camera y la Bodleian en otoño, bicicletas aparcadas.", "query": "Radcliffe Camera Oxford autumn bicycles"},

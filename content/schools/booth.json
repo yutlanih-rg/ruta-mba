@@ -5,7 +5,7 @@
     "tagline": "La escuela que solo te obliga a una materia y te deja armar el resto: datos, debate y Chicago como campus.",
     "subtitle": "University of Chicago Booth School of Business — Full-Time MBA, 21 cursos en dos años, Hyde Park + Gleacher Center en el Loop.",
     "image": {
-      "url": "http://127.0.0.1:8120/static/img/booth/hero.jpg",
+      "url": "/static/img/booth/hero.jpg",
       "placeholder": "Atrio Winter Garden del Harper Center (Rafael Viñoly) con techo de vidrio, estudiantes en mesas y luz de invierno; o la fachada del Harper Center desde Woodlawn Ave.",
       "query": "Chicago Booth Harper Center Winter Garden atrium interior"
     }
@@ -205,7 +205,7 @@
   "gallery": [
     {"url": "https://i0.wp.com/theboothexp.com/wp-content/uploads/2016/10/IMG_8225-1-1.jpg", "placeholder": "Winter Garden del Harper Center lleno en un LPF de viernes.", "query": "Chicago Booth Harper Center Winter Garden LPF"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harper_Center_by_Matthew_Bisanz.jpg", "placeholder": "Fachada del Harper Center con el campus gótico de UChicago detrás, otoño.", "query": "Charles M. Harper Center exterior University of Chicago"},
-    {"url": "http://127.0.0.1:8120/static/img/booth/g3.jpg", "placeholder": "Gleacher Center junto al río Chicago al atardecer.", "query": "Gleacher Center Chicago river"},
+    {"url": "/static/img/booth/g3.jpg", "placeholder": "Gleacher Center junto al río Chicago al atardecer.", "query": "Gleacher Center Chicago river"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lakeshore_East_-_Chicago_%2851554996592%29.jpg", "placeholder": "Skyline de Lakeshore East / Millennium Park Plaza donde viven los Boothies.", "query": "Lakeshore East Chicago apartments Millennium Park"},
     {"url": null, "placeholder": "Tren Metra Electric saliendo de Millennium Station en invierno.", "query": "Metra Electric Millennium Station winter"},
     {"url": "https://www.chicagobooth.edu/-/media/project/chicago-booth/why-booth/learn-to-lead-your-way/chicago-booth-outdoor-lead.jpg", "placeholder": "Aula de LEAD o sección con ~60 estudiantes en dinámica de feedback.", "query": "Chicago Booth LEAD program classroom"},
