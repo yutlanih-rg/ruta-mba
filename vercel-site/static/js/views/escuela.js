@@ -5,7 +5,7 @@ import { el, esc, fmtDate, dateMark, money, num, viaLabel, tzShort, days } from 
 
 const CHAPTERS = [
   ['fama', 'La fama'], ['programa', 'El programa'], ['ia', 'Inteligencia artificial'], ['vida', 'La vida ahí'],
-  ['entorno', 'La ciudad'], ['estudiantes', 'Quiénes son'], ['clubs', 'Clubs'], ['carreras', 'Después'],
+  ['familia', 'Tu familia'], ['entorno', 'La ciudad'], ['estudiantes', 'Quiénes son'], ['clubs', 'Clubs'], ['carreras', 'Después'],
   ['tu', 'Tú ahí'], ['explora', 'Explora'], ['galeria', 'Galería'],
 ];
 const COUNTRY_NAMES = { US: 'Estados Unidos', UK: 'Reino Unido', FR: 'Francia', ES: 'España', CH: 'Suiza' };
@@ -73,14 +73,16 @@ export async function render(root, params, ctx) {
   </div>`));
   wrap.appendChild(el(locationMap(s)));
   const f = site.fame || {};
-  wrap.appendChild(chapter('fama', '01', 'La fama: qué es y qué no es', `
+  let chN = 0;
+  const chNum = () => String(++chN).padStart(2, '0');
+  wrap.appendChild(chapter('fama', chNum(), 'La fama: qué es y qué no es', `
     <p>${esc(f.is || '')}</p>
     ${f.is_not ? `<span class="k">Lo que no es</span><p>${esc(f.is_not)}</p>` : ''}
     ${f.adjectives && f.adjectives.length ? `<p style="margin-top:1rem">${f.adjectives.map(a => `<span class="tag">${esc(a)}</span>`).join(' ')}</p>` : ''}
     ${f.notes ? `<p class="small muted" style="margin-top:1rem">${esc(f.notes)}</p>` : ''}`));
 
   const pr = site.program || {};
-  wrap.appendChild(chapter('programa', '02', 'El programa por dentro', `
+  wrap.appendChild(chapter('programa', chNum(), 'El programa por dentro', `
     <span class="k">Estructura</span><p>${esc(pr.structure || '')}</p>
     <span class="k">Método</span><p>${esc(pr.method || '')}</p>
     ${pr.grading ? `<span class="k">Calificaciones</span><p>${esc(pr.grading)}</p>` : ''}
@@ -88,7 +90,7 @@ export async function render(root, params, ctx) {
     pr.signature && pr.signature.length ? `<div class="sig">${pr.signature.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.what || '')}</p>${x.url ? `<a class="xs" href="${esc(x.url)}" target="_blank" rel="noopener">ver ↗</a>` : ''}</div>`).join('')}</div>` : ''));
 
   const ai = site.ai || {};
-  wrap.appendChild(chapter('ia', '03', 'Inteligencia artificial aquí', `
+  wrap.appendChild(chapter('ia', chNum(), 'Inteligencia artificial aquí', `
     ${ai.verdict ? `<div class="verdict">${esc(ai.verdict)}</div>` : ''}
     ${ai.courses ? `<span class="k">Cursos y concentraciones</span><p>${esc(ai.courses)}</p>` : ''}
     ${ai.notes ? `<span class="k">Notas</span><p>${esc(ai.notes)}</p>` : ''}`,
@@ -97,20 +99,32 @@ export async function render(root, params, ctx) {
      ${ai.clubs && ai.clubs.length ? `<p class="small" style="margin-top:1.25rem"><span class="k">Clubs de IA y tech</span>${ai.clubs.map(x => x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : esc(x.name)).join(' · ')}</p>` : ''}`));
 
   const li = site.life || {};
-  wrap.appendChild(chapter('vida', '04', 'La vida ahí', `
+  wrap.appendChild(chapter('vida', chNum(), 'La vida ahí', `
     <span class="k">Campus</span><p>${esc(li.campus || '')}</p>
     <span class="k">Ciudad</span><p>${esc(li.city || '')}</p>
     ${li.housing ? `<span class="k">Dónde viven</span><p>${esc(li.housing)}</p>` : ''}
     ${li.cost_feel ? `<span class="k">Costo de vida, en sensación</span><p>${esc(li.cost_feel)}</p>` : ''}
     ${li.weather ? `<span class="k">Clima</span><p>${esc(li.weather)}</p>` : ''}
     ${li.week_rhythm ? `<span class="k">Ritmo de la semana</span><p>${esc(li.week_rhythm)}</p>` : ''}
-    ${li.partners ? `<span class="k">Parejas y familia</span><p>${esc(li.partners)}</p>` : ''}`,
+    ${!li.family && li.partners ? `<span class="k">Parejas y familia</span><p>${esc(li.partners)}</p>` : ''}`,
     `${li.traditions && li.traditions.length ? `<span class="k">Tradiciones</span><div class="sig">${li.traditions.map(x => `<div class="s"><b>${esc(x.name)}</b><p>${esc(x.what || '')}</p></div>`).join('')}</div>` : ''}
      ${galleryPick(site, 0, 2)}`));
 
+  // Se muda con esposa e hija: vivienda, guardería, visa de la pareja y presupuesto pesan tanto
+  // como el ranking. El bloque `partners` genérico se muestra solo si no hay `family` (lo supera).
+  const fam = li.family;
+  if (fam) wrap.appendChild(chapter('familia', chNum(), 'Con tu esposa y tu hija', `
+    ${fam.housing ? `<span class="k">Vivienda para tres</span><p>${esc(fam.housing)}</p>` : ''}
+    ${fam.childcare ? `<span class="k">Guardería</span><p>${esc(fam.childcare)}</p>` : ''}
+    ${fam.partner_work ? `<span class="k">El trabajo de tu esposa</span><p>${esc(fam.partner_work)}</p>` : ''}
+    ${fam.health ? `<span class="k">Salud y seguro</span><p>${esc(fam.health)}</p>` : ''}
+    ${fam.budget_delta ? `<span class="k">Lo que suma al presupuesto</span><p>${esc(fam.budget_delta)}</p>` : ''}
+    ${fam.community ? `<span class="k">Comunidad de parejas</span><p>${esc(fam.community)}</p>` : ''}
+    ${fam.verdict ? `<div class="verdict">${esc(fam.verdict)}</div>` : ''}`));
+
   const hasEntorno = li.connectivity || li.plans_typical || li.plans_underground ||
     (li.day_trips && li.day_trips.length) || (li.farther_trips && li.farther_trips.length);
-  if (hasEntorno) wrap.appendChild(chapter('entorno', '05', 'La ciudad y sus alrededores', `
+  if (hasEntorno) wrap.appendChild(chapter('entorno', chNum(), 'La ciudad y sus alrededores', `
     ${li.connectivity ? `<p>${esc(li.connectivity)}</p>` : ''}
     ${li.plans_typical ? `<span class="k">Los planes de siempre</span><p>${esc(li.plans_typical)}</p>` : ''}
     ${li.plans_underground ? `<div class="verdict">${esc(li.plans_underground)}</div>` : ''}`,
@@ -119,7 +133,7 @@ export async function render(root, params, ctx) {
 
   const st = site.students || {}, p = st.profile || {};
   const pv = (v, suf = '') => v == null ? '—' : (typeof v === 'number' ? num(v, Number.isInteger(v) ? 0 : 1) + suf : esc(String(v)));
-  wrap.appendChild(chapter('estudiantes', '06', 'Quiénes son los estudiantes', `
+  wrap.appendChild(chapter('estudiantes', chNum(), 'Quiénes son los estudiantes', `
     <div class="prof">
       <div class="p"><b>${pv(p.class_size)}</b><span>clase</span></div>
       <div class="p"><b>${pv(p.intl_pct, '%')}</b><span>internacionales</span></div>
@@ -134,12 +148,12 @@ export async function render(root, params, ctx) {
     ${st.culture ? `<span class="k">Cultura, en honesto</span><p>${esc(st.culture)}</p>` : ''}`));
 
   const clubs = site.clubs || [];
-  wrap.appendChild(chapter('clubs', '07', 'Clubs y comunidades', `<p>Lo que harías fuera del aula. Cada tarjeta dice qué es y qué harías tú ahí.</p>`,
+  wrap.appendChild(chapter('clubs', chNum(), 'Clubs y comunidades', `<p>Lo que harías fuera del aula. Cada tarjeta dice qué es y qué harías tú ahí.</p>`,
     `<div class="clubs">${clubs.map(c => `<div class="club"><span class="kind">${esc(KIND_ES[c.kind] || c.kind || '')}</span><b>${esc(c.name)}</b><p>${esc(c.what || '')}</p>${c.for_you ? `<div class="fy">${esc(c.for_you)}</div>` : ''}${c.url ? `<a class="btn ghost xs" href="${esc(c.url)}" target="_blank" rel="noopener">ir ↗</a>` : ''}</div>`).join('')}</div>`));
 
   const ca = site.careers || {};
   const xs = ca.exit_strategy || {};
-  wrap.appendChild(chapter('carreras', '08', 'Después: carreras', `
+  wrap.appendChild(chapter('carreras', chNum(), 'Después: carreras', `
     ${ca.industries ? `<span class="k">Industrias</span><p>${esc(ca.industries)}</p>` : ''}
     ${ca.employers ? `<span class="k">Empleadores</span><p>${esc(ca.employers)}</p>` : ''}
     ${ca.consulting_share ? `<span class="k">Consultoría · contexto, no objetivo</span><p>${esc(ca.consulting_share)}</p>` : ''}
@@ -156,7 +170,7 @@ export async function render(root, params, ctx) {
 
   const fy = site.for_you || {};
   const essays = d.essays || [];
-  wrap.appendChild(chapter('tu', '09', 'Tú ahí', `
+  wrap.appendChild(chapter('tu', chNum(), 'Tú ahí', `
     <p>${esc(fy.fit || '')}</p>
     ${fy.watch_outs && fy.watch_outs.length ? `<span class="k">Ojo con</span><ul style="margin:.25rem 0 0 1.1rem;padding:0">${fy.watch_outs.map(w => `<li style="margin-bottom:.35rem">${esc(w)}</li>`).join('')}</ul>` : ''}
     ${fy.essay_angles ? `<span class="k">Ángulos de ensayo con tus historias</span><p>${esc(fy.essay_angles)}</p>` : ''}
@@ -168,12 +182,12 @@ export async function render(root, params, ctx) {
      ${essays.length ? `<span class="k" style="margin-top:1.5rem">Los ensayos que pide</span><div class="prose" style="max-width:none">${essays.map(e => `<p style="margin-top:.6rem"><span class="xs faint" style="font-family:var(--sans)">${esc(e.title || e.kind)}${e.word_limit ? ' · ' + e.word_limit + ' palabras' : ''}</span><br><span class="q" style="font-style:italic;color:var(--ink-2)">${esc(e.prompt)}</span> <a class="xs" href="#ensayos/${esc(e.id)}">escribir →</a></p>`).join('')}</div>` : ''}`));
 
   const links = site.links || [], vids = site.videos || [];
-  wrap.appendChild(chapter('explora', '10', 'Explora', `<p>Cada enlace dice qué vas a encontrar ahí, para que no abras diez pestañas a ciegas.</p>
+  wrap.appendChild(chapter('explora', chNum(), 'Explora', `<p>Cada enlace dice qué vas a encontrar ahí, para que no abras diez pestañas a ciegas.</p>
     <ul class="links">${links.map(l => `<li><span class="kind">${esc(KIND_ES[l.kind] || l.kind || '')}</span><div><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a><span class="guide">${esc(l.guide || '')}</span></div></li>`).join('')}</ul>`,
     vids.length ? `<span class="k" style="margin-top:2rem">Vídeos</span><div class="videos">${vids.map(v => videoCard(v)).join('')}</div>` : ''));
 
   const gal = site.gallery || [];
-  wrap.appendChild(chapter('galeria', '11', 'Galería', `<p class="small muted">Huecos descritos: cada uno dice qué imagen iría y qué buscar. Cuando tengas la imagen, pon su ruta o URL en <code>url</code> dentro de <code>content/schools/${esc(s.id)}.json</code> y aparecerá aquí.</p>`,
+  wrap.appendChild(chapter('galeria', chNum(), 'Galería', `<p class="small muted">Huecos descritos: cada uno dice qué imagen iría y qué buscar. Cuando tengas la imagen, pon su ruta o URL en <code>url</code> dentro de <code>content/schools/${esc(s.id)}.json</code> y aparecerá aquí.</p>`,
     `<div class="gallery">${gal.map(g => `<div class="g">${img(g, 'sm')}</div>`).join('')}</div>`));
 
   wrap.appendChild(el(`<div class="site-end">Verificado el ${esc(site.checked_on || '')}. Fuentes: ${(site.sources || []).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//, '').slice(0, 48))}</a>`).join(' · ')}<br><br>

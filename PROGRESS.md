@@ -705,10 +705,21 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   como dirección o costa; quedan halo, círculo exterior y punto central. **Hecho 2026-08-23.**
 - [x] **L11.** Enlaces de mapa de las 15 escuelas cambiados de OpenStreetMap a Google Maps mediante
   coordenadas exactas (`maps/search/?api=1&query=lat,lon`), para abrir en Maps/web. **Hecho 2026-08-23.**
+- [x] **L12.** Auditoría independiente del periodo con Codex (beb6417..12e8de0) reveló que **toda la
+  investigación de L2 era invisible**: `life.family` (7 campos × 15 escuelas) estaba en los JSON y en el
+  espejo público, pero ninguna vista lo renderizaba — la ficha seguía mostrando el `partners` genérico de
+  agosto 19. Ahora es el capítulo 05 "Con tu esposa y tu hija" (vivienda, guardería, trabajo de la pareja,
+  salud, presupuesto, comunidad, veredicto en `.verdict`); `partners` solo se muestra si no hay `family`.
+  De paso, la numeración de capítulos pasó de literales fijos a un contador (`chNum()`): un capítulo
+  condicional ya no desfasa los números de los siguientes. *Prueba:* 12 capítulos numerados sin huecos en
+  Wharton; `validate.py` → OK; `uicheck.py` → TODO EN VERDE (25 rutas); espejo regenerado. **Hecho 2026-08-24.**
 
 ## Bitácora
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
+
+- 2026-08-24 — L12: la investigación de familia por fin se ve — capítulo "Con tu esposa y tu hija" en las
+  15 fichas (local y Vercel); numeración de capítulos por contador. validate y uicheck en verde.
 
 - 2026-08-23 — L4: 23 huecos investigados, 21 URLs reales integradas y 2 `null` honestos; manifiesto de
   fuentes/licencias/ajustes en `exports/image-sources-2026-08-23.json`; validate y uicheck en verde.
