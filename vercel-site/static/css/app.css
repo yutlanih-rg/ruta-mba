@@ -475,7 +475,7 @@ details[open] summary { margin-bottom: .75rem; }
 .gallery .g .ph, .gallery .g img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--r-core); }
 .gallery .g:nth-child(1) .ph, .gallery .g:nth-child(6) .ph, .gallery .g:nth-child(1) img, .gallery .g:nth-child(6) img { aspect-ratio: 16/9; }
 @media (max-width: 860px) { .gallery .g, .gallery .g:nth-child(1), .gallery .g:nth-child(6) { grid-column: span 12; } }
-.site-nav { position: sticky; top: 4.6rem; z-index: 5; margin: -1.5rem 0 0; display: flex; align-items: center; }
+.site-nav { position: sticky; top: 4.6rem; z-index: 5; margin: 0 0 1rem; display: flex; align-items: center; }
 /* el nombre de la escuela solo asoma cuando la barra está pegada: en reposo el titulón del hero
    está a la vista y sería redundante */
 .site-nav-school {

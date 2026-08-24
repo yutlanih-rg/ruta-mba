@@ -36,6 +36,10 @@ export async function render(root, params, ctx) {
 
   // ---------- hero
   const h = site.hero || {};
+  // Navegación primero: tiene que ser visible desde que abre la ficha, no quedar escondida
+  // debajo de una portada alta. El nombre también funciona como selector de escuela.
+  wrap.appendChild(el('<div class="site-nav-sentinel" aria-hidden="true"></div>'));
+  wrap.appendChild(el(`<nav class="site-nav"><a class="site-nav-school" href="#escuela" aria-haspopup="true" aria-expanded="false" title="Cambiar de escuela"><span class="n">${esc(s.short_name || s.name)}</span>${CHEV_D}</a><div class="site-nav-track">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</div><div class="site-nav-menu" hidden></div></nav>`));
   wrap.appendChild(el(`<div class="hero reveal">
     ${heroCarousel(heroImages(site), h.image, s.short_name || s.name)}
     <div class="hero-text">
@@ -46,13 +50,6 @@ export async function render(root, params, ctx) {
       ${facts(s, t, site)}
     </div>
   </div>`));
-  // Fuera del hero: sticky solo se pega mientras su contenedor sigue en pantalla, y dentro
-  // del hero la barra moría al primer scroll. Como hija directa del artículo acompaña toda la página.
-  // El centinela marca el momento exacto en que la barra se engancha; la pista interior existe
-  // porque el overflow horizontal recortaría el telón (::before) si viviera en el mismo nodo.
-  wrap.appendChild(el('<div class="site-nav-sentinel" aria-hidden="true"></div>'));
-  wrap.appendChild(el(`<nav class="site-nav"><a class="site-nav-school" href="#escuela" aria-haspopup="true" aria-expanded="false" title="Cambiar de escuela"><span class="n">${esc(s.short_name || s.name)}</span>${CHEV_D}</a><div class="site-nav-track">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</div><div class="site-nav-menu" hidden></div></nav>`));
-
   const f = site.fame || {};
   wrap.appendChild(chapter('fama', '01', 'La fama: qué es y qué no es', `
     <p>${esc(f.is || '')}</p>

@@ -686,6 +686,10 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   las 55 imágenes y favicon, conservando `main.js` como router estático sin estado personal.
   *Prueba:* hashes app↔Vercel idénticos para CSS, `escuela.js` y favicon; `validate.py` → **OK**.
   **Hecho 2026-08-23.**
+- [x] **L7.** Hacer visible desde el inicio la barra útil de capítulos (`HEC Paris`, fama, programa, IA,
+  vida, ciudad, estudiantes, clubs, después…). Estaba después de la portada alta y parecía ausente;
+  ahora precede al hero y permanece sticky durante toda la ficha, en local y Vercel.
+  *Prueba:* `validate.py` → **OK**; `uicheck.py` completa las 25 rutas sin fallo. **Hecho 2026-08-23.**
 
 ## Bitácora
 
@@ -699,6 +703,8 @@ _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
   ownership operativo, primeros 90 días e internship/proyecto de prueba; espejo Vercel regenerado.
 - 2026-08-23 — L6: corregido el exportador para que Vercel reciba la UI vigente, no solo datos nuevos;
   CSS, vistas, imágenes y favicon sincronizados y verificables por hash.
+- 2026-08-23 — L7: la navegación de capítulos aparece antes del hero y queda sticky; ya no está escondida
+  debajo de la portada al abrir una escuela.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
