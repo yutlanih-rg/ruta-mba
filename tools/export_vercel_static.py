@@ -9,11 +9,37 @@ ya que en Vercel esa carpeta vive junto al propio index.html, no en localhost.
 """
 import json
 import os
+import shutil
 import urllib.request
 
 BASE = "http://127.0.0.1:8120"
 LOCALHOST_PREFIX = "http://127.0.0.1:8120"
 OUT = os.path.join(os.path.dirname(__file__), "..", "vercel-site", "static", "data")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def sync_public_ui():
+    """Copia la UI que comparte el micrositio; main.js sigue siendo el router estático propio."""
+    app_static = os.path.join(ROOT, "app", "web", "static")
+    public_static = os.path.join(ROOT, "vercel-site", "static")
+    files = [
+        ("css", "app.css"),
+        ("js", "api.js"),
+        ("js", "util.js"),
+        ("js", "views", "escuela.js"),
+        ("js", "views", "escuelas.js"),
+    ]
+    for parts in files:
+        src = os.path.join(app_static, *parts)
+        dst = os.path.join(public_static, *parts)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copy2(src, dst)
+    shutil.copytree(
+        os.path.join(app_static, "img"),
+        os.path.join(public_static, "img"),
+        dirs_exist_ok=True,
+    )
+    print("ui: CSS, vistas compartibles e imagenes sincronizadas")
 
 
 def get(path):
@@ -32,6 +58,7 @@ def strip_localhost(obj):
 
 
 def main():
+    sync_public_ui()
     os.makedirs(os.path.join(OUT, "sitios"), exist_ok=True)
     idx = get("/api/sitios")
     ids = [s["id"] for s in idx["schools"]]

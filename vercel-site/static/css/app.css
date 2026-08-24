@@ -475,8 +475,45 @@ details[open] summary { margin-bottom: .75rem; }
 .gallery .g .ph, .gallery .g img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--r-core); }
 .gallery .g:nth-child(1) .ph, .gallery .g:nth-child(6) .ph, .gallery .g:nth-child(1) img, .gallery .g:nth-child(6) img { aspect-ratio: 16/9; }
 @media (max-width: 860px) { .gallery .g, .gallery .g:nth-child(1), .gallery .g:nth-child(6) { grid-column: span 12; } }
-.site-nav { position: sticky; top: 4.6rem; z-index: 5; display: flex; gap: .25rem; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: .5rem 0; margin: -1.5rem 0 0; background: color-mix(in srgb, var(--paper) 85%, transparent); backdrop-filter: blur(8px); }
-.site-nav::-webkit-scrollbar { display: none; }
+.site-nav { position: sticky; top: 4.6rem; z-index: 5; margin: -1.5rem 0 0; display: flex; align-items: center; }
+/* el nombre de la escuela solo asoma cuando la barra está pegada: en reposo el titulón del hero
+   está a la vista y sería redundante */
+.site-nav-school {
+  flex: none; display: inline-flex; align-items: center; gap: .35rem;
+  font-family: var(--serif); font-size: .95rem; letter-spacing: -0.01em; color: var(--ink);
+  white-space: nowrap; overflow: hidden; cursor: pointer;
+  max-width: 0; opacity: 0; visibility: hidden; padding-right: 0; margin-right: 0; border-right: 1px solid transparent;
+  transition: max-width .35s var(--ease), opacity .35s var(--ease), visibility .35s, padding .35s var(--ease), margin .35s var(--ease), border-color .35s var(--ease);
+}
+.site-nav-school .n { overflow: hidden; text-overflow: ellipsis; }
+.site-nav-school svg { width: 10px; height: 10px; flex: none; opacity: .6; }
+.site-nav-school:hover { text-decoration: none; }
+.site-nav-school:hover .n { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--ink-3); }
+.site-nav.stuck .site-nav-school { max-width: 12rem; opacity: 1; visibility: visible; padding-right: .8rem; margin-right: .55rem; border-right-color: var(--ink-4); }
+/* menú de escuelas colgado del nombre */
+.site-nav-menu {
+  position: absolute; top: calc(100% + .35rem); left: 0; z-index: 6;
+  min-width: 15rem; max-height: 62vh; overflow-y: auto;
+  background: var(--paper-2); border: 1px solid var(--ink-4); border-radius: var(--r-core);
+  box-shadow: var(--shadow); padding: .4rem;
+}
+.site-nav-menu[hidden] { display: none; }
+.site-nav-menu a { display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; padding: .45rem .65rem; border-radius: var(--r); }
+.site-nav-menu a:hover { background: var(--ink-5); text-decoration: none; }
+.site-nav-menu a b { font-family: var(--serif); font-weight: 500; font-size: .95rem; letter-spacing: -0.01em; }
+.site-nav-menu a span { font-size: .68rem; color: var(--ink-3t); letter-spacing: .04em; white-space: nowrap; }
+.site-nav-menu a.cur b { color: var(--accent); }
+.site-nav-track { position: relative; flex: 1; min-width: 0; display: flex; gap: .25rem; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: .5rem 0; background: color-mix(in srgb, var(--paper) 85%, transparent); backdrop-filter: blur(8px); }
+.site-nav-track::-webkit-scrollbar { display: none; }
+/* telón: tapa la franja entre el chrome y la barra cuando la barra está pegada (.stuck la pone
+   el JS); vive en el contenedor porque el overflow de la pista lo recortaría */
+.site-nav::before {
+  content: ""; position: absolute; inset: -4.6rem 0 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(to bottom, var(--paper) 62%, color-mix(in srgb, var(--paper) 88%, transparent));
+  backdrop-filter: blur(10px);
+  opacity: 0; transition: opacity .35s var(--ease);
+}
+.site-nav.stuck::before { opacity: 1; }
 .site-nav a { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3t); padding: .25rem .55rem; border-radius: 999px; white-space: nowrap; flex: none; transition: background .35s var(--ease), color .35s var(--ease); }
 .site-nav a:hover { color: var(--ink); background: var(--ink-5); text-decoration: none; }
 .site-nav a.on { color: var(--paper); background: var(--ink); }

@@ -681,6 +681,11 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   plan de primeros 90 días, proyecto/internship que construye evidencia operativa y recaída específica a
   evitar. La UI lo muestra como bloque propio y el espejo estático fue regenerado.
   *Prueba:* 15/15 con todos los campos y tres elementos por lista; `validate.py` → **OK**. **Hecho 2026-08-23.**
+- [x] **L6.** Sincronizar la interfaz actual de escuelas con el sitio público. El exportador copiaba solo
+  JSON y dejó CSS/JS viejos en Vercel; ahora sincroniza `app.css`, API/utilidades, vistas de escuela/índice,
+  las 55 imágenes y favicon, conservando `main.js` como router estático sin estado personal.
+  *Prueba:* hashes app↔Vercel idénticos para CSS, `escuela.js` y favicon; `validate.py` → **OK**.
+  **Hecho 2026-08-23.**
 
 ## Bitácora
 
@@ -692,6 +697,8 @@ _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
   consultoría; nueva sección visible por escuela; validate en verde.
 - 2026-08-23 — L5: cada escuela tiene un playbook accionable para salir de consultoría, centrado en
   ownership operativo, primeros 90 días e internship/proyecto de prueba; espejo Vercel regenerado.
+- 2026-08-23 — L6: corregido el exportador para que Vercel reciba la UI vigente, no solo datos nuevos;
+  CSS, vistas, imágenes y favicon sincronizados y verificables por hash.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan

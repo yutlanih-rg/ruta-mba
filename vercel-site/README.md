@@ -9,9 +9,10 @@ personal — solo la información de cada escuela.
   Vive dentro de `static/` (no en un `data/` de nivel raíz) porque el build estático de Vercel con
   preset "Other" solo incluyó en el output las carpetas que ya conocía (`static/`, `index.html`) y
   descartó una carpeta `data/` puesta al mismo nivel — moverla adentro de `static/` lo resolvió.
-- `static/` — copia de `app/web/static/{css,js,img}` sin modificar, salvo `static/js/main.js`
+- `static/` — copia sincronizada de los assets compartibles de `app/web/static/{css,js,img}`, salvo `static/js/main.js`
   (nuevo: un enrutador mínimo que solo monta la vista `escuela`, en vez del `app.js` completo con
-  las diez pestañas de la app real).
+  las diez pestañas de la app real). `tools/export_vercel_static.py` actualiza CSS, imágenes, utilidades
+  y las vistas `escuela`/`escuelas`; así el sitio público no conserva una interfaz vieja con datos nuevos.
 - `vercel.json` — reescribe `/api/sitios` y `/api/sitios/:id` hacia los archivos de `static/data/`,
   para que `api.js` y `views/escuela.js` funcionen exactamente igual que en la app real sin tocarlos.
 
