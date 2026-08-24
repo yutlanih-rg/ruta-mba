@@ -649,28 +649,42 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   la API devuelve ahora el nombre corto y se muestra "Booth", como en el resto de la app.
   *Prueba:* la vista pasa de 212 a ~1,900 caracteres visibles; `/api/ensayos` trae `school`. **Hecho 2026-08-23.**
 
----
-
 ## Bloque L — Peticiones del 2026-08-23 (en curso)
 
 - [ ] **L1.** Reddit en `plans_underground` vía feeds RSS (`tools/reddit_dig.py`). Kellogg hecha; quedan
   las escuelas donde el cache aporte algo que las fuentes actuales no tengan. Regla: `[doc, Reddit r/…]`,
   nunca cifras duras solo con Reddit.
-- [ ] **L2.** `life.family` en las 15 escuelas (se muda con esposa e hija nacida ene-2026). 7/15 hechas:
-  booth, kellogg, columbia, insead, cambridge-judge, hec-paris, imd. Hallazgos que cambian decisiones:
+- [x] **L2.** `life.family` en las 15 escuelas (se muda con esposa e hija nacida ene-2026): vivienda,
+  guardería y edad mínima, trabajo de la pareja, salud, delta presupuestal, comunidad y veredicto. Hallazgos:
   **Reino Unido prohíbe llevar familia** (máster impartido RQF 7; confirmado en gov.uk y en la web de
   Cambridge; la Graduate route tampoco); **Francia deja venir a la familia pero la esposa no puede
-  trabajar** (visiteur, art. L426-20; el regroupement pide 18 meses previos); F-2 en EE. UU. sin trabajo.
-- [ ] **L3.** Reorientar careers/for_you: fuera la pregunta "¿es buena para consultoría?" (ya está en
+  trabajar** (visiteur, art. L426-20; el regroupement pide 18 meses previos); España tampoco autoriza
+  trabajo al acompañante; F-2 en EE. UU. no permite trabajar. *Prueba:* 15/15 tienen los siete campos;
+  `python tools/validate.py` → **OK**. **Hecho 2026-08-23.**
+- [x] **L3.** Reorientar careers/for_you: fuera la pregunta "¿es buena para consultoría?" (ya está en
   consultoría, harto, y el regreso está resuelto si sale el sponsorship); dentro la pregunta "**¿me saca
   de consultoría?**": % de la clase que sale a industria/tech/producto/PE-VC, maquinaria real de pivote,
-  y a dónde llega la gente que entró desde consultoría. Las 15 tienen el sesgo (9-21 menciones por
-  escuela en careers+for_you).
+  y a dónde llega la gente que entró desde consultoría. Las 15 muestran ahora `careers.exit_consulting`
+  como sección propia (93-104 palabras), con ruta practicable, fricción y uso del verano/labs; consultoría
+  queda rotulada como contexto, no objetivo. *Prueba:* 15/15 presentes; `validate.py` → **OK**.
+  **Hecho 2026-08-23.**
+- [x] **L4.** Investigación e integración de los 23 huecos de imagen pedidos. Cada candidato se abrió, se
+  comprobó como archivo de imagen y se registró con fuente, licencia/uso, condición aproximada y nota en
+  `exports/image-sources-2026-08-23.json`. Quedaron **21 URLs integradas** en su índice exacto de galería y
+  **2 `null` deliberados**: C-Function y Sloan Ski Trip de MIT Sloan, porque las fuentes oficiales confirman
+  ambos eventos pero no publican una foto directa verificable; las alternativas encontradas eran otros
+  eventos. No se generaron imágenes ni se atribuyó una actividad de otra escuela.
+  *Prueba:* `python tools/validate.py` → **OK**; espejo de Vercel regenerado; `python tools/uicheck.py` →
+  **TODO EN VERDE**, 25 rutas, 0 errores, 0 imágenes rotas visibles sin internet. **Hecho 2026-08-23.**
 
 ## Bitácora
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
 
+- 2026-08-23 — L4: 23 huecos investigados, 21 URLs reales integradas y 2 `null` honestos; manifiesto de
+  fuentes/licencias/ajustes en `exports/image-sources-2026-08-23.json`; validate y uicheck en verde.
+- 2026-08-23 — L2-L3: familia completada 15/15 y careers reorientado a rutas reales para salir de
+  consultoría; nueva sección visible por escuela; validate en verde.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan

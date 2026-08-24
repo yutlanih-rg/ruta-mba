@@ -116,7 +116,8 @@ export async function render(root, params, ctx) {
   wrap.appendChild(chapter('carreras', '08', 'Después: carreras', `
     ${ca.industries ? `<span class="k">Industrias</span><p>${esc(ca.industries)}</p>` : ''}
     ${ca.employers ? `<span class="k">Empleadores</span><p>${esc(ca.employers)}</p>` : ''}
-    ${ca.consulting_share ? `<span class="k">Consultoría</span><p>${esc(ca.consulting_share)}</p>` : ''}
+    ${ca.consulting_share ? `<span class="k">Consultoría · contexto, no objetivo</span><p>${esc(ca.consulting_share)}</p>` : ''}
+    ${ca.exit_consulting ? `<span class="k">Salir de consultoría</span><p>${esc(ca.exit_consulting)}</p>` : ''}
     ${ca.salary ? `<span class="k">Salario</span><p>${esc(ca.salary)}</p>` : ''}
     ${ca.intl_recruiting ? `<span class="k">Recruiting para internacionales</span><p>${esc(ca.intl_recruiting)}</p>` : ''}
     ${ca.report_url ? `<p style="margin-top:1rem"><a class="btn ghost sm" href="${esc(ca.report_url)}" target="_blank" rel="noopener">Employment report <span class="arr">↗</span></a></p>` : ''}`));

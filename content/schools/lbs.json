@@ -108,7 +108,16 @@
       {"name": "MBAT y Santa Pub Crawl", "what": "Torneo deportivo inter-escuelas de MBA (MBAT) y pub crawl navideño mencionados por alumni [doc, MBA Crystal Ball]."},
       {"name": "Treks de clubs", "what": "Viajes organizados por clubs regionales a Turquía, Portugal, Japón… [doc]."}
     ],
-    "partners": "Existe un Partners Club dentro de CampusGroups (listado en la página de grupos) [doc]. Más allá de eso, la escuela no publica una guía de vida para parejas en la web del MBA [pendiente]. En la práctica, Londres facilita que la pareja trabaje o estudie por su cuenta, pero el tema visa (dependiente) debe verificarse [inferido]."
+    "partners": "Existe un Partners Club dentro de CampusGroups (listado en la página de grupos) [doc]. Más allá de eso, la escuela no publica una guía de vida para parejas en la web del MBA [pendiente]. En la práctica, Londres facilita que la pareja trabaje o estudie por su cuenta, pero el tema visa (dependiente) debe verificarse [inferido].",
+    "family": {
+      "housing": "LBS no tiene residencia estudiantil: cada quien renta en el mercado abierto. El campus está en Regent's Park, dentro de Westminster, y ahí la renta media de un departamento de dos recámaras era de 3,286 libras al mes en julio de 2026 según el ONS. Camden, a una parada de distancia, promedia 2,603. Brent (Kilburn, Willesden, con Jubilee line directa a Baker Street) promedia 1,933. Es decir: vivir a pie de campus cuesta unas 1,350 libras al mes más que mudarse a Brent. La media de toda Londres, para cualquier tamaño, es 2,317. Además, un estudiante pierde la exención de council tax en cuanto vive con un adulto que no es estudiante. LBS no publica un estimado propio de costo de vida; el mínimo que exige el Home Office para la visa es 1,529 libras al mes, hasta 9 meses, y solo para el estudiante.",
+      "childcare": "El punto es en buena medida teórico, porque la niña no puede entrar como dependiente. Para el escenario en que la esposa consiga visa propia: no logré abrir una tarifa publicada de guardería a jornada completa cerca de Marylebone; las cadenas privadas de Londres cotizan solo por consulta y ni LBS ni las universidades vecinas publican sus cuotas abiertamente. Como piso de referencia sirven las guarderías de la Universidad de Oxford, que sí publican: 1,622.83 libras al mes por cinco días completos para 0-3 años desde abril de 2026. Londres está por encima de esa cifra [inferido]. Las horas financiadas del gobierno (15 o 30) dependen de elegibilidad laboral y de estatus migratorio, que en este escenario no se cumple.",
+      "partner_work": "No hay pregunta de trabajo porque no hay pregunta de entrada. LBS lo dice en su propia web de requisitos de visa: 'Effective January 2024, in most cases, students are no longer permitted to bring their dependants to the UK.' El MBA es un máster impartido de nivel RQF 7 y gov.uk solo admite dependientes en doctorados, másters de investigación o con patrocinio gubernamental; el patrocinio de McKinsey es corporativo y no aplica. Las alternativas reales para la esposa son tres y ninguna es fácil: Skilled Worker, que exige oferta previa de un patrocinador aprobado por el Home Office y salario mínimo de 41,700 libras; Global Talent, restringida a academia, arte y cultura o tecnología digital y con endorsement previo; o su propia Student visa, que implica pagar otro programa completo. La visa de visitante no sirve: prohíbe trabajar y prohíbe 'live in the UK for long periods of time through frequent or successive visits'.",
+      "health": "El Immigration Health Surcharge cuesta 776 libras por persona y por año para estudiantes y sus dependientes, y se paga completo por adelantado con la solicitud de visa. LBS lo confirma en su propia página. Como esposa e hija no pueden venir como dependientes, no hay IHS de dependiente que pagar, pero tampoco tendrían acceso al NHS: una visa de visitante no da cobertura y la atención hospitalaria se cobra. Si la esposa consiguiera Skilled Worker, su IHS sería de 1,035 libras al año (la tarifa general) y la de la hija menor de 18 años, 776 al año. En esa ruta la familia sí quedaría cubierta por el NHS mientras dure el permiso.",
+      "budget_delta": "Con la prohibición vigente, el presupuesto familiar en Londres no es una línea del plan: o la familia se queda en México, o hay que financiar dos hogares. La colegiatura del MBA 2026 es de 123,950 libras más 400 de cuota de la asociación estudiantil, y cubre los 15 a 21 meses del programa, sin gastos de viaje de los Global Experiences. Si la esposa lograra una Skilled Worker, el delta anual sería del orden de 31,000 a 39,000 libras solo de renta de dos recámaras en Camden o Westminster, más council tax, más guardería, más su propio IHS. Ninguna de esas cifras aparece en material de LBS: la escuela no publica un presupuesto familiar.",
+      "community": "Las FAQ del MBA todavía afirman que 'many of our participants come to London Business School with their partners and family', texto que quedó desactualizado frente a la regla de 2024 y que conviene leer con desconfianza. La escuela reporta más de 80 clubes estudiantiles y unos 1,000 eventos de club al año, pero su directorio corre en CampusGroups, que exige credenciales de alumno: no pude verificar de forma abierta ni la existencia ni la URL de un Partners Club, y por eso no la cito. Lo que sí está publicado son clubes académicos, regionales y sociales; nada específicamente familiar aparece en la página pública de clubes.",
+      "verdict": "Con la regla vigente, Yutlanih no puede llevar a su esposa ni a su hija a Londres como dependientes de su visa de estudiante, y la propia LBS lo dice en su web. Peor: la Graduate route de dos años posterior tampoco las admite, porque gov.uk exige que la pareja haya sido ya dependiente de la Student visa. En la práctica, elegir LBS significa entre 15 y 21 meses de separación (y hasta tres años y medio si se queda a trabajar), salvo que la esposa consiga por su cuenta una Skilled Worker con oferta de empleo y salario de al menos 41,700 libras. Esta es la restricción número uno de todo el expediente británico."
+    }
   },
   "students": {
     "profile": {
@@ -145,6 +154,7 @@
     "industries": "Clase 2025 (488 reportando, 98%): consultoría 40% (salario medio US$132,671), finanzas 26% (US$125,357), tech 21% (US$111,776), otros 11% [doc, Clear Admit sobre el report]. 45% cambió de sector, 44% de geografía, 32% ambas [doc]. 21 graduados emprendieron [doc].",
     "employers": "LBS lista Accenture, Bain, BCG, Deloitte y McKinsey entre los empleadores de consultoría [doc, LBS news]. GMAC reporta que McKinsey y Bain aumentaron contrataciones en LBS [doc]. Números por empleador (cuántos a McKinsey): no publicados en lo que vi [pendiente].",
     "consulting_share": "40% en 2025, 42% en 2024, 45% en 2023: tendencia a la baja pero sigue siendo el destino número uno [doc, P&Q y Clear Admit]. McKinsey aparece entre los principales reclutadores; sin cifra [pendiente].",
+    "exit_consulting": "[doc/inferido] LBS ofrece Londres y 15–21 meses para explorar finanzas, tech, venture, infraestructura y emprendimiento; 45% cambió de sector y 32% cambió sector y geografía. Un internship y el Tech & Media Club pueden convertir experiencia de IA en producto/estrategia. Aun así, 40% termina en consultoría y el mercado británico se endureció. La restricción decisiva no es profesional: desde 2024 el MBA no permite traer esposa e hija como dependientes, y la Graduate route tampoco las añade después. Como salida de consultoría puede ser buena; como plan familiar, hoy exige separación o visa independiente de tu esposa.",
     "salary": "Media 2025: US$123,373 (£91,928 según LBS news) y US$135,364 en dólares PPP; 83% recibió otra compensación además del salario [doc]. 2024: US$116,465 [doc, P&Q]. Mediana: no publicada en las fuentes vistas [pendiente].",
     "intl_recruiting": "88% con oferta a 3 meses en 2025 (86% aceptaron); 87%/86% en 2024 y 91%/90% en 2023 [doc]. Geografía 2025: UK 43%, Sudeste/Este de Asia 12%, Norteamérica 12%, África y Medio Oriente 11%, LatAm y Caribe 10%, Europa sin UK 8% [doc]. Para un mexicano: el Graduate visa del UK permite quedarse a buscar trabajo tras graduarse, pero la escuela no lo detalla en las páginas que vi [pendiente]; el mercado UK cayó de 55% a 43% en dos años, señal de que recruiting local se ha endurecido [doc/inferido]."
   },
@@ -206,7 +216,7 @@
     {"url": "/static/img/lbs/g2.jpg", "placeholder": "Sammy Ofer Centre: antiguo Marylebone Town Hall restaurado, aula en herradura.", "query": "LBS Sammy Ofer Centre lecture theatre interior"},
     {"url": "/static/img/lbs/g3.jpg", "placeholder": "Sundowners en el Front Lawn al atardecer, cientos de estudiantes con bebidas.", "query": "London Business School Sundowners front lawn"},
     {"url": "/static/img/lbs/g4.jpg", "placeholder": "Tattoo: proyecciones láser sobre el edificio, puestos de comida por país, banda en vivo.", "query": "LBS Tattoo festival night projections Sussex building"},
-    {"url": null, "placeholder": "Study group de 5-6 personas en una sala con pizarra, vista al parque.", "query": "London Business School MBA study group classroom"},
+    {"url": "https://admissionsblog.london.edu/wp-content/uploads/2021/12/image-5.png", "placeholder": "Study group de 5-6 personas en una sala con pizarra, vista al parque.", "query": "London Business School MBA study group classroom"},
     {"url": "/static/img/lbs/g6.jpg", "placeholder": "Regent's Park en otoño con corredores y el lago; Baker Street al fondo.", "query": "Regent's Park autumn lake London"},
     {"url": "/static/img/lbs/g7.jpg", "placeholder": "Calle de Marylebone High Street con cafés y tiendas independientes.", "query": "Marylebone High Street cafes"},
     {"url": "/static/img/lbs/g8.jpg", "placeholder": "Stand del LatAm Club en la feria de clubs o fiesta de bienvenida latina.", "query": "LBS LatAm Club event"}
@@ -243,6 +253,20 @@
     "https://www.gmac.com/resources/learners/business-programs/explore-programs/lbs-mba-class-profile",
     "https://www.gmac.com/resources/learners/business-careers/career-planning/mckinsey-bain-lbs-mba/",
     "https://www.mbacrystalball.com/blog/2025/05/19/london-business-school-mba-student-life/",
-    "https://www.mim-essay.com/lbs-mba-fees"
+    "https://www.mim-essay.com/lbs-mba-fees",
+    "https://www.london.edu/masters-degrees/visa-requirements",
+    "https://www.gov.uk/student-visa/family-members",
+    "https://www.gov.uk/graduate-visa/your-partner-and-children",
+    "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+    "https://www.gov.uk/student-visa/money",
+    "https://www.gov.uk/skilled-worker-visa",
+    "https://www.gov.uk/skilled-worker-visa/your-job",
+    "https://www.gov.uk/global-talent",
+    "https://www.gov.uk/standard-visitor",
+    "https://www.ons.gov.uk/visualisations/housingpriceslocal/E09000033/",
+    "https://www.ons.gov.uk/visualisations/housingpriceslocal/E09000007/",
+    "https://www.ons.gov.uk/visualisations/housingpriceslocal/E09000005/",
+    "https://www.ox.ac.uk/about/jobs/life-in-oxford/childcare-and-schooling/childcare/nurseries/bradmore-road",
+    "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/living-costs"
   ]
 }

@@ -12,6 +12,7 @@ const KIND_ES = { consulting: 'consultoría', tech: 'tech · IA', latam: 'LatAm'
   official: 'oficial', admissions: 'admisiones', blog: 'blog', video: 'vídeo', social: 'redes', podcast: 'podcast', student: 'estudiantes', report: 'reporte', tour: 'tour', press: 'prensa', club: 'club' };
 const CHEV_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>';
 const CHEV_R = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+const CHEV_D = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg>';
 
 export async function render(root, params, ctx) {
   const sid = params && params[0];
@@ -47,7 +48,10 @@ export async function render(root, params, ctx) {
   </div>`));
   // Fuera del hero: sticky solo se pega mientras su contenedor sigue en pantalla, y dentro
   // del hero la barra moría al primer scroll. Como hija directa del artículo acompaña toda la página.
-  wrap.appendChild(el(`<nav class="site-nav">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</nav>`));
+  // El centinela marca el momento exacto en que la barra se engancha; la pista interior existe
+  // porque el overflow horizontal recortaría el telón (::before) si viviera en el mismo nodo.
+  wrap.appendChild(el('<div class="site-nav-sentinel" aria-hidden="true"></div>'));
+  wrap.appendChild(el(`<nav class="site-nav"><a class="site-nav-school" href="#escuela" aria-haspopup="true" aria-expanded="false" title="Cambiar de escuela"><span class="n">${esc(s.short_name || s.name)}</span>${CHEV_D}</a><div class="site-nav-track">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</div><div class="site-nav-menu" hidden></div></nav>`));
 
   const f = site.fame || {};
   wrap.appendChild(chapter('fama', '01', 'La fama: qué es y qué no es', `
@@ -118,7 +122,8 @@ export async function render(root, params, ctx) {
   wrap.appendChild(chapter('carreras', '08', 'Después: carreras', `
     ${ca.industries ? `<span class="k">Industrias</span><p>${esc(ca.industries)}</p>` : ''}
     ${ca.employers ? `<span class="k">Empleadores</span><p>${esc(ca.employers)}</p>` : ''}
-    ${ca.consulting_share ? `<span class="k">Consultoría</span><p>${esc(ca.consulting_share)}</p>` : ''}
+    ${ca.consulting_share ? `<span class="k">Consultoría · contexto, no objetivo</span><p>${esc(ca.consulting_share)}</p>` : ''}
+    ${ca.exit_consulting ? `<span class="k">Salir de consultoría</span><p>${esc(ca.exit_consulting)}</p>` : ''}
     ${ca.salary ? `<span class="k">Salario</span><p>${esc(ca.salary)}</p>` : ''}
     ${ca.intl_recruiting ? `<span class="k">Recruiting para internacionales</span><p>${esc(ca.intl_recruiting)}</p>` : ''}
     ${ca.report_url ? `<p style="margin-top:1rem"><a class="btn ghost sm" href="${esc(ca.report_url)}" target="_blank" rel="noopener">Employment report <span class="arr">↗</span></a></p>` : ''}`));
@@ -155,6 +160,7 @@ export async function render(root, params, ctx) {
   jumps.forEach(([a, tgt]) => a.addEventListener('click', (e) => { e.preventDefault(); tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   if (params[1]) { setTimeout(() => { const tgt = wrap.querySelector('#ch-' + params[1]); if (tgt) tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300); }
   chapterSpy(wrap, nav, jumps);
+  schoolMenu(wrap, nav, s.id);
 
   initCarousel(wrap);
   fallbackImgs(wrap);   // al final: antes wrap todavia estaba vacio y no habia imagenes que vigilar
@@ -164,26 +170,70 @@ export async function render(root, params, ctx) {
 // horizontal, lo trae a la vista. Mismo debounce de 120 ms que el carrusel: se marca al
 // asentarse el scroll, sin parpadear a media lectura. El listener vive en window y se quita
 // solo cuando el artículo ya no está montado (el router reemplaza la vista sin avisar).
+// El telón (.stuck) se conmuta con un IntersectionObserver sobre el centinela para que
+// aparezca en el instante del enganche, no 120 ms después; marca() lo corrige de respaldo.
 function chapterSpy(wrap, nav, jumps) {
   if (!jumps.length) return;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const track = nav.querySelector('.site-nav-track');
+  const sentinel = wrap.querySelector('.site-nav-sentinel');
+  const stickyTop = parseFloat(getComputedStyle(nav).top) || 0;
+  const pegada = () => nav.classList.toggle('stuck', nav.getBoundingClientRect().top <= stickyTop + 1);
+  const so = ('IntersectionObserver' in window && sentinel)
+    ? new IntersectionObserver(pegada, { rootMargin: -(Math.round(stickyTop) + 26) + 'px 0px 0px 0px' })
+    : null;
+  if (so) so.observe(sentinel);
   let last = null, timer;
   const marca = () => {
-    if (!wrap.isConnected) { window.removeEventListener('scroll', onScroll); return; }
+    if (!wrap.isConnected) { window.removeEventListener('scroll', onScroll); if (so) so.disconnect(); return; }
+    pegada();
     let cur = null;
     for (const [a, sec] of jumps) { if (sec.getBoundingClientRect().top <= 170) cur = a; else break; }
     if (cur === last) return;
     last = cur;
     jumps.forEach(([a]) => a.classList.toggle('on', a === cur));
-    if (cur && nav.scrollWidth > nav.clientWidth) {
+    if (cur && track.scrollWidth > track.clientWidth) {
       const L = cur.offsetLeft, R = L + cur.offsetWidth;
-      if (L < nav.scrollLeft || R > nav.scrollLeft + nav.clientWidth)
-        nav.scrollTo({ left: L - (nav.clientWidth - cur.offsetWidth) / 2, behavior: reduceMotion ? 'auto' : 'smooth' });
+      if (L < track.scrollLeft || R > track.scrollLeft + track.clientWidth)
+        track.scrollTo({ left: L - (track.clientWidth - cur.offsetWidth) / 2, behavior: reduceMotion ? 'auto' : 'smooth' });
     }
   };
   const onScroll = () => { clearTimeout(timer); timer = setTimeout(marca, 120); };
   window.addEventListener('scroll', onScroll, { passive: true });
   marca();
+}
+
+// Menú colgado del nombre en la barra: saltar a otra escuela sin pasar por el índice de portadas.
+// La lista se pide a /api/sitios una sola vez, al primer clic; navegar cierra solo (el router
+// reemplaza la vista). Los listeners de documento se quitan cuando el artículo ya no está montado.
+function schoolMenu(wrap, nav, sid) {
+  const school = nav.querySelector('.site-nav-school');
+  const menu = nav.querySelector('.site-nav-menu');
+  if (!school || !menu) return;
+  let loaded = false;
+  const close = () => { menu.hidden = true; school.setAttribute('aria-expanded', 'false'); };
+  school.addEventListener('click', async (e) => {
+    e.preventDefault();
+    if (!menu.hidden) { close(); return; }
+    if (!loaded) {
+      try {
+        const d = await api.get('/api/sitios');
+        menu.innerHTML = d.schools.map(x =>
+          `<a href="#escuela/${esc(x.id)}"${x.id === sid ? ' class="cur"' : ''}><b>${esc(x.short_name || x.name)}</b><span>${esc(x.city || '')}</span></a>`).join('');
+        loaded = true;
+      } catch (err) {
+        menu.innerHTML = `<span class="xs faint" style="display:block;padding:.45rem .65rem">${esc(err.message)}</span>`;
+      }
+    }
+    menu.hidden = false; school.setAttribute('aria-expanded', 'true');
+  });
+  const onDoc = (e) => {
+    if (!wrap.isConnected) { document.removeEventListener('click', onDoc); document.removeEventListener('keydown', onKey); return; }
+    if (!nav.contains(e.target)) close();
+  };
+  const onKey = (e) => { if (e.key === 'Escape') close(); };
+  document.addEventListener('click', onDoc);
+  document.addEventListener('keydown', onKey);
 }
 
 // ---------- carrusel de portada: hero.image + galería con url, scroll horizontal infinito
