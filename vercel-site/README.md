@@ -18,8 +18,8 @@ personal — solo la información de cada escuela.
 
 Para regenerar `static/data/` después de editar `content/schools/*.json`: levanta el servidor real
 (`python app/server.py --port 8120`) y corre `python tools/export_vercel_static.py` desde la raíz
-del proyecto. Ese script también quita el prefijo `http://127.0.0.1:8120` de las imágenes locales
-(en la app real las URLs de imagen son absolutas a localhost; aquí tienen que quedar relativas).
+del proyecto. Ese script también quita cualquier prefijo `http://127.0.0.1:8120` que se cuele en una
+URL (desde K7 el contenido ya usa rutas relativas `/static/img/…`; el strip queda como red de seguridad).
 
 Despliegue: proyecto de Vercel con **Root Directory = `vercel-site`**, sin build command (sitio
 estático).
