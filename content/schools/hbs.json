@@ -110,7 +110,16 @@
       {"name": "Priscilla Ball", "what": "Fiesta temática de disfraces de la sección/escuela, célebre y criticada por exceso; la escuela la moderó en 2013 [doc, P&Q]."},
       {"name": "HBS-MIT LatAm Conference", "what": "Conferencia anual estudiantil con MIT Sloan; la edición 2026 fue 6-7 de marzo en Sloan con tema de liderazgo en la era de la tecnología [doc]."}
     ],
-    "partners": "Existe un Partners' Club reconocido; todos los clubs están abiertos a 'registered partners' [doc]. Los apartamentos HUH son la opción natural para parejas y el Graduate Commons Program organiza eventos (charlas con profesores, yoga, noches de juegos) [doc]. Presupuesto oficial con pareja: +$29k al año frente a soltero [doc]. Visa de acompañante y trabajo de la pareja [pendiente]."
+    "partners": "Existe un Partners' Club reconocido; todos los clubs están abiertos a 'registered partners' [doc]. Los apartamentos HUH son la opción natural para parejas y el Graduate Commons Program organiza eventos (charlas con profesores, yoga, noches de juegos) [doc]. Presupuesto oficial con pareja: +$29k al año frente a soltero [doc]. Visa de acompañante y trabajo de la pareja [pendiente].",
+    "family": {
+      "housing": "Harvard sí tiene vivienda familiar y está pegada al campus de HBS. Harvard University Housing opera One Western Avenue y Soldiers Field Park dentro del propio campus de la escuela, más Peabody Terrace y 10 Akron del lado de Cambridge. Un dos recámaras en One Western Avenue cuesta entre $3,192 y $3,984 al mes, y en Peabody Terrace entre $3,228 y $3,852, con calefacción, agua, electricidad e internet incluidos, sin depósito ni comisión de agente [doc, tarifas 2026-27]. Los dormitorios de HBS son de ocupación individual: con familia no son opción. La asignación es por lotería. El mercado privado de Cambridge está en $3,766 de mediana para dos recámaras (Zumper, ago-2026), así que Harvard no sale más barato: lo que compra es cercanía y servicios incluidos.",
+      "childcare": "Campus Child Care, Inc. opera siete centros para la comunidad de Harvard, todos de 2 meses a 5 años, así que los 19 meses no son obstáculo. Dos importan: Soldiers Field Park Children's Center está en el campus de HBS y Peabody Terrace Children's Center dentro del complejo de vivienda familiar. El precio no es público: la tarifa vive en un PDF de recursos humanos que bloquea el acceso externo. Sí se publica $100 de solicitud por niño (vale para los siete centros), $3,500 de depósito de inscripción y contrato de 12 meses. La lista de espera es en realidad una lista de solicitudes; la prioridad va primero a hermanos y a profesorado de carrera, y los lugares suelen llenarse a fines de junio.",
+      "partner_work": "La visa F-2 no permite trabajar en Estados Unidos bajo ninguna circunstancia; sí permite estudio de medio tiempo del adulto acompañante y escuela K-12 de tiempo completo para la hija. Son dos años con el ingreso de la esposa en cero, salvo que ella obtenga su propia F-1 como estudiante de tiempo completo o una visa de trabajo por cuenta propia; HBS no patrocina visas de pareja. Lo que sí ofrece es el apoyo más concreto de las tres escuelas: Career & Professional Development da a las parejas dos sesiones de coaching de 40 minutos, herramientas de evaluación de carrera, apoyo de LinkedIn y materiales de búsqueda de empleo, y la pareja se registra formalmente ante Student & Academic Services. Nada de eso cambia el estatus migratorio.",
+      "health": "Es la línea más cara de las tres, con diferencia. El Harvard University Student Health Program 2026-27 (1-ago-2026 a 31-jul-2027) cobra $12,180 anuales por el cónyuge y $5,760 por el primer hijo, además de los $6,898 del propio estudiante entre cuota de salud y seguro [doc]. Esposa e hija suman $17,940 al año, casi $36,000 en los dos años del MBA. El presupuesto oficial de HBS pone la línea de cobertura de dependientes en $17,476 para casado con un hijo. Los dependientes están obligados a comprar las dos partes del programa, no solo el seguro. Para comparar: la misma familia paga $7,956 en MIT y $10,036 en Penn.",
+      "budget_delta": "HBS es la única de las tres que publica el presupuesto por tamaño de familia, y lo hace con detalle. Para 2026-27: soltero $130,318, casado $159,592, casado con un hijo $179,402 [doc]. El salto contra el estudiante soltero es de $49,084 al año, cerca de $98,000 en los dos años. Se explica por vivienda ($18,600 a $37,130), cobertura de dependientes ($0 a $17,476), comida ($9,400 a $14,300), transporte ($1,860 a $4,890) y otros gastos ($8,800 a $13,948). Advertencia de la propia escuela: el año académico son nueve meses, pero los contratos de renta fuera del campus suelen ser de doce, así que sobran tres meses que el presupuesto no cubre. La guardería no aparece en ninguna línea.",
+      "community": "Es la escuela con la estructura familiar más formalizada. Tres grupos con nombre: Partners Club (partners@studentclubs.hbs.edu), Crimson Parents Club para estudiantes con hijos y MoMBAs para madres y futuras madres. El Crimson Parents Club tiene programación semanal fija: scooters por el campus los martes, manualidades los jueves, y salidas a huertos de manzanas y sitios históricos. Además, la Student Association tiene un Chief Families Officer y un Chief Partners Officer, ambos ocupados por parejas, más representantes de pareja y familia en cada sección: no es un club al margen, está dentro del gobierno estudiantil. HBS no publica qué porcentaje de la clase llega con pareja o con hijos.",
+      "verdict": "Es la mejor infraestructura familiar de las tres y también la más cara con diferencia. Guardería y departamentos familiares literalmente en el campus, tres clubes y dos puestos de gobierno estudiantil dedicados a parejas y familias. A cambio, el presupuesto oficial sube $49,084 al año con esposa e hija, de los cuales $17,476 son solo seguro de dependientes, y la guardería ni siquiera está incluida en esa cifra. Si el dinero alcanza, es la opción más cómoda para una niña de dos años; si el dinero es la restricción, es la peor de las tres."
+    }
   },
   "students": {
     "profile": {
@@ -206,8 +215,8 @@
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/John_W._Weeks_Footbridge_at_the_Charles_River_in_a_snowstorm_%2851307017133%29.jpg/1280px-John_W._Weeks_Footbridge_at_the_Charles_River_in_a_snowstorm_%2851307017133%29.jpg", "placeholder": "Puente peatonal sobre el río Charles entre Allston y Cambridge, remeros abajo, nieve en las orillas.", "query": "Charles River footbridge Harvard Business School Allston winter"},
     {"url": "/static/img/hbs/g5.jpg", "placeholder": "Section Olympics: equipos con camisetas de colores jugando tug-of-war en el césped durante START week.", "query": "HBS Section Olympics tug of war START week"},
     {"url": "https://www.huhousing.harvard.edu/sites/default/files/styles/max_2600x2600/public/2023-03/1WA%20Hsg%20Bklt%20photo.jpg?itok=MhnTCjRr", "placeholder": "Apartamentos de Soldiers Field Park y One Western Avenue desde Western Ave, edificios de ladrillo/concreto con el campus detrás.", "query": "Soldiers Field Park One Western Avenue Harvard housing exterior"},
-    {"url": null, "placeholder": "Panel de la HBS-MIT LatAm Conference 2026 en Sloan, público con banderas de países latinoamericanos.", "query": "HBS MIT LatAm Conference 2026 panel"},
-    {"url": null, "placeholder": "Estudiantes en el Harvard Innovation Lab (Batten Hall) trabajando en pizarras con diagramas de agentes de IA.", "query": "Harvard Innovation Lab Batten Hall students whiteboard"}
+    {"url": "https://media.licdn.com/dms/image/v2/D4E22AQHDlsbklszuHA/feedshare-shrink_800/B4EZzOY6__IEAc-/0/1772989166155?e=2147483647&t=QpWacI5gLbROtuvUC8o_ZQd26-OO9EFe5_YjKRaS6hg&v=beta", "placeholder": "Panel de la HBS-MIT LatAm Conference 2026 en Sloan, público con banderas de países latinoamericanos.", "query": "HBS MIT LatAm Conference 2026 panel"},
+    {"url": "https://innovation-labs.transforms.svdcdn.com/servd/Studios-Spaces/IMG_8583.jpg?auto=format&dm=1712857197&fit=crop&h=1800&q=82&s=f6f470ade45e4a6ebdf2ac8fe179eaee&w=1800", "placeholder": "Estudiantes en el Harvard Innovation Lab (Batten Hall) trabajando en pizarras con diagramas de agentes de IA.", "query": "Harvard Innovation Lab Batten Hall students whiteboard"}
   ],
   "sources": [
     "https://www.hbs.edu/mba/admissions/class-profile",
@@ -247,6 +256,18 @@
     "https://www.hbs.edu/news/releases/Pages/cold-call-launch.aspx",
     "https://podcasts.apple.com/us/podcast/cold-call/id1156646189",
     "https://www.harbus.org/post/rethinking-the-cost-of-student-life-at-hbs",
-    "https://www.harbus.org/"
+    "https://www.harbus.org/",
+    "https://news.harvard.edu/gazette/story/2026/01/harvard-university-housing-establishes-new-rents-for-2026-2027/",
+    "https://www.huhousing.harvard.edu/our-properties/one-western-avenue",
+    "https://www.huhousing.harvard.edu/our-properties/peabody-terrace",
+    "https://campuschildcareinc.org/centers/",
+    "https://campuschildcareinc.org/faq/",
+    "https://campuschildcareinc.org/sfpcc-home/",
+    "https://hushp.harvard.edu/enroll/rates/",
+    "https://www.hbs.edu/mba/student-life/community/partners",
+    "https://www.hbs.edu/mba/student-life/activities-government-and-clubs/student-clubs/crimson-parents",
+    "https://www.hbs.edu/mba/blog/thriving-at-hbs-as-a-family",
+    "https://www.zumper.com/rent-research/cambridge-ma",
+    "https://studyinthestates.dhs.gov"
   ]
 }

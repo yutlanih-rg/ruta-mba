@@ -114,7 +114,16 @@
       {"name": "Walnut Walk, Cluster Olympics, Red & Blue, Dance Studio", "what": "Eventos escuela-entera custodiados por la WGA; Walnut Walk es el pub crawl en traje formal-absurdo por Walnut Street."},
       {"name": "Treks", "what": "Ski trek de invierno (Alpes o Japón), treks de país (Colombia, Israel, Japón…), y Leadership Ventures."}
     ],
-    "partners": "[doc] Existe la Wharton Partners comunidad (la web oficial de Office of Student Life la menciona en Instagram @whartonmbaosl) y las familias suelen vivir en Center City o Main Line; la web oficial señala la Penn Alexander School (pre-K a 8º) para hijos. Detalles de visado de pareja (F-2 no puede trabajar) y programación de partners [pendiente]."
+    "partners": "[doc] Existe la Wharton Partners comunidad (la web oficial de Office of Student Life la menciona en Instagram @whartonmbaosl) y las familias suelen vivir en Center City o Main Line; la web oficial señala la Penn Alexander School (pre-K a 8º) para hijos. Detalles de visado de pareja (F-2 no puede trabajar) y programación de partners [pendiente].",
+    "family": {
+      "housing": "Penn es la única de la Ivy League sin vivienda de posgrado propia: Sansom Place West, la última que quedaba, cerró al final del ciclo 2022-23. Greystar reconstruye el edificio en 3650 Chestnut con 448 departamentos amueblados y 493 camas, obra iniciada en enero de 2026 y apertura prevista para el ciclo 2027-28, justo cuando llegaría la familia; pero es alojamiento estudiantil amueblado para posgrado y profesional, no vivienda familiar. La respuesta real es el mercado privado, y ahí Filadelfia es la ventaja grande: la mediana de un dos recámaras en la ciudad es $1,699 al mes (Zumper, ago-2026), menos de la mitad de los $3,766 de Cambridge. No hay lista de espera universitaria porque no hay programa.",
+      "childcare": "El Penn Children's Center está en el campus, en 3160 Chestnut, y atiende de 3 meses a 5 años, así que los 19 meses entran sin problema. Tarifas vigentes del 1-jul-2026 al 30-jun-2027 con tarifa Penn, que incluye a estudiantes: toddlers $2,300 al mes, lactantes $2,473, preescolar $1,820; sin afiliación Penn sube a $2,644. Depósito de $350, de los cuales $300 se aplican a colegiatura, y aumento anual típico de 3 a 5%. El problema es el acceso: hay lista de espera en todos los grupos de edad, se entra pagando $25 de solicitud, hay que confirmar interés cada mes o te sacan, y el propio centro recomienda conseguir alternativa. Cerca están Bright Horizons University City y The Parent-Infant Center.",
+      "partner_work": "La visa F-2 no permite trabajar en Estados Unidos en ninguna circunstancia; sí permite estudio de medio tiempo del adulto acompañante y escuela K-12 de tiempo completo para la hija. Son dos años con el ingreso de la esposa en cero, salvo que ella entre con su propia F-1 como estudiante de tiempo completo o consiga una visa de trabajo independiente. Wharton no patrocina ni tramita visas de pareja y no publica ningún apoyo formal en ese frente, a diferencia de HBS, que al menos da coaching de carrera a las parejas. El Wharton Partners Club es una organización social y de contactos: útil para la red, irrelevante para el estatus migratorio.",
+      "health": "El Penn Student Insurance Plan cobra por persona: $5,018 anuales el estudiante y $5,018 anuales por cada dependiente, sea cónyuge o hijo, del 1-ago-2026 al 31-jul-2027; dos o más hijos cuestan $10,036 [doc]. Esposa e hija suman $10,036 al año encima de los $5,018 del estudiante, lo que deja a Penn entre MIT ($7,956) y Harvard ($17,940). Un detalle de flujo de efectivo que sí importa: las primas de dependientes se pagan directo a Aetna Student Health y no se cargan a la cuenta del bursar, así que no entran en la factura que financia el préstamo estudiantil y hay que tenerlas en efectivo.",
+      "budget_delta": "Wharton no publica ningún incremento por dependientes. El costo de asistencia 2026-27 de Penn SRFS es de estudiante soltero y nada más: colegiatura $87,970, cuota general $4,268, cuota clínica $770, vivienda $21,258, comida $9,288, libros $1,124, gastos personales $4,704, transporte $1,044 y seguro $5,018, total $135,444. Financial Aid dice explícitamente que la guardería no está incluida en el presupuesto y que un estudiante con circunstancias extraordinarias puede pedir reevaluación para endeudarse por encima del tope, pero solo una vez iniciado el semestre de otoño. Con seguro de dependientes ($10,036), guardería (unos $27,600) y un dos recámaras familiar, el sobrecosto anual ronda los $40,000 [inferido].",
+      "community": "Dos clubes con nombre y contacto público: el Wharton Partners Club (WGpartnersclub@gmail.com, @whartonpartnersclub en Instagram), exclusivo para parejas de estudiantes del MBA, con actividades sociales, culturales e informativas; y el Wharton Kids Club (whartonkids@gmail.com), específico para familias con hijos, con celebraciones de temporada, grupos de juego, salidas familiares y noches libres para los padres. Penn suma el Family Resource Center, con sala de estar, sala de lectura, espacio para siestas y área de juegos para estudiantes con hijos. Wharton no publica qué proporción de la clase llega con pareja o con hijos.",
+      "verdict": "Es la más barata de las tres por un margen que no es marginal: un dos recámaras a mediana de $1,699 contra $3,766 en Cambridge son unos $25,000 al año de diferencia, y el seguro de dependientes cuesta $7,900 menos al año que en Harvard. La contraparte es que Penn casi no tiene infraestructura familiar: cero vivienda de posgrado hasta 2027 y aun entonces amueblada para estudiantes, lista de espera en todos los grupos de la guardería del campus, y un presupuesto oficial que no reconoce ni un dólar por dependientes. Con una niña de dos años, funciona solo si la guardería se resuelve antes de aceptar."
+    }
   },
   "students": {
     "profile": {
@@ -207,7 +216,7 @@
     {"url": "https://technology.wharton.upenn.edu/wp-content/uploads/2019/01/JMHH-Academic-Tiered-Photo.jpg", "placeholder": "Aula de cohort en Huntsman Hall: gradas en herradura, ~70 asientos con placas de nombre.", "query": "Wharton Huntsman Hall classroom tiered cohort"},
     {"url": "/static/img/wharton/g3.jpg", "placeholder": "MBA Pub un jueves en el 23rd Street Armory: cientos de estudiantes, mesas de clubs, banners.", "query": "Wharton MBA Pub 23rd Street Armory Thursday"},
     {"url": "/static/img/wharton/g4.jpg", "placeholder": "Rittenhouse Square en otoño: parque con brownstones alrededor, gente caminando al campus.", "query": "Rittenhouse Square Philadelphia autumn brownstones"},
-    {"url": null, "placeholder": "Leadership Venture en la Patagonia o la Antártida: grupo de estudiantes con mochilas en paisaje de hielo/montaña.", "query": "Wharton Leadership Venture Antarctica Patagonia students"},
+    {"url": "https://images.squarespace-cdn.com/content/v1/59400f86725e252076c09109/1497407477417-WHZVD8HIM7Z6MIDGH27Q/FullSizeRender%2B21.jpg", "placeholder": "Leadership Venture en la Patagonia o la Antártida: grupo de estudiantes con mochilas en paisaje de hielo/montaña.", "query": "Wharton Leadership Venture Antarctica Patagonia students"},
     {"url": "/static/img/wharton/g6.jpg", "placeholder": "Wharton Follies en escena: número musical con vestuario, sala llena.", "query": "Wharton Follies musical performance"},
     {"url": "/static/img/wharton/g7.jpg", "placeholder": "Locust Walk en Penn con hojas de otoño y el campus gótico de fondo.", "query": "Locust Walk University of Pennsylvania fall"},
     {"url": "/static/img/wharton/g8.jpg", "placeholder": "Tangen Hall: sede de emprendimiento de Wharton/Penn, espacios de coworking y fachada moderna.", "query": "Tangen Hall Wharton entrepreneurship building"}
@@ -273,6 +282,19 @@
     "https://www.youvisit.com/tour/wharton",
     "https://mba.wharton.upenn.edu/visits/",
     "https://mba-inside.wharton.upenn.edu/class-of-2028/moving-to-philadelphia/",
-    "https://leadership.wharton.upenn.edu/leadership-ventures-2/"
+    "https://leadership.wharton.upenn.edu/leadership-ventures-2/",
+    "https://www.thedp.com/article/2026/06/penn-greystar-graduate-housing-development-sansom-2027",
+    "https://residential-services.business-services.upenn.edu/graduate-housing",
+    "https://www.greystar.com/business/about-greystar/newsroom/greystar-closes-on-493-bed-student-housing-re-development-on-penn-campus",
+    "https://www.zumper.com/rent-research/philadelphia-pa",
+    "https://www.zumper.com/rent-research/cambridge-ma",
+    "https://childrenscenter.upenn.edu/enrollment/tuition",
+    "https://childrenscenter.upenn.edu/resources/faqs",
+    "https://familycenter.upenn.edu/resources-support/child-care",
+    "https://wellness.upenn.edu/insurance-requirements/penn-student-insurance-plan-psip",
+    "https://mba.wharton.upenn.edu/tuition-financial-aid/",
+    "https://mba-inside.wharton.upenn.edu/class-of-2028/partners-families/",
+    "https://mba-inside.wharton.upenn.edu/financial-aid/financial-aid-faqs/",
+    "https://studyinthestates.dhs.gov"
   ]
 }
