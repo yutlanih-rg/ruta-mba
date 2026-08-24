@@ -108,7 +108,16 @@
       {"name": "TechIE Conference", "what": "Conferencia tech organizada por estudiantes (Big Data & AI Club), 'la mayor de España' según ellos [doc]."},
       {"name": "Global Immersion Month", "what": "Mes de inmersión opcional en otro mercado con visitas a empresas [doc]."}
     ],
-    "partners": "[pendiente] No encontré programa formal de parejas publicado. En la práctica Madrid es amable para parejas (idioma, trabajo remoto posible, vida de barrio) y varios clubs son abiertos; la pareja de un estudiante extracomunitario necesitará su propio permiso. [inferido]"
+    "partners": "[pendiente] No encontré programa formal de parejas publicado. En la práctica Madrid es amable para parejas (idioma, trabajo remoto posible, vida de barrio) y varios clubs son abiertos; la pareja de un estudiante extracomunitario necesitará su propio permiso. [inferido]",
+    "family": {
+      "housing": "Madrid está en máximo histórico: 23.7 €/m² en junio de 2026, con una subida interanual del 7.6%, mientras el índice nacional de idealista marcó récord de toda su serie en 15.3 €/m². Un piso de 80 m² se va a ~1,900 €/mes. Numbeo, agosto de 2026, da 2,397.73 €/mes por un tres habitaciones en el centro y 1,602.03 fuera; suministros de 85 m², 166.35 €/mes. La barrera no es solo el precio: los propietarios piden NIE, ingresos equivalentes a tres veces la renta, tres nóminas o contrato laboral y seis meses de extractos bancarios. Sin nómina española eso se compensa con aval bancario, seguro de impago o hasta seis meses de fianza por adelantado, y el proceso puede alargarse semanas.",
+      "childcare": "El primer ciclo, 0 a 3 años, es gratuito en las escuelas infantiles públicas de la Comunidad de Madrid con independencia de la renta familiar, y sigue así en el curso 2026/27. Se paga solo comedor, entre 0 y 4.87 € por menú diario, y horario ampliado, entre 0 y unos 75 €/mes, ambos bonificados por renta. El derecho está reconocido para todo menor empadronado sin importar la situación administrativa de los padres. El cuello de botella no es el dinero sino la plaza: la solicitud cierra el 30 de abril, meses antes de que la familia aterrice, y el baremo prioriza renta baja, padres trabajando y hermanos ya matriculados, así que el primer curso lo más probable es privada [inferido]: 607.78 €/mes de media, rango 450-800 €.",
+      "partner_work": "Aquí España es peor de lo que suele contarse, no mejor. El RD 1155/2024, en vigor desde el 20 de mayo de 2025, sí mejora al estudiante: puede trabajar hasta 30 horas semanales sin autorización aparte, compatible con los estudios. Pero para los acompañantes el reglamento es tajante: los familiares de estudiante no podrán obtener, en ningún caso, autorización para realizar actividades lucrativas. La esposa entra y reside legalmente por todo el programa, pero no puede trabajar ni por cuenta ajena ni propia bajo ese estatus; la única salida es que consiga por su cuenta una autorización de residencia y trabajo independiente. Medios exigidos con el IPREM 2026 congelado en 600 €/mes: 100% para él, 75% para el primer familiar y 50% por cada adicional, ~1,350 €/mes para los tres.",
+      "health": "El visado exige seguro privado sin copagos, sin periodos de carencia y con hospitalización y repatriación, para el estudiante y para cada familiar; es requisito consular, no opcional. Las pólizas de estudiante homologadas arrancan en ~430 €/año, unos 36 €/mes. Para un adulto de 35 años, una póliza sin copago promedia 69.48 €/mes (julio de 2026); una familia de cuatro se cotiza desde 166.12 €/mes con ASSSA Selecta. Para tres personas, presupueste 130-200 €/mes. No conseguí una fuente oficial abierta que confirme si esta familia obtendría tarjeta sanitaria pública por empadronamiento, así que el privado hay que darlo por hecho durante todo el programa.",
+      "budget_delta": "IE no publica un presupuesto familiar. Reconstruido: un estudiante solo en habitación compartida o estudio se mueve en 500-1,200 €/mes de vivienda, mientras una familia necesita un dos o tres habitaciones, 1,600-2,400 €/mes. Súmele seguro médico para tres (130-200 €), suministros (166 €) y guardería privada si no hay plaza pública (608 €). El diferencial frente al estudiante solo ronda 1,400-1,900 €/mes, es decir 17,000-23,000 € por año de programa [inferido]. A eso hay que añadir el coste de oportunidad real: la esposa no puede trabajar legalmente, así que no hay segundo ingreso que compense nada de lo anterior.",
+      "community": "El IE Partners Club es la red de parejas de estudiantes de IE en Madrid. Da membresía plena en la comunidad: acceso a los eventos extracurriculares del campus, posibilidad de participar en todos los clubes de estudiantes, wifi e instalaciones, biblioteca e impresión, Campus Online y recursos de Student Office, descuentos en parking y en cursos de idiomas, y clases intensivas de español pagando una cuota reducida. Lo relevante para esta familia es el children playgroup: una reunión semanal de padres con niños de 0 a 5 años. IE no publica un programa académico formal para parejas como el de IESE; es un club social y de acceso, no un currículo. URL: https://ieconnects.ie.edu/iepartners/about/",
+      "verdict": "El idioma juega a favor y no es cosmético: pediatra, escuela infantil, contrato de alquiler, vecindario y trámites ocurren en español desde el primer día, sin la curva del francés de Lausana ni intermediarios. El coste de vida es aproximadamente la mitad del suizo. El golpe está en el permiso: la esposa reside legalmente pero no puede trabajar bajo el estatus de familiar de estudiante, así que el hogar vive de ahorro, préstamo y beca durante todo el programa. Y el alquiler madrileño está en máximo histórico subiendo 7.6% interanual, con propietarios que piden nómina española que esta familia no tendrá."
+    }
   },
   "students": {
     "profile": {
@@ -199,7 +208,7 @@
     {"url": "https://images.thesaurus.ie.edu/c/cover/q/90/w/1200/h/800/p/center/f/jpeg/ie-business-school-startup-lab-2023-igniting-the-passion-and-potential-of-future-entrepreneurs-2", "placeholder": "Equipo del Start-Up Lab presentando un pitch.", "query": "IE Business School Startup Lab pitch students"},
     {"url": "/static/img/ie/g5.jpg", "placeholder": "Calle de Chamberí o Salamanca con terrazas; vida de barrio.", "query": "Chamberi Madrid street cafe terrace"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/RUNNING_RETIRO_-_panoramio.jpg/1280px-RUNNING_RETIRO_-_panoramio.jpg", "placeholder": "Parque del Retiro en otoño, estudiantes corriendo.", "query": "Retiro park Madrid autumn runners"},
-    {"url": null, "placeholder": "Graduación del IMBA con banderas de decenas de países.", "query": "IE Business School International MBA graduation flags"},
+    {"url": "https://images.thesaurus.ie.edu/ie-business-schools-mba-program-ranked-no3-in-the-world-by-forbes", "placeholder": "Graduación del IMBA con banderas de decenas de países.", "query": "IE Business School International MBA graduation flags"},
     {"url": "https://images.thesaurus.ie.edu/techie-conference-2023-insights-on-cybersecurity-digital-literacy-and-entrepreneurship-body-2", "placeholder": "TechIE Conference o evento del Consulting Club en el campus.", "query": "IE Business School TechIE conference students"}
   ],
   "sources": [
@@ -232,6 +241,22 @@
     "https://www.ie.edu/business-school/programs/full-time/international-mba/admissions-fees/",
     "https://www.ie.edu/uncover-ie/business-soft-skills-labs-international-mba/",
     "https://www.uniplaces.com/city-explorer/cost-of-living-in-madrid-2026-student-budget-rent-prices-and-monthly-expenses/",
-    "https://www.lodgerin.com/public/posts/student-housing-market-madrid-barcelona-prices-2026"
+    "https://www.lodgerin.com/public/posts/student-housing-market-madrid-barcelona-prices-2026",
+    "https://www.merca2.es/2026/07/02/precio-alquiler-espana-junio-record-idealista-2409372/",
+    "https://www.idealista.com/news/etiquetas/informe-alquiler-idealista",
+    "https://www.numbeo.com/cost-of-living/in/Madrid",
+    "https://vidaenmadrid.com/guarderias-publicas-madrid/",
+    "https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil",
+    "http://sede.comunidad.madrid/node/293361",
+    "https://www.expertoextranjeria.es/estancia-por-estudios/",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+    "https://www.inclusion.gob.es/documents/d/migraciones/instrucciones-sem-3_2025-estudiantes",
+    "https://www.iberley.es/revista/nuevas-instrucciones-estancia-larga-duracion-estudios-o-actividades-formativas-1379",
+    "https://estuvisa.es/demostrar-medios-economicos-visado-estudios-espana/",
+    "https://www.polizamedica.es/seguros/salud/seguros-medicos-privados-precios",
+    "https://www.polizamedica.es/seguros/salud/seguro-medico-para-estudiantes-extranjeros-en-espana",
+    "https://housfy.com/blog/2-trucos-para-alquilar-un-piso-sin-nomina/",
+    "https://cohenyaguirre.es/alquiler-de-piso-sin-nomina-estrategias-para-extranjeros",
+    "https://ieconnects.ie.edu/iepartners/about/"
   ]
 }

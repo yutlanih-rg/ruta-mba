@@ -111,7 +111,16 @@
       {"name": "Roland Berger International Case Competition", "what": "Competencia de casos que atrae equipos de Europa, Norteamérica y Asia al campus. [doc]"},
       {"name": "Celebraciones de clubs regionales", "what": "Diwali y Año Nuevo Chino (Asian Business Club), cenas y fiestas mexicanas (Mexican Business Club, 145 eventos acumulados). [doc]"}
     ],
-    "partners": "Hay una iniciativa 'Families and Partners' con programa académico propio para parejas (ajuste cultural, cambio de carrera), acceso a eventos del campus y un IESE Partners Club con blog propio. [doc] Para la pareja de Yutlanih: Barcelona es una ciudad fácil para acompañar (idioma, clima, trabajo remoto), aunque el mercado laboral local para no-hispanohablantes es limitado y el permiso de trabajo para acompañantes no-UE hay que revisarlo. [inferido] [pendiente: reglas de visa de acompañante]"
+    "partners": "Hay una iniciativa 'Families and Partners' con programa académico propio para parejas (ajuste cultural, cambio de carrera), acceso a eventos del campus y un IESE Partners Club con blog propio. [doc] Para la pareja de Yutlanih: Barcelona es una ciudad fácil para acompañar (idioma, clima, trabajo remoto), aunque el mercado laboral local para no-hispanohablantes es limitado y el permiso de trabajo para acompañantes no-UE hay que revisarlo. [inferido] [pendiente: reglas de visa de acompañante]",
+    "family": {
+      "housing": "Barcelona cotiza a 23.0 €/m² en junio de 2026, con una caída interanual del 3.9%: efecto del tope catalán de precios, que abarata lo publicado y a la vez encoge la oferta disponible. Numbeo, agosto de 2026, da 2,288 €/mes por un tres habitaciones en el centro y 1,625 fuera; suministros de 85 m², 158.46 €/mes. Las guías locales sitúan un dos habitaciones entre 1,050 € en Sant Andreu u Horta, 1,450-1,800 € en Gràcia, Sants o Eixample, y 2,000-2,200 € en Pedralbes, que es justo donde está el campus de IESE. Los propietarios piden NIE, ingresos de tres veces la renta, tres nóminas, carta de empresa y seis meses de extractos; de dos a tres meses por adelantado, y a un no comunitario le exigen extractos adicionales.",
+      "childcare": "Las escoles bressol municipales de Barcelona aplican tarifación social: la cuota depende de la renta y del número de miembros del hogar. El coste real de una plaza es de ~9,570 € por curso y el Ayuntamiento cubre más de la mitad. El curso I2, de 2 a 3 años, tiene la escolaridad gratuita; la alimentación se paga, también con tarifación social. Con la niña nacida en enero de 2026 y un inicio en septiembre de 2027, le tocaría I1 —de pago— en el curso 2027-28, y solo alcanzaría el I2 gratuito en 2028-29, ya en el segundo año del MBA [inferido]. Las bandas mensuales exactas se publican en el BOPB y en el simulador municipal, que no logré abrir. Privada: 812.16 €/mes de media.",
+      "partner_work": "Idéntico a Madrid, porque la norma es estatal. El RD 1155/2024, vigente desde el 20 de mayo de 2025, permite al estudiante trabajar hasta 30 horas semanales sin autorización aparte, pero cierra la puerta a los acompañantes: los familiares de estudiante no podrán obtener, en ningún caso, autorización para realizar actividades lucrativas. La esposa reside legalmente el tiempo que dure el programa y nada más; la única salida es que ella tramite por su cuenta una autorización de residencia y trabajo independiente, con oferta de empleo. Medios a acreditar con el IPREM 2026 de 600 €/mes: 600 € para él, 450 € para el primer familiar y 300 € por cada adicional. En un programa de 15 a 19 meses, eso son 15 a 19 meses sin segundo ingreso.",
+      "health": "Mismo régimen que Madrid: el consulado exige seguro privado sin copagos ni carencias, con hospitalización y repatriación, para cada miembro de la familia. Pólizas de estudiante homologadas desde ~430 €/año; un adulto de 35 años sin copago promedia 69.48 €/mes (julio de 2026); una familia de cuatro se cotiza desde 166.12 €/mes con ASSSA Selecta. Para tres personas presupueste 130-200 €/mes. Cataluña opera su propio sistema público, CatSalut, y el empadronamiento es la puerta de entrada, pero no conseguí una fuente oficial abierta que confirme el acceso de un familiar de estudiante extracomunitario, así que hay que presupuestar el privado durante todo el programa.",
+      "budget_delta": "IESE sí publica la matrícula: 114,000 € totales para el ingreso de septiembre de 2026, en dos pagos de 47,000 y 57,000 €, más 4,500 € de commitment fee y 5,500 € de plazo, ambos deducibles. Lo que no publica es un presupuesto de vida familiar. Reconstruido: vivienda familiar de 1,600-2,300 €/mes frente a 600-900 € de un estudiante solo, más seguro para tres (130-200 €), suministros (158 €) y guardería (hasta 812 € si es privada). El diferencial ronda 1,300-1,900 €/mes. Y el programa dura 15 o 19 meses, no doce: son 20,000-36,000 € adicionales sobre el escenario de estudiante solo [inferido].",
+      "community": "Es la infraestructura familiar más formal de las tres escuelas. El IESE Families & Partners Club es un club social pensado para que las parejas y familias de estudiantes MBA se instalen en Barcelona: excursiones, actividades culturales, cafés, eventos específicos para niños, bar del mes y el IESE Partners Academic Program, con sesiones de CV y de desarrollo profesional y personal. Contacto: iesepartners@gmail.com, Instagram @iesepartnersclub y grupo de WhatsApp para avisos de eventos. La escuela mantiene además una etiqueta de blog dedicada a maternidad, paternidad y MBA. URL: https://groups.iese.edu/partners/home/ y https://blog.iese.edu/mba/tag/iese-family-and-partners-club/",
+      "verdict": "El español juega a favor igual que en Madrid, y aquí se suma la única estructura formal de acompañamiento a parejas de las tres escuelas, con programa académico propio y eventos de niños ya organizados. En contra pesa la duración: 15 o 19 meses significan cinco a siete meses más de renta, de seguro privado y de esposa impedida de trabajar que en un MBA de doce meses. El alquiler barcelonés baja 3.9% interanual por el tope de precios, pero IESE está en Pedralbes, la zona más cara de la ciudad, y ahí un dos habitaciones ronda los 2,000-2,200 €/mes."
+    }
   },
   "students": {
     "profile": {
@@ -203,7 +212,7 @@
     {"url": "https://www.iese.edu/mba/wp-content/uploads/sites/2/2023/04/220326_MBA-PMacM-3054_w.jpg", "placeholder": "Grupo de alumnos de muchas nacionalidades conversando en el campus (imagen del class profile).", "query": "IESE MBA students diversity campus"},
     {"url": "https://www.iese.edu/mba/wp-content/uploads/sites/2/2026/06/Ai-MBA.jpg", "placeholder": "Gráfico oficial del rediseño del MBA con IA integrada en el core.", "query": "IESE MBA AI redesign 2026"},
     {"url": "https://miniatures-bima.dtibcn.cat/2000x0/filters:format(jpeg)/bima/DISE/769112012040616.jpg?signature=7718b3ae0387e74a464e6e66ffab6205622c9a7fd43d9eaa940bd24f0bcc8af1", "placeholder": "Vista de Barcelona desde Collserola, con el campus de Pedralbes en primer plano y el mar al fondo.", "query": "Barcelona view from Collserola Pedralbes sea"},
-    {"url": null, "placeholder": "Alumnos de IESE esquiando en grupo durante SKIESE, banderas de varios países.", "query": "SKIESE IESE ski trip MBA"},
+    {"url": "https://blog.iese.edu/mba/files/2017/02/Florian-Brock-Andorra-Ski-Trip-1024x768.jpg", "placeholder": "Alumnos de IESE esquiando en grupo durante SKIESE, banderas de varios países.", "query": "SKIESE IESE ski trip MBA"},
     {"url": "/static/img/iese/g8.jpg", "placeholder": "Velero con alumnos del MBA frente al Port Olímpic, actividad del club de vela.", "query": "IESE MBA sailing Barcelona Port Olimpic"}
   ],
   "sources": [
@@ -247,6 +256,19 @@
     "https://investropa.com/blogs/news/barcelona-rents",
     "https://www.uniplaces.com/city-explorer/cost-of-living-in-barcelona-2026/",
     "https://en.wikipedia.org/wiki/2024%E2%80%932025_anti-tourism_protests_in_Spain",
-    "https://blog.iese.edu/mba/dear-incoming-class-of-2019/"
+    "https://blog.iese.edu/mba/dear-incoming-class-of-2019/",
+    "https://www.merca2.es/2026/07/02/precio-alquiler-espana-junio-record-idealista-2409372/",
+    "https://www.numbeo.com/cost-of-living/in/Barcelona",
+    "https://settleinbarcelona.com/es/guides/renting-apartment-barcelona",
+    "https://ajuntament.barcelona.cat/escolesbressol/ca/preuspublicsitarifaciosocial",
+    "https://ajuntament.barcelona.cat/escolesbressol/ca/simulador",
+    "https://groups.iese.edu/partners/home/",
+    "https://blog.iese.edu/mba/tag/iese-family-and-partners-club/",
+    "https://blog.iese.edu/mba/parenthood-and-mba-the-iese-mba-2022-approach/",
+    "https://www.expertoextranjeria.es/estancia-por-estudios/",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+    "https://www.inclusion.gob.es/documents/d/migraciones/instrucciones-sem-3_2025-estudiantes",
+    "https://estuvisa.es/demostrar-medios-economicos-visado-estudios-espana/",
+    "https://www.polizamedica.es/seguros/salud/seguros-medicos-privados-precios"
   ]
 }
