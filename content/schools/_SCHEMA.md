@@ -59,7 +59,12 @@ Ritmo: lento, largo, una idea por capítulo, con aire e imágenes grandes. Conte
             "plans_typical": "…",     // lo organizado: lo que promueve la escuela/los clubs, el circuito obvio
             "plans_underground": "…", // lo real y no tan bonito: Reddit/Blind/blogs de estudiantes, quejas de presupuesto,
                                        // lugares de locales (no turísticos), lo que no sale en el marketing de la escuela
-            "traditions": [ {"name": "…", "what": "…"} ], "partners": "…" },
+            "traditions": [ {"name": "…", "what": "…"} ], "partners": "…",
+            "family": { "housing": "…", "childcare": "…", "partner_work": "…", "health": "…",
+                        "budget_delta": "…", "community": "…", "verdict": "…" } },
+            // `family`: se muda con esposa e hija (nacida ene-2026). Cada campo con fuente o null.
+            // childcare lleva SIEMPRE la edad mínima de admisión y la lista de espera; partner_work dice
+            // si la pareja puede trabajar con la visa de acompañante (F-2 en EE. UU.: no).
   "students": { "profile": { "class_size": null, "intl_pct": null, "women_pct": null, "avg_age": null,
                               "avg_work_years": null, "avg_gmat": null, "countries": null, "source_url": null, "year": null },
                 "latam": "…", "culture": "…" },

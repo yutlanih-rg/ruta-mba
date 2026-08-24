@@ -10,7 +10,11 @@ México (9 proyectos: SMNYL, Chedraui, PepsiCo Mexican Foods, Tec de Monterrey, 
 electrolit…), hoy en una rotación interna de capacitación en IA para consultores. Quiere un MBA full-time a
 partir de 2027, **preferiría dos años fuera**, le importa la red y entender la vida real ahí, está evaluando el
 sponsorship de McKinsey (y no está seguro de volver a consultoría), le interesa mucho la IA, es mexicano,
-inglés avanzado (TOEFL pendiente), tiene pareja. Sus historias para ensayos: puente AISC, SMNYL, PepsiCo
+inglés avanzado (TOEFL pendiente). **Se muda con su esposa y su hija**, nacida en enero de 2026: al empezar
+clases en agosto de 2027 tendrá ~19 meses, y ~4 años al graduarse de un programa de dos años. La familia no
+es un detalle del perfil, es una restricción de primer orden — guardería, permiso de trabajo de la pareja,
+vivienda de dos recámaras y seguro de dependientes cambian el costo y la viabilidad de cada escuela.
+Sus historias para ensayos: puente AISC, SMNYL, PepsiCo
 (el proyecto que salió mal), tesis sectorial de retail, rotación de IA.
 
 ## Qué investigar (usa WebSearch y WebFetch; sitio oficial primero)
@@ -20,8 +24,19 @@ inglés avanzado (TOEFL pendiente), tiene pareja. Sus historias para ensayos: pu
    con empresas), grade non-disclosure, cohortes/secciones/"clusters".
 3. IA: centros/institutos, cursos o concentraciones en IA/analytics, profesores visibles en IA, clubs y
    hackathons, integración real. Veredicto honesto.
-4. Vida: campus y ciudad, dónde viven los MBA (barrios/residencias), clima, ritmo, tradiciones con nombre,
-   vida de parejas/familias. Además, la ciudad y sus alrededores (factor clave para decidir):
+4. Vida: campus y ciudad, dónde viven los MBA (barrios/residencias), clima, ritmo, tradiciones con nombre.
+   **Familia (bloque `life.family`, crítico para él)** — cada campo con fuente o `null`, nunca de memoria:
+   - `housing`: ¿hay vivienda familiar de la universidad? ¿precio real de dos recámaras y hay lista de espera?
+   - `childcare`: guardería en campus o cerca, **edad mínima de admisión** (importa: la niña entra con ~19
+     meses), costo mensual y tiempo de espera. Es el dato que más gente descubre tarde.
+   - `partner_work`: si la pareja puede trabajar o estudiar con la visa de acompañante. En EE. UU. la F-2
+     **no permite trabajar**; Reino Unido, Schengen y Suiza tienen reglas distintas y hay que decirlas.
+   - `health`: costo del seguro médico para cónyuge e hija; en EE. UU. es una línea grande del presupuesto.
+   - `budget_delta`: cuánto sube el presupuesto oficial de la escuela con cónyuge y un hijo.
+   - `community`: club de parejas, eventos familiares, cuántas familias hay en la clase.
+   - `verdict`: lectura honesta para una familia de tres con una niña pequeña. Si la escuela es mala idea
+     con familia, se dice.
+   Además, la ciudad y sus alrededores (factor clave para decidir):
    - `connectivity`: qué tan bien conectada está la ciudad (aeropuerto — hub grande o chico, aerolíneas
      low-cost, trenes) y qué tan fácil es salir de ahí.
    - `day_trips` (2-4): lugares a unas horas, ida y vuelta el mismo día.
