@@ -651,6 +651,22 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
 
 ---
 
+## Bloque L — Peticiones del 2026-08-23 (en curso)
+
+- [ ] **L1.** Reddit en `plans_underground` vía feeds RSS (`tools/reddit_dig.py`). Kellogg hecha; quedan
+  las escuelas donde el cache aporte algo que las fuentes actuales no tengan. Regla: `[doc, Reddit r/…]`,
+  nunca cifras duras solo con Reddit.
+- [ ] **L2.** `life.family` en las 15 escuelas (se muda con esposa e hija nacida ene-2026). 7/15 hechas:
+  booth, kellogg, columbia, insead, cambridge-judge, hec-paris, imd. Hallazgos que cambian decisiones:
+  **Reino Unido prohíbe llevar familia** (máster impartido RQF 7; confirmado en gov.uk y en la web de
+  Cambridge; la Graduate route tampoco); **Francia deja venir a la familia pero la esposa no puede
+  trabajar** (visiteur, art. L426-20; el regroupement pide 18 meses previos); F-2 en EE. UU. sin trabajo.
+- [ ] **L3.** Reorientar careers/for_you: fuera la pregunta "¿es buena para consultoría?" (ya está en
+  consultoría, harto, y el regreso está resuelto si sale el sponsorship); dentro la pregunta "**¿me saca
+  de consultoría?**": % de la clase que sale a industria/tech/producto/PE-VC, maquinaria real de pivote,
+  y a dónde llega la gente que entró desde consultoría. Las 15 tienen el sesgo (9-21 menciones por
+  escuela en careers+for_you).
+
 ## Bitácora
 
 _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
