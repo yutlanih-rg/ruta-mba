@@ -528,3 +528,4 @@ details[open] summary { margin-bottom: .75rem; }
 .cover h3 { font-family: var(--serif); font-weight: 400; font-size: 1.5rem; letter-spacing: -0.025em; margin-top: .8rem; }
 .cover p { color: var(--ink-2); font-size: .92rem; margin-top: .25rem; }
 .cover .meta { font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3t); font-weight: 600; margin-top: .5rem; }
+.exit-plan{margin:1.75rem 0;padding:1.35rem 1.45rem;border-left:2px solid var(--accent);background:color-mix(in srgb,var(--paper-2) 88%,var(--accent) 12%);border-radius:0 16px 16px 0}.exit-plan ul,.exit-plan ol{margin:.35rem 0 1.1rem 1.2rem;padding:0}.exit-plan li{margin-bottom:.45rem;line-height:1.55}.exit-plan .k:not(:first-child){margin-top:1.15rem}

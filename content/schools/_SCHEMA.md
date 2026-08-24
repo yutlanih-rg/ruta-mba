@@ -71,6 +71,9 @@ Ritmo: lento, largo, una idea por capítulo, con aire e imágenes grandes. Conte
   "clubs": [ {"name": "…", "kind": "consulting|tech|latam|infra|entrepreneurship|sports|other", "what": "…", "url": null, "for_you": "…"} ],
   "careers": { "report_url": null, "industries": "…", "employers": "…", "consulting_share": "…",
                "exit_consulting": "…", // rutas concretas para salir de consultoría; separa evidencia de inferencia y nombra fricciones
+               "exit_strategy": { "best_bet": "…", "target_roles": ["…"], "focus": ["…"],
+                                  "first_90_days": ["…"], "proof_project": "…", "avoid": "…" },
+               // guía de ejecución personalizada: no repetir porcentajes; decir qué hacer dentro de esa escuela
                "salary": "…", "intl_recruiting": "…" },
   "for_you": { "fit": "…", "watch_outs": ["…"], "essay_angles": "…", "ask_an_alum": ["…","…","…"] },
   "links": [ {"label": "…", "url": "…", "kind": "official|admissions|blog|video|social|podcast|student|report|tour|press|club", "guide": "qué vas a encontrar"} ],

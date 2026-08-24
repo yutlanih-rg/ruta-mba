@@ -113,11 +113,18 @@ export async function render(root, params, ctx) {
     `<div class="clubs">${clubs.map(c => `<div class="club"><span class="kind">${esc(KIND_ES[c.kind] || c.kind || '')}</span><b>${esc(c.name)}</b><p>${esc(c.what || '')}</p>${c.for_you ? `<div class="fy">${esc(c.for_you)}</div>` : ''}${c.url ? `<a class="btn ghost xs" href="${esc(c.url)}" target="_blank" rel="noopener">ir ↗</a>` : ''}</div>`).join('')}</div>`));
 
   const ca = site.careers || {};
+  const xs = ca.exit_strategy || {};
   wrap.appendChild(chapter('carreras', '08', 'Después: carreras', `
     ${ca.industries ? `<span class="k">Industrias</span><p>${esc(ca.industries)}</p>` : ''}
     ${ca.employers ? `<span class="k">Empleadores</span><p>${esc(ca.employers)}</p>` : ''}
     ${ca.consulting_share ? `<span class="k">Consultoría · contexto, no objetivo</span><p>${esc(ca.consulting_share)}</p>` : ''}
     ${ca.exit_consulting ? `<span class="k">Salir de consultoría</span><p>${esc(ca.exit_consulting)}</p>` : ''}
+    ${xs.best_bet ? `<div class="exit-plan"><span class="k">Tu apuesta principal</span><p>${esc(xs.best_bet)}</p>
+      ${xs.target_roles?.length ? `<span class="k">Roles que sí deberías perseguir</span><ul>${xs.target_roles.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${xs.focus?.length ? `<span class="k">En qué enfocar tu tiempo</span><ul>${xs.focus.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${xs.first_90_days?.length ? `<span class="k">Primeros 90 días</span><ol>${xs.first_90_days.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
+      ${xs.proof_project ? `<span class="k">La prueba que debes salir a construir</span><p>${esc(xs.proof_project)}</p>` : ''}
+      ${xs.avoid ? `<span class="k">Cómo recaerías en consultoría</span><p>${esc(xs.avoid)}</p>` : ''}</div>` : ''}
     ${ca.salary ? `<span class="k">Salario</span><p>${esc(ca.salary)}</p>` : ''}
     ${ca.intl_recruiting ? `<span class="k">Recruiting para internacionales</span><p>${esc(ca.intl_recruiting)}</p>` : ''}
     ${ca.report_url ? `<p style="margin-top:1rem"><a class="btn ghost sm" href="${esc(ca.report_url)}" target="_blank" rel="noopener">Employment report <span class="arr">↗</span></a></p>` : ''}`));

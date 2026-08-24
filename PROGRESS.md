@@ -676,6 +676,11 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   eventos. No se generaron imágenes ni se atribuyó una actividad de otra escuela.
   *Prueba:* `python tools/validate.py` → **OK**; espejo de Vercel regenerado; `python tools/uicheck.py` →
   **TODO EN VERDE**, 25 rutas, 0 errores, 0 imágenes rotas visibles sin internet. **Hecho 2026-08-23.**
+- [x] **L5.** Convertir `careers.exit_consulting` de diagnóstico numérico a playbook de ejecución. Las 15
+  escuelas tienen ahora `exit_strategy`: apuesta principal, 3 roles objetivo, 3 focos dentro del programa,
+  plan de primeros 90 días, proyecto/internship que construye evidencia operativa y recaída específica a
+  evitar. La UI lo muestra como bloque propio y el espejo estático fue regenerado.
+  *Prueba:* 15/15 con todos los campos y tres elementos por lista; `validate.py` → **OK**. **Hecho 2026-08-23.**
 
 ## Bitácora
 
@@ -685,6 +690,8 @@ _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
   fuentes/licencias/ajustes en `exports/image-sources-2026-08-23.json`; validate y uicheck en verde.
 - 2026-08-23 — L2-L3: familia completada 15/15 y careers reorientado a rutas reales para salir de
   consultoría; nueva sección visible por escuela; validate en verde.
+- 2026-08-23 — L5: cada escuela tiene un playbook accionable para salir de consultoría, centrado en
+  ownership operativo, primeros 90 días e internship/proyecto de prueba; espejo Vercel regenerado.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
