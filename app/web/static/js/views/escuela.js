@@ -8,6 +8,21 @@ const CHAPTERS = [
   ['entorno', 'La ciudad'], ['estudiantes', 'Quiénes son'], ['clubs', 'Clubs'], ['carreras', 'Después'],
   ['tu', 'Tú ahí'], ['explora', 'Explora'], ['galeria', 'Galería'],
 ];
+const COUNTRY_NAMES = { US: 'Estados Unidos', UK: 'Reino Unido', FR: 'Francia', ES: 'España', CH: 'Suiza' };
+const COUNTRY_NOTES = {
+  US: '7 escuelas · Costa Este, Midwest y California', UK: '3 escuelas · Londres, Oxford y Cambridge',
+  FR: '2 escuelas · área de París y Fontainebleau', ES: '2 escuelas · Madrid y Barcelona', CH: '1 escuela · Lausana'
+};
+const SCHOOL_GEO = {
+  wharton: [39.9522, -75.1932, 'Costa Este · Philadelphia'], hbs: [42.3656, -71.1224, 'Nueva Inglaterra · Boston'],
+  booth: [41.7897, -87.5997, 'Midwest · Chicago'], kellogg: [42.0565, -87.6753, 'Midwest · área de Chicago'],
+  'mit-sloan': [42.3601, -71.0942, 'Nueva Inglaterra · Boston/Cambridge'], columbia: [40.8075, -73.9626, 'Costa Este · Nueva York'],
+  'stanford-gsb': [37.4289, -122.1697, 'Costa Oeste · California'], lbs: [51.5261, -0.1607, 'Londres · Regent’s Park'],
+  'oxford-said': [51.7534, -1.2700, 'Oxford · 90 km de Londres'], 'cambridge-judge': [52.2009, 0.1218, 'Cambridge · 80 km de Londres'],
+  iese: [41.4125, 2.1310, 'Barcelona · Mediterráneo'], ie: [40.4380, -3.6870, 'Madrid · centro de España'],
+  insead: [48.4050, 2.6850, 'Fontainebleau · 60 km de París'], 'hec-paris': [48.7580, 2.1690, 'Jouy-en-Josas · área de París'],
+  imd: [46.5197, 6.6336, 'Lausana · lago Lemán']
+};
 const KIND_ES = { consulting: 'consultoría', tech: 'tech · IA', latam: 'LatAm', infra: 'infraestructura', entrepreneurship: 'emprendimiento', sports: 'deporte', other: 'otros',
   official: 'oficial', admissions: 'admisiones', blog: 'blog', video: 'vídeo', social: 'redes', podcast: 'podcast', student: 'estudiantes', report: 'reporte', tour: 'tour', press: 'prensa', club: 'club' };
 const CHEV_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>';
@@ -50,6 +65,7 @@ export async function render(root, params, ctx) {
       ${facts(s, t, site)}
     </div>
   </div>`));
+  wrap.appendChild(el(locationMap(s)));
   const f = site.fame || {};
   wrap.appendChild(chapter('fama', '01', 'La fama: qué es y qué no es', `
     <p>${esc(f.is || '')}</p>
@@ -378,6 +394,35 @@ function galleryPick(site, from, to) {
   return `<div class="fig" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">${g.map(x => img(x, 'sm', 'aspect-ratio:4/3;width:100%')).join('')}</div>`;
 }
 
+function locationMap(s) {
+  const g = SCHOOL_GEO[s.id];
+  if (!g) return '';
+  const [lat, lon, region] = g;
+  const isUs = s.country === 'US';
+  const box = isUs ? { minLon: -125, maxLon: -66, minLat: 24, maxLat: 50 } : { minLon: -12, maxLon: 18, minLat: 40, maxLat: 56 };
+  const x = 30 + ((lon - box.minLon) / (box.maxLon - box.minLon)) * 560;
+  const y = 28 + ((box.maxLat - lat) / (box.maxLat - box.minLat)) * 264;
+  const shapes = isUs ? `
+    <path class="land" d="M38 55 145 36 207 61 292 54 381 70 466 54 552 82 520 116 536 151 505 186 522 260 474 241 447 190 381 194 327 217 252 218 190 192 145 208 104 172 64 157 36 112Z"/>
+    <text x="82" y="136">OESTE</text><text x="270" y="145">MIDWEST</text><text x="454" y="137">ESTE</text>` : `
+    <path class="land" d="M248 52 282 38 312 54 306 91 283 111 258 93Z"/>
+    <path class="land" d="M267 129 322 104 384 119 412 156 391 202 350 223 301 210 273 173Z"/>
+    <path class="land" d="M178 208 235 190 301 211 285 263 221 279 176 250Z"/>
+    <path class="land" d="M394 200 424 197 449 226 441 272 468 293 446 300 416 264Z"/>
+    <path class="land" d="M405 170 432 161 447 177 428 191 405 188Z"/>
+    <text x="251" y="77">UK</text><text x="310" y="170">FRANCIA</text><text x="205" y="239">ESPAÑA</text><text x="400" y="183">CH</text>`;
+  const mapUrl = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=8/${lat}/${lon}`;
+  return `<section class="geo-card reveal" aria-label="Ubicación de ${esc(s.short_name || s.name)}">
+    <div class="geo-copy"><span class="eyebrow">Dónde está</span><h2>${esc(s.city)}</h2>
+      <p>${esc(COUNTRY_NAMES[s.country] || s.country)} · ${esc(region)}</p>
+      <a href="${mapUrl}" target="_blank" rel="noopener">Abrir mapa detallado ↗</a></div>
+    <div class="geo-map"><svg viewBox="0 0 620 320" role="img" aria-label="Mapa de ${esc(region)}">
+      <g class="geo-grid"><path d="M30 94H590M30 160H590M30 226H590M170 28V292M310 28V292M450 28V292"/></g>${shapes}
+      <g class="pin" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle class="pulse" r="17"/><circle r="6"/><path d="M0 8v18"/></g>
+    </svg><span>${isUs ? 'Estados Unidos continentales' : 'Europa occidental'}</span></div>
+  </section>`;
+}
+
 function ytId(url) {
   try { const u = new URL(url); if (u.hostname.includes('youtu.be')) return u.pathname.slice(1); if (u.searchParams.get('v')) return u.searchParams.get('v'); const m = u.pathname.match(/\/(embed|shorts|live)\/([\w-]+)/); return m ? m[2] : null; } catch (e) { return null; }
 }
@@ -394,14 +439,20 @@ async function renderIndex(root, ctx) {
   root.innerHTML = '';
   root.appendChild(el(`<div class="view-head"><div><span class="eyebrow">${d.schools.length} escuelas</span><h1 style="margin-top:.5rem">Las escuelas, por dentro</h1></div>
     <span class="spacer"></span><span class="sub">una página larga por escuela: fama, programa, IA, vida, gente, clubs, carreras, tú ahí</span></div>`));
-  const grid = el('<div class="covers"></div>');
-  for (const s of d.schools) {
-    grid.appendChild(el(`<a class="cover reveal" href="#escuela/${esc(s.id)}">
-      ${img(s.hero_image || { placeholder: `${s.short_name} — portada pendiente`, query: '' })}
-      <h3>${esc(s.short_name || s.name)}</h3>
-      <p>${esc(s.tagline || s.fame || (s.has_site ? '' : 'Micrositio pendiente de investigación.'))}</p>
-      <div class="meta">${esc(s.city || '')} · ${s.duration_months} m${s.target ? ' · ' + esc(fmtDate(s.target.deadline, { year: false })) : ''}${s.has_site ? ` · ${s.links} enlaces · ${s.videos} vídeos · ${s.clubs} clubs` : ''}${s.app ? ' · ' + esc(s.app.status) : ''}</div>
-    </a>`));
+  const order = ['US', 'UK', 'FR', 'ES', 'CH'];
+  for (const country of order) {
+    const schools = d.schools.filter(s => s.country === country);
+    if (!schools.length) continue;
+    const section = el(`<section class="country-group"><div class="country-head"><div><span class="eyebrow">${schools.length} ${schools.length === 1 ? 'escuela' : 'escuelas'}</span><h2>${esc(COUNTRY_NAMES[country] || country)}</h2></div><p>${esc(COUNTRY_NOTES[country] || '')}</p></div><div class="covers"></div></section>`);
+    const grid = section.querySelector('.covers');
+    for (const s of schools) {
+      grid.appendChild(el(`<a class="cover reveal" href="#escuela/${esc(s.id)}">
+        ${img(s.hero_image || { placeholder: `${s.short_name} — portada pendiente`, query: '' })}
+        <h3>${esc(s.short_name || s.name)}</h3>
+        <p>${esc(s.tagline || s.fame || (s.has_site ? '' : 'Micrositio pendiente de investigación.'))}</p>
+        <div class="meta">${esc(s.city || '')} · ${s.duration_months} m${s.target ? ' · ' + esc(fmtDate(s.target.deadline, { year: false })) : ''}${s.has_site ? ` · ${s.links} enlaces · ${s.videos} vídeos · ${s.clubs} clubs` : ''}${s.app ? ' · ' + esc(s.app.status) : ''}</div>
+      </a>`));
+    }
+    root.appendChild(section);
   }
-  root.appendChild(grid);
 }

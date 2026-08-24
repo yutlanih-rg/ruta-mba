@@ -690,6 +690,11 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   vida, ciudad, estudiantes, clubs, después…). Estaba después de la portada alta y parecía ausente;
   ahora precede al hero y permanece sticky durante toda la ficha, en local y Vercel.
   *Prueba:* `validate.py` → **OK**; `uicheck.py` completa las 25 rutas sin fallo. **Hecho 2026-08-23.**
+- [x] **L8.** Orientación geográfica para compartir con la familia. El índice agrupa las 15 escuelas por
+  país (US 7, UK 3, Francia 2, España 2, Suiza 1); cada ficha abre con mapa vectorial regional, marcador,
+  ciudad, contexto geográfico y enlace opcional a OpenStreetMap. Sin API, tracking ni dependencia online.
+  *Prueba:* cinco grupos con conteos correctos; `validate.py` → **OK**; `uicheck.py` completa 25 rutas.
+  **Hecho 2026-08-23.**
 
 ## Bitácora
 
@@ -705,6 +710,8 @@ _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
   CSS, vistas, imágenes y favicon sincronizados y verificables por hash.
 - 2026-08-23 — L7: la navegación de capítulos aparece antes del hero y queda sticky; ya no está escondida
   debajo de la portada al abrir una escuela.
+- 2026-08-23 — L8: índice agrupado por cinco países y 15 mapas regionales minimalistas añadidos a local y
+  espejo público, con enlace a detalle en OpenStreetMap.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
