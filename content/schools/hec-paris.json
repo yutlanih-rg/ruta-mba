@@ -177,7 +177,16 @@
         "what": "Nuevo desde 2025: líderes globales en el campus al inicio del programa."
       }
     ],
-    "partners": "[doc] Hay apartamentos en el campus para parejas y familias y la escuela promueve 'experimentar la cultura francesa con tu pareja y familia'. [pendiente] Club de parejas/MBA Partners con URL; restricciones de visa para pareja no casada."
+    "partners": "[doc] Hay apartamentos en el campus para parejas y familias y la escuela promueve 'experimentar la cultura francesa con tu pareja y familia'. [pendiente] Club de parejas/MBA Partners con URL; restricciones de visa para pareja no casada.",
+    "family": {
+      "housing": "La mejor vivienda familiar de las tres, y está en campus. HEC tiene más de 1,750 unidades amuebladas repartidas en 18 residencias en Jouy-en-Josas; los estudios individuales van de €560–639 con cocina compartida y €624–780 con cocina propia, tarifas publicadas para 2024-25. Para MBA con familia hay departamentos de €780 a €1,160 al mes, en número muy limitado, y son de dos tipos: uno pensado para pareja y otro para pareja con hijos, este último con salita, otra recámara pequeña y cocina. La renta incluye electricidad, agua, calefacción, wifi, áreas comunes y estacionamiento. Se solicita en la Housing Campaign oficial — fines de junio para la entrada de septiembre, fines de noviembre para la de enero — marcando 'Family Apartment' o 'Single Room'.",
+      "childcare": "HEC no opera guardería propia; se depende del sistema francés en Jouy-en-Josas y alrededores. La edad no es problema a los 19 meses, porque las crèches admiten desde los primeros meses hasta los tres años, pero la maternelle gratuita empieza a los tres y el MBA dura 16 meses, así que toda la estancia cae en tramo de pago. Crèche pública con baremo CAF: aproximadamente €200–350 al mes con cociente familiar bajo €1,500, €400–650 entre €1,500 y €3,000, y hasta unos €800 por encima; lista de espera larga y prioridad a residentes del municipio, lo que obliga a inscribirse apenas se tenga domicilio. Alternativas: micro-crèche privada cerca de €1,900 mensuales antes de ayudas, con CMG de hasta €992.13 desde el 1-abr-2026; o assistante maternelle a €4.91 por hora, €793–1,040 brutos al mes.",
+      "partner_work": "Idéntico bloqueo que en INSEAD y hay que decirlo sin rodeos: puede acompañarlo, no puede trabajar. La esposa no inscrita en un programa francés obtiene estancia larga 'visiteur', y el artículo L426-20 establece que esa tarjeta no autoriza ninguna actividad profesional, que el titular se compromete a no ejercerla, y que debe acreditar recursos de al menos el SMIC neto anual y seguro de salud. El regroupement familial daría la tarjeta 'vie privée et familiale' con derecho pleno a trabajar, pero exige 18 meses de residencia legal previa y luego cerca de un año de trámite: el MBA dura 16 meses, así que ni siquiera se alcanza a presentar. Matiz frente a Fontainebleau: París está a 17 km por RER, lo que hace algo más plausible que ella encuentre empleador dispuesto a patrocinarle permiso propio. Plausible, no fácil.",
+      "health": "Para él: la afiliación a la seguridad social francesa como estudiante es obligatoria y totalmente gratuita, se tramita en etudiant-etranger.ameli.fr con el certificado de escolaridad, y cubre alrededor del 70% de las consultas médicas y entre 15% y 100% de los medicamentos. La mutuelle complementaria es opcional pero muy recomendada, entre €15 y €40 al mes en el mercado privado, porque la base no reembolsa todo. La Complémentaire Santé Solidaire es gratuita con recursos anuales bajo €10,421, es decir €868 al mes. Esposa e hija quedan fuera de ese esquema: el estatus visiteur exige seguro privado que cubra toda la estancia como condición del visado y no da acceso automático al régimen general, así que es una línea aparte del presupuesto por los 16 meses.",
+      "budget_delta": "HEC es la única de las tres que publica precios que permiten calcular el delta de vivienda directamente: el departamento familiar de €780–1,160 al mes contra el estudio individual de €560–780. La diferencia es de apenas unos €200 a €400 mensuales, del orden de €3,200 a €6,400 en los 16 meses — sorprendentemente baja, porque el campus subsidia el alojamiento frente al mercado de la región parisina. Lo que sí escala es todo lo demás: guardería de €200–800 al mes en crèche pública o cerca de €1,900 en privada, alimentación y seguro privado para dos personas más. A diferencia de INSEAD, que publica un incremento de 30% del presupuesto si se viene con pareja, HEC no publica una estimación de costo de vida total para estudiante con cónyuge e hijo.",
+      "community": "HEC empuja activamente a que las familias vivan en campus y lo respalda con instalaciones. Además de los dos tipos de departamento — uno para pareja y otro para pareja con hijos — hay una sala familiar amplia en el campus, con acceso restringido a estudiantes con pareja e hijos, equipada con cocina, juguetes y material para niños de todas las edades. El entorno ayuda: 340 acres con bosque, lago y castillo, a 45 minutos de París en RER, es un lugar razonable para una niña que apenas empieza a caminar. Lo que no encontré es una asociación de parejas con nombre propio y página pública equivalente a Partners & Families de INSEAD: HEC no la publica, así que la red parece organizarse de forma informal entre las familias de las residencias.",
+      "verdict": "Es la mejor de las tres para esta familia, aunque no sea perfecta. Es la única donde pueden venir legalmente y además vivir los tres juntos en campus, en un departamento diseñado para pareja con hijos, por €780–1,160 al mes y con una sala familiar a unos pasos. El pero es el mismo que en INSEAD y no se puede maquillar: la esposa no podrá trabajar durante el programa, y aquí son 16 meses, no diez. A cambio, París está a 45 minutos en RER y hay otras familias de MBA en las mismas residencias, que es exactamente la densidad que Fontainebleau no ofrece."
+    }
   },
   "students": {
     "profile": {
@@ -427,7 +436,7 @@
       "query": "HEC Paris chateau lake autumn"
     },
     {
-      "url": null,
+      "url": "https://hec-prod-drupalfiles.oos.cloudgouv-eu-west-1.outscale.com/s3fs-public/2025-06/Image%20-%202025-06-04T155123.938.jpg",
       "placeholder": "Aula de MBA en forma de anfiteatro durante un caso.",
       "query": "HEC Paris MBA classroom amphitheatre"
     },
@@ -488,6 +497,14 @@
     "https://www.hec.edu/en/school/news/hec-paris-rises-9th-worldwide-financial-times-mba-rankings-2025",
     "https://www.hec.edu/sites/default/files/documents/HEC-Paris_MBA_EMPLOYMENT-REPORT-2024-140x297_2Mo_compressed.pdf",
     "https://gmatclub.com/forum/hec-paris-housing-211245.html",
-    "https://www.hec.edu/en/masters-programs/student-life/accomodation"
+    "https://www.hec.edu/en/masters-programs/student-life/accomodation",
+    "https://admittedmba.hec.edu/housing/",
+    "https://www.hec.edu/en/accommodation",
+    "https://www.studapart.com/en/schools-universities-partners/housing-hec-paris",
+    "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771896/",
+    "https://www.immigration.interieur.gouv.fr/Immigration/Les-visas/Les-visas-de-long-sejour",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+    "https://www.campusfrance.org/en/healthcare-student-social-security",
+    "https://trouver-creche.fr/guide/tarif-creche/"
   ]
 }
