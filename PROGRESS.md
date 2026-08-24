@@ -701,6 +701,8 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   Fuentes y licencias quedan en `app/web/static/img/maps/SOURCES.md` y dentro de la tarjeta.
   *Prueba:* ambos PNG en app y espejo Vercel; `validate.py` → **OK**; `uicheck.py` sin fallo.
   **Hecho 2026-08-23.**
+- [x] **L10.** Simplificar los 15 marcadores cartográficos: eliminado el palito vertical que podía leerse
+  como dirección o costa; quedan halo, círculo exterior y punto central. **Hecho 2026-08-23.**
 
 ## Bitácora
 
@@ -720,6 +722,7 @@ _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
   espejo público, con enlace a detalle en OpenStreetMap.
 - 2026-08-23 — L9: fuera las siluetas improvisadas; mapas reales con licencias verificadas, tratamiento
   visual por CSS y marcadores calibrados, disponibles offline y en Vercel.
+- 2026-08-23 — L10: retirado el tallo vertical de todos los marcadores; ubicación expresada solo con círculos.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
