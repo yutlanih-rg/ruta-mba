@@ -44,8 +44,10 @@ export async function render(root, params, ctx) {
         ${h.subtitle ? `<p class="small muted" style="margin-top:.6rem;max-width:52ch">${esc(h.subtitle)}</p>` : ''}</div>
       ${facts(s, t, site)}
     </div>
-    <nav class="site-nav">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</nav>
   </div>`));
+  // Fuera del hero: sticky solo se pega mientras su contenedor sigue en pantalla, y dentro
+  // del hero la barra moría al primer scroll. Como hija directa del artículo acompaña toda la página.
+  wrap.appendChild(el(`<nav class="site-nav">${CHAPTERS.map(([id, l]) => `<a href="#escuela/${esc(s.id)}/${id}" data-jump="${id}">${l}</a>`).join('')}</nav>`));
 
   const f = site.fame || {};
   wrap.appendChild(chapter('fama', '01', 'La fama: qué es y qué no es', `
@@ -146,12 +148,42 @@ export async function render(root, params, ctx) {
   wrap.appendChild(el(`<div class="site-end">Verificado el ${esc(site.checked_on || '')}. Fuentes: ${(site.sources || []).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//, '').slice(0, 48))}</a>`).join(' · ')}<br><br>
     <a class="btn ghost sm" href="#escuela">Todas las escuelas <span class="arr">→</span></a> <a class="btn ghost sm" href="#escuelas/${esc(s.id)}">Ficha comparativa <span class="arr">→</span></a></div>`));
 
-  // saltos de capítulo
-  wrap.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', (e) => { e.preventDefault(); const tgt = wrap.querySelector('#ch-' + a.dataset.jump); if (tgt) tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  // saltos de capítulo; los que esta escuela no tiene (p.ej. sin "entorno") se quitan de la barra
+  const nav = wrap.querySelector('.site-nav');
+  nav.querySelectorAll('[data-jump]').forEach(a => { if (!wrap.querySelector('#ch-' + a.dataset.jump)) a.remove(); });
+  const jumps = Array.from(nav.querySelectorAll('[data-jump]')).map(a => [a, wrap.querySelector('#ch-' + a.dataset.jump)]);
+  jumps.forEach(([a, tgt]) => a.addEventListener('click', (e) => { e.preventDefault(); tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   if (params[1]) { setTimeout(() => { const tgt = wrap.querySelector('#ch-' + params[1]); if (tgt) tgt.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300); }
+  chapterSpy(wrap, nav, jumps);
 
   initCarousel(wrap);
   fallbackImgs(wrap);   // al final: antes wrap todavia estaba vacio y no habia imagenes que vigilar
+}
+
+// Marca en la barra pegajosa el capítulo que se está leyendo y, si la barra desborda en
+// horizontal, lo trae a la vista. Mismo debounce de 120 ms que el carrusel: se marca al
+// asentarse el scroll, sin parpadear a media lectura. El listener vive en window y se quita
+// solo cuando el artículo ya no está montado (el router reemplaza la vista sin avisar).
+function chapterSpy(wrap, nav, jumps) {
+  if (!jumps.length) return;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let last = null, timer;
+  const marca = () => {
+    if (!wrap.isConnected) { window.removeEventListener('scroll', onScroll); return; }
+    let cur = null;
+    for (const [a, sec] of jumps) { if (sec.getBoundingClientRect().top <= 170) cur = a; else break; }
+    if (cur === last) return;
+    last = cur;
+    jumps.forEach(([a]) => a.classList.toggle('on', a === cur));
+    if (cur && nav.scrollWidth > nav.clientWidth) {
+      const L = cur.offsetLeft, R = L + cur.offsetWidth;
+      if (L < nav.scrollLeft || R > nav.scrollLeft + nav.clientWidth)
+        nav.scrollTo({ left: L - (nav.clientWidth - cur.offsetWidth) / 2, behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+  };
+  const onScroll = () => { clearTimeout(timer); timer = setTimeout(marca, 120); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  marca();
 }
 
 // ---------- carrusel de portada: hero.image + galería con url, scroll horizontal infinito

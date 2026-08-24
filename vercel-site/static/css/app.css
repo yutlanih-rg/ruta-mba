@@ -372,7 +372,10 @@ details[open] summary { margin-bottom: .75rem; }
 .note.warn { border-left-color: var(--warn); }
 .empty { color: var(--ink-3t); font-style: italic; font-family: var(--serif); }
 .pending { color: var(--ink-3t); }
-.pending::before { content: "[pendiente] "; font-family: var(--mono); font-size: .78em; }
+/* Un dato que no tenemos con fuente. Antes decia "[pendiente]" en cada celda y en cada frase; leerlo
+   166 veces cansaba. Ahora es un guion: distingue "no lo sabemos" de un cero, sin gritar. La cuenta
+   de lo que falta vive junta al pie de Calendario y en tools/frescura.py. */
+.pending::before { content: "4"; color: var(--ink-3t); }
 .toast { position: fixed; bottom: 1.5rem; left: 50%; transform: translate(-50%, 10px); background: var(--ink); color: var(--paper); padding: .6rem 1rem; border-radius: 999px; font-size: .86rem; box-shadow: var(--shadow-sm); z-index: 50; opacity: 0; transition: opacity .4s var(--ease), transform .4s var(--ease); pointer-events: none; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
@@ -422,9 +425,9 @@ details[open] summary { margin-bottom: .75rem; }
 .ph .desc { font-family: var(--serif); font-size: 1.02rem; line-height: 1.35; }
 .ph .qry { font-family: var(--mono); font-size: .72rem; color: var(--ink-3t); margin-top: .35rem; }
 .ph.sm { min-height: 120px; } .ph.sm .desc { font-size: .92rem; }
-.chap { margin-top: 5rem; display: grid; grid-template-columns: 7.5rem 1fr; gap: 2rem; }
+.chap { margin-top: 5rem; display: grid; grid-template-columns: 7.5rem 1fr; gap: 2rem; scroll-margin-top: 7.4rem; }
 @media (max-width: 860px) { .chap { grid-template-columns: 1fr; gap: .5rem; margin-top: 3rem; } }
-.chap .num { font-family: var(--serif); font-size: 2.6rem; color: var(--ink-3t); letter-spacing: -0.04em; line-height: .9; position: sticky; top: 5.2rem; align-self: start; }
+.chap .num { font-family: var(--serif); font-size: 2.6rem; color: var(--ink-3t); letter-spacing: -0.04em; line-height: .9; position: sticky; top: 7.6rem; align-self: start; }
 .chap h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -0.03em; line-height: 1.08; margin-bottom: 1.25rem; max-width: 24ch; }
 .chap .prose { font-size: 1.08rem; line-height: 1.72; max-width: 66ch; }
 .chap .prose p + p { margin-top: 1rem; }
@@ -472,9 +475,11 @@ details[open] summary { margin-bottom: .75rem; }
 .gallery .g .ph, .gallery .g img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--r-core); }
 .gallery .g:nth-child(1) .ph, .gallery .g:nth-child(6) .ph, .gallery .g:nth-child(1) img, .gallery .g:nth-child(6) img { aspect-ratio: 16/9; }
 @media (max-width: 860px) { .gallery .g, .gallery .g:nth-child(1), .gallery .g:nth-child(6) { grid-column: span 12; } }
-.site-nav { position: sticky; top: 4.6rem; z-index: 5; display: flex; gap: .25rem; flex-wrap: wrap; padding: .5rem 0; margin: 1rem 0 0; background: color-mix(in srgb, var(--paper) 85%, transparent); backdrop-filter: blur(8px); }
-.site-nav a { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3t); padding: .25rem .55rem; border-radius: 999px; }
+.site-nav { position: sticky; top: 4.6rem; z-index: 5; display: flex; gap: .25rem; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: .5rem 0; margin: -1.5rem 0 0; background: color-mix(in srgb, var(--paper) 85%, transparent); backdrop-filter: blur(8px); }
+.site-nav::-webkit-scrollbar { display: none; }
+.site-nav a { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3t); padding: .25rem .55rem; border-radius: 999px; white-space: nowrap; flex: none; transition: background .35s var(--ease), color .35s var(--ease); }
 .site-nav a:hover { color: var(--ink); background: var(--ink-5); text-decoration: none; }
+.site-nav a.on { color: var(--paper); background: var(--ink); }
 .verdict { border-left: 2px solid var(--accent); padding: .6rem 1rem; font-family: var(--serif); font-size: 1.12rem; line-height: 1.5; margin: 1rem 0 1.25rem; }
 .site-end { margin-top: 5rem; padding-top: 2rem; border-top: 1px solid var(--ink-4); font-size: .8rem; color: var(--ink-3t); }
 /* índice de micrositios */

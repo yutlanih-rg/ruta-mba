@@ -28,7 +28,7 @@ export async function render(root, params, ctx) {
   // ---------- costo por escuela
   root.appendChild(el(`<section class="bento"><div class="shell reveal b12"><div class="core">
     <span class="eyebrow">Costo total por escuela</span>
-    <p class="small muted" style="margin:.5rem 0 .75rem">Tuition + vida por el programa completo (por año × años cuando la escuela publica por año). Montos marcados <span class="pending"></span> no se inventan.</p>
+    <p class="small muted" style="margin:.5rem 0 .75rem">Tuition + vida por el programa completo (por año × años cuando la escuela publica por año). Los montos que no tenemos con fuente aparecen como <span class="pending"></span> y no se inventan.</p>
     <div class="table-wrap"><table class="cmp"><thead><tr><th>Escuela</th><th>Programa</th><th class="num">Tuition</th><th class="num">Vida</th><th class="num">Total</th><th class="num">Total MXN</th><th>Estado</th></tr></thead><tbody>
       ${d.costs.sort((a, b) => (b.total_mxn || 0) - (a.total_mxn || 0)).map(x => `<tr class="${x.captured ? '' : 'dim'}">
         <td><span class="school">${esc(x.school)}<small>${x.region === 'us' ? 'EE.UU.' : 'Europa'}</small></span></td>

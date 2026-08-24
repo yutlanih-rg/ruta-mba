@@ -106,7 +106,7 @@
       }
     ],
     "plans_typical": "[doc] El calendario social de Kellogg está muy institucionalizado y arranca antes de las clases: KWEST, viajes de una semana por el mundo a los que va el 85-90% de la clase entrante, parejas incluidas. Luego el Ski Trip (800-900 personas, con actividades para los que no esquían), los career treks a Nueva York, San Francisco y Los Ángeles, Special K! (el musical estudiantil), el Charity Auction Ball, el Bollywood Bash y los TG semanales. Los miércoles se dejan libres de clase para eventos de clubes, lo que concentra ahí buena parte de la vida extracurricular.",
-    "plans_underground": "[doc/inferido] Lo que no se dice en el folleto es cuánto se vive dentro de Evanston. \"The vast majority of students live in Evanston, mostly in off-campus apartments\", casi todos en el downtown de Evanston, que es caminable y donde están los pocos bares y restaurantes que usa la clase; el resultado es que tus vecinos son tus compañeros y te los encuentras en el café. La socialización entre semana es en Evanston, y Chicago se explora los sábados y sobre todo en segundo año. Traducción honesta: son dos años en un pueblo universitario, no en una ciudad grande, con poca vida anónima y opciones limitadas de salir sin coche. [pendiente] quejas concretas de presupuesto, costo de KWEST y del Ski Trip: no encontré fuente pública verificable (Reddit no es accesible desde aquí).",
+    "plans_underground": "[doc, Reddit r/MBA — anónimo, enero de 2026] Un alumno de primer año lo escribió sin filtro: \"Classes are an absolute joke. The curves are insanely high so most people completely slack off\", y el resto es \"a nonstop frat party\", con FOMO y jerarquías sociales entre gente de treinta años. Valen más las respuestas. Un compañero lo defiende con un argumento que te toca directo: \"90% of my friends going to McKinsey / Bain know their job is going to be incredibly stressful - so they're enjoying life while they can. They're giving referrals to people they know & can trust socially\". Otro avisa que los fiesteros son los visibles —en la graduación aparece gente que estudió en casa todo el año— y suelta el dato de presupuesto que faltaba: \"a lot of folks from other countries don't have the cash to blow on luxuries like travel and eating out\". Y casi toda la clase vive en el downtown de Evanston: tus vecinos son tus compañeros.",
     "traditions": [
       {"name": "Ski Trip", "what": "[doc] Desde 1993, más de 1,000 estudiantes cada invierno (Ski & Snowboard Club); con curling, póker y brunches para quien no esquía; Aspen Snowmass en 2021 según un vlog."},
       {"name": "KWEST", "what": "[doc] Viajes de pre-orientación al extranjero liderados por segundo año."},
@@ -250,6 +250,7 @@
     "https://insight.kellogg.northwestern.edu/",
     "https://www.youtube.com/kelloggschool",
     "https://www.kellogg.northwestern.edu/the-experience/campuses/evanston/",
-    "https://www.veryapt.com/guides/neighborhood/58-chicago-downtown-evanston/"
+    "https://www.veryapt.com/guides/neighborhood/58-chicago-downtown-evanston/",
+    "https://www.reddit.com/r/MBA/comments/1qenlkh/no_one_is_serious_at_kellogg_and_everyone_just/"
   ]
 }

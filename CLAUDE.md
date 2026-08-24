@@ -16,7 +16,10 @@ para no romper ninguno de los dos. Ante duda, gana `PLAN.md`.
 
 - No es una lista de pendientes con casillas. Es un motor que calcula fechas límite y deuda de horas.
 - No es un dashboard motivacional. Tiene que poder mostrar cero sin suavizarlo.
-- No inventa datos. Si una cifra o una fecha no existe, se muestra vacía y marcada `[pendiente]`.
+- No inventa datos. Si una cifra o una fecha no existe, se muestra vacía y se puede saber que falta.
+  En el JSON de `content/` eso se escribe `[pendiente]`; en pantalla **no** se imprime la etiqueta
+  (leerla 166 veces cansa): un valor sin fuente sale como guion largo, y la cuenta de todo lo que falta
+  se lee junta al pie de Calendario y con `tools/frescura.py`.
 - No es otra app de GMAT ni de TOEFL. Lee la evidencia de las que ya existen.
 
 ---
@@ -31,8 +34,9 @@ Copiados literalmente de `PLAN.md`. No se negocian en ninguna fase.
   los blobs sincronizados de las otras apps.
 - **El primer elemento de la portada no es un checklist**, es el contador de evidencia de la semana
   (`X / 13 h`) y los días desde el último intento de GMAT registrado.
-- **Sin números inventados.** Si un dato no existe, se muestra vacío y marcado como pendiente —
-  misma disciplina de `[pendiente]` del segundo cerebro.
+- **Sin números inventados.** Si un dato no existe, se muestra vacío y la app puede decir que falta —
+  misma disciplina de `[pendiente]` del segundo cerebro, pero la etiqueta vive en el archivo, no en
+  la pantalla: lo que falta se cuenta en un solo lugar en vez de repetirse en cada párrafo.
 
 **Por qué existen.** El usuario construyó dos apps de GMAT y una de TOEFL y tiene 0 intentos
 registrados en ambas bases de GMAT. Él mismo lo anticipó por escrito. Esta app es, por diseño, otro

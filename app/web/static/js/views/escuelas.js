@@ -79,7 +79,7 @@ export async function render(root, params, ctx) {
     const s = await api.get('/api/schools/' + params[0]).catch(() => null);
     if (s) { detail.appendChild(schoolDetail(s)); }
   }
-  root.appendChild(el(`<p class="xs faint" style="margin-top:.75rem">Tuition y vida por año académico (EE.UU.) o por programa completo (Europa), en la moneda de la escuela; ver nota en cada celda. Montos marcados <span class="pending"></span> no se inventan.</p>`));
+  root.appendChild(el(`<p class="xs faint" style="margin-top:.75rem">Tuition y vida por año académico (EE.UU.) o por programa completo (Europa), en la moneda de la escuela; ver nota en cada celda. Los montos que no tenemos con fuente aparecen como <span class="pending"></span> y no se inventan.</p>`));
 }
 
 function rowHtml(s, maxDur) {
