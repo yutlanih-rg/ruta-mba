@@ -23,6 +23,12 @@ const SCHOOL_GEO = {
   insead: [48.4050, 2.6850, 'Fontainebleau · 60 km de París'], 'hec-paris': [48.7580, 2.1690, 'Jouy-en-Josas · área de París'],
   imd: [46.5197, 6.6336, 'Lausana · lago Lemán']
 };
+const MAP_POS = {
+  wharton: [88.0, 42.8], hbs: [91.5, 28.0], booth: [65.8, 39.0], kellogg: [65.8, 38.2],
+  'mit-sloan': [91.2, 28.5], columbia: [89.8, 38.7], 'stanford-gsb': [9.0, 52.0],
+  lbs: [22.3, 53.9], 'oxford-said': [21.1, 51.6], 'cambridge-judge': [23.0, 50.7],
+  iese: [22.3, 74.9], ie: [12.9, 75.3], insead: [27.3, 61.2], 'hec-paris': [26.4, 59.8], imd: [34.8, 63.9]
+};
 const KIND_ES = { consulting: 'consultoría', tech: 'tech · IA', latam: 'LatAm', infra: 'infraestructura', entrepreneurship: 'emprendimiento', sports: 'deporte', other: 'otros',
   official: 'oficial', admissions: 'admisiones', blog: 'blog', video: 'vídeo', social: 'redes', podcast: 'podcast', student: 'estudiantes', report: 'reporte', tour: 'tour', press: 'prensa', club: 'club' };
 const CHEV_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>';
@@ -399,27 +405,18 @@ function locationMap(s) {
   if (!g) return '';
   const [lat, lon, region] = g;
   const isUs = s.country === 'US';
-  const box = isUs ? { minLon: -125, maxLon: -66, minLat: 24, maxLat: 50 } : { minLon: -12, maxLon: 18, minLat: 40, maxLat: 56 };
-  const x = 30 + ((lon - box.minLon) / (box.maxLon - box.minLon)) * 560;
-  const y = 28 + ((box.maxLat - lat) / (box.maxLat - box.minLat)) * 264;
-  const shapes = isUs ? `
-    <path class="land" d="M38 55 145 36 207 61 292 54 381 70 466 54 552 82 520 116 536 151 505 186 522 260 474 241 447 190 381 194 327 217 252 218 190 192 145 208 104 172 64 157 36 112Z"/>
-    <text x="82" y="136">OESTE</text><text x="270" y="145">MIDWEST</text><text x="454" y="137">ESTE</text>` : `
-    <path class="land" d="M248 52 282 38 312 54 306 91 283 111 258 93Z"/>
-    <path class="land" d="M267 129 322 104 384 119 412 156 391 202 350 223 301 210 273 173Z"/>
-    <path class="land" d="M178 208 235 190 301 211 285 263 221 279 176 250Z"/>
-    <path class="land" d="M394 200 424 197 449 226 441 272 468 293 446 300 416 264Z"/>
-    <path class="land" d="M405 170 432 161 447 177 428 191 405 188Z"/>
-    <text x="251" y="77">UK</text><text x="310" y="170">FRANCIA</text><text x="205" y="239">ESPAÑA</text><text x="400" y="183">CH</text>`;
+  const [px, py] = MAP_POS[s.id];
   const mapUrl = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=8/${lat}/${lon}`;
+  const mapFile = isUs ? '/static/img/maps/us-contiguous.png' : '/static/img/maps/europe.png';
+  const credit = isUs ? 'National Atlas · dominio público' : 'Traselu · CC BY-SA 4.0';
   return `<section class="geo-card reveal" aria-label="Ubicación de ${esc(s.short_name || s.name)}">
     <div class="geo-copy"><span class="eyebrow">Dónde está</span><h2>${esc(s.city)}</h2>
       <p>${esc(COUNTRY_NAMES[s.country] || s.country)} · ${esc(region)}</p>
       <a href="${mapUrl}" target="_blank" rel="noopener">Abrir mapa detallado ↗</a></div>
-    <div class="geo-map"><svg viewBox="0 0 620 320" role="img" aria-label="Mapa de ${esc(region)}">
-      <g class="geo-grid"><path d="M30 94H590M30 160H590M30 226H590M170 28V292M310 28V292M450 28V292"/></g>${shapes}
-      <g class="pin" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle class="pulse" r="17"/><circle r="6"/><path d="M0 8v18"/></g>
-    </svg><span>${isUs ? 'Estados Unidos continentales' : 'Europa occidental'}</span></div>
+    <div class="geo-map"><div class="map-sheet ${isUs ? 'us' : 'eu'}">
+      <img src="${mapFile}" alt="Mapa de ${isUs ? 'Estados Unidos' : 'Europa'}" loading="lazy">
+      <span class="map-pin" style="left:${px}%;top:${py}%"><i></i></span>
+    </div><span class="map-caption">${esc(credit)}</span></div>
   </section>`;
 }
 
