@@ -406,7 +406,7 @@ function locationMap(s) {
   const [lat, lon, region] = g;
   const isUs = s.country === 'US';
   const [px, py] = MAP_POS[s.id];
-  const mapUrl = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=8/${lat}/${lon}`;
+  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lon}`;
   const mapFile = isUs ? '/static/img/maps/us-contiguous.png' : '/static/img/maps/europe.png';
   const credit = isUs ? 'National Atlas · dominio público' : 'Traselu · CC BY-SA 4.0';
   return `<section class="geo-card reveal" aria-label="Ubicación de ${esc(s.short_name || s.name)}">

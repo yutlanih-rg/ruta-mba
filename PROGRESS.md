@@ -703,6 +703,8 @@ Motivo: la vida diaria y la facilidad de salir pesan tanto como el ranking, y el
   **Hecho 2026-08-23.**
 - [x] **L10.** Simplificar los 15 marcadores cartográficos: eliminado el palito vertical que podía leerse
   como dirección o costa; quedan halo, círculo exterior y punto central. **Hecho 2026-08-23.**
+- [x] **L11.** Enlaces de mapa de las 15 escuelas cambiados de OpenStreetMap a Google Maps mediante
+  coordenadas exactas (`maps/search/?api=1&query=lat,lon`), para abrir en Maps/web. **Hecho 2026-08-23.**
 
 ## Bitácora
 
@@ -723,6 +725,7 @@ _Una línea por iteración: fecha, ítem, qué quedó, qué se rompió._
 - 2026-08-23 — L9: fuera las siluetas improvisadas; mapas reales con licencias verificadas, tratamiento
   visual por CSS y marcadores calibrados, disponibles offline y en Vercel.
 - 2026-08-23 — L10: retirado el tallo vertical de todos los marcadores; ubicación expresada solo con círculos.
+- 2026-08-23 — L11: “Abrir mapa detallado” abre ahora Google Maps en las 15 fichas.
 - 2026-08-23 — K8: `tools/uicheck.py` (revisión de UI repetible, sin dependencias) + `tools/frescura.py`
   documentados en el contrato. La primera corrida sale en verde.
 - 2026-08-23 — K7: "funciona sin internet" medido y arreglado: 54 URLs de imagen fijadas a localhost pasan
