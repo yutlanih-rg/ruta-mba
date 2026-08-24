@@ -111,7 +111,16 @@
       { "name": "Chazen Global Study Tours", "what": "Viajes internacionales organizados por estudiantes para mostrar su país." },
       { "name": "Pink parties (Cluster Q)", "what": "Fiestas del club LGBTQ+." }
     ],
-    "partners": "[doc] Better Halves Club: club oficial para parejas, cónyuges e hijos, con sitio propio (cbsbetterhalvesclub.com), eventos y la posibilidad de que las parejas tomen clases. Un estudiante lo cita como una de sus tres sorpresas positivas. [inferido] Para la pareja de Yutlanih, NYC da opciones de trabajo/estudio más amplias que un campus rural, pero el visado de acompañante (F-2) no permite trabajar; revificar."
+    "partners": "[doc] Better Halves Club: club oficial para parejas, cónyuges e hijos, con sitio propio (cbsbetterhalvesclub.com), eventos y la posibilidad de que las parejas tomen clases. Un estudiante lo cita como una de sus tres sorpresas positivas. [inferido] Para la pareja de Yutlanih, NYC da opciones de trabajo/estudio más amplias que un campus rural, pero el visado de acompañante (F-2) no permite trabajar; revificar.",
+    "family": {
+      "housing": "Columbia Residential sí tiene departamentos familiares, pero son pocos. Los dos recámaras están reservados a estudiantes con hijos dependientes y tienen un rango de renta publicado de $2,283 a $4,588 al mes; la mayoría son sin amueblar [doc]. El cupo no está garantizado: Columbia Residential reparte cuotas por escuela y es la Business School, no Residential, quien decide a quién aprueba, con prioridad para quien llega de más lejos. Si no cae la asignación, manda el mercado: un dos recámaras en Morningside Heights promedia $7,332 al mes según ApartmentList en agosto de 2026, con rango reportado de $3,900 a $10,950. La diferencia entre tener la unidad universitaria y no tenerla puede ser $4,000 mensuales. Hay que confirmarla por escrito antes de aceptar la oferta.",
+      "childcare": "Tompkins Hall Nursery & Childcare es el centro propio de Columbia, admite desde los 3 meses y da prioridad de admisión a afiliados activos, incluidos estudiantes [doc]. La edad no bloquea; el precio sí, y aquí sí está publicado. Año escolar 2025-26, programa de menores de dos años, cinco días de 8:30 a 15:30: $36,168 anuales. Programa de mayores de dos años, cinco días de 8:30 a 15:30: $35,158; con horario extendido de lunes a jueves, $37,408. Hay cuota de higiene de $100 y $360 por día suelto. El horario corto, cierre a las 15:30 o 17:30, no cubre una jornada completa de MBA. El mercado alterno en Manhattan cobra entre $2,160 y $3,500 mensuales según edad y zona. Hay ayuda financiera, sin monto publicado.",
+      "partner_work": "La visa F-2 no permite trabajar en Estados Unidos de ninguna forma; solo voluntariado sin compensación [doc, USCIS Policy Manual vol. 2, parte F, cap. 9]. Sí permite estudio a tiempo parcial al adulto y K-12 de tiempo completo a los hijos. Columbia Business School no patrocina visas de pareja. Lo que sí ofrece el Better Halves Club es acceso concreto: sus miembros pueden auditar cursos de CBS, obtener credencial de estudiante y usar gimnasio y bibliotecas de la universidad, y el club orienta sobre cómo conseguir empleo dentro de Columbia University y sobre programas de idiomas [doc]. Cuidado con esa última parte: trabajar en Columbia sigue requiriendo estatus laboral válido, así que solo sirve si ella pasa a una F-1 propia o consigue visa de trabajo.",
+      "health": "Columbia publica el dato de forma explícita y es la línea más brutal de las tres. Para 2026-27, la cobertura anual de estudiante más cónyuge se calcula como ($5,823 + $1,788) + ($5,823 + $1,788) = $15,222: la prima del seguro y la cuota de Columbia Health son aditivas y el dependiente paga lo mismo que el estudiante [doc]. Además, el cónyuge o pareja inscrito paga $380 por semestre de Health and Related Services Fee. Sumando a la hija bajo la misma lógica, el seguro de la familia se acerca a $22,800 anuales [inferido]. Los dependientes no se inscriben ni se renuevan solos: hay formato anual y plazo de 60 días para altas nuevas.",
+      "budget_delta": "CBS publica colegiatura de $93,908 para 2026-27 y un costo de asistencia de primer año de $143,030, y advierte de forma expresa que ese presupuesto no contempla dependientes, por lo que los gastos reales pueden ser mucho mayores; remite a la Oficina de Ayuda Financiera caso por caso [doc]. No publica ningún incremento por cónyuge ni por hijo. Con las cifras que sí están publicadas —guardería de $35,000 a $36,000, seguro familiar cercano a $22,800 y la diferencia de renta si no cae la unidad de Columbia Residential— el delta familiar en Nueva York supera con facilidad $70,000 al año, sin contar transporte ni el costo de cubrir el horario que la guardería no cubre [inferido].",
+      "community": "El Better Halves Club es el grupo oficial de parejas, cónyuges e hijos de CBS, con una orientación específica para preparar a la pareja antes de que arranque el programa, cenas, salidas culturales y eventos infantiles. La escuela mantiene además una página de eventos familiares con actividades como Halloween Family Day y jornadas de parque. El beneficio concreto para la pareja es tangible: credencial de estudiante, auditoría de cursos y acceso a gimnasio y bibliotecas. Columbia no publica qué porcentaje de la clase llega con pareja o hijos, y no existe un club dedicado exclusivamente a familias con niños pequeños equivalente a Kellogg Kids o a POLO de Booth. La masa crítica de familias con bebés es, por tanto, desconocida.",
+      "verdict": "Advertencia clara: Nueva York con una niña de dos años y la pareja con ingreso cero es, con diferencia, la combinación más cara de las tres. La guardería universitaria está publicada entre $35,000 y $36,000 anuales y cierra a las 15:30 o 17:30; el seguro familiar ronda $22,800; y la renta salta de $2,283-$4,588 con unidad de Columbia Residential a unos $7,332 promedio de mercado si no la asignan, y la asignación no está garantizada. Con la colegiatura más alta de las tres encima, solo se sostiene con beca fuerte o con la vivienda familiar confirmada por escrito antes de aceptar."
+    }
   },
   "students": {
     "profile": {
@@ -201,11 +210,11 @@
   "gallery": [
     { "url": "/static/img/columbia/g1.jpg", "placeholder": "Kravis Hall visto desde The Square, cristal y escaleras visibles, tarde de otoño.", "query": "Henry R. Kravis Hall Columbia Business School exterior" },
     { "url": "/static/img/columbia/g2.jpg", "placeholder": "Aula en gradas de Geffen Hall con un cluster de ~70 en clase de core.", "query": "Columbia Business School Geffen Hall classroom" },
-    { "url": null, "placeholder": "Happy hour de jueves en el atrio, estudiantes con gafetes de cluster.", "query": "Columbia Business School Thursday happy hour students" },
+    { "url": "https://business.columbia.edu/sites/leading/files-efs/inline-images/Students_laughing_2ndtierfav-bySirinSamman-4671_bwzwgi.jpg", "placeholder": "Happy hour de jueves en el atrio, estudiantes con gafetes de cluster.", "query": "Columbia Business School Thursday happy hour students" },
     { "url": "https://business.columbia.edu/sites/default/files-efs/articles/images_upload/DSC03864.jpg", "placeholder": "Hackathon NYC Build With AI en campus, mesas con laptops y pantallas.", "query": "NYC Build With AI hackathon Columbia Business School" },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/IRT_Broadway_Line_near_125_St_vc.jpg", "placeholder": "Calle 125 y Broadway bajo el viaducto del metro, entrada a Manhattanville.", "query": "125th Street Broadway Manhattanville viaduct" },
-    { "url": null, "placeholder": "Skyline de Manhattan desde Riverside Park en invierno con nieve.", "query": "Riverside Park Manhattan winter snow skyline" },
-    { "url": null, "placeholder": "Conferencia de LABA con banderas latinoamericanas y panel.", "query": "Columbia Business School Latin American Business Conference LABA" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Snowy_Path_-_Flickr_-_colinpoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "placeholder": "Skyline de Manhattan desde Riverside Park en invierno con nieve.", "query": "Riverside Park Manhattan winter snow skyline" },
+    { "url": "https://latinamericanleadershipacademy.org/wp-content/uploads/2022/02/2022-Latin-American-Business-Conference-2048x1475.png", "placeholder": "Conferencia de LABA con banderas latinoamericanas y panel.", "query": "Columbia Business School Latin American Business Conference LABA" },
     { "url": "https://poetsandquants.com/wp-content/uploads/sites/5/2022/01/Follies-Live-Show-Fall-2021-Closer.jpeg", "placeholder": "Escenario de Follies, sketch con estudiantes disfrazados.", "query": "Columbia Business School Follies show" }
   ],
   "sources": [
@@ -241,6 +250,23 @@
     "https://www.gmac.com/resources/learners/how-to-apply/scholarships-financing/columbia-mba-cost",
     "https://www.cbsbetterhalvesclub.com/",
     "https://dsrny.com/press-release/columbia-business-school-opens-two-new-buildings-completing-the-first-phase-of-the-university-s-17-acre-manhattanville-campus",
-    "https://residential.columbia.edu/content/students/accommodations"
+    "https://residential.columbia.edu/content/students/accommodations",
+    "https://residential.columbia.edu/content/couple-and-family-housing-students",
+    "https://residential.columbia.edu/content/students/eligibility",
+    "https://residential.columbia.edu/content/application-process-student-housing",
+    "https://tompkinshall.columbia.edu/content/tuition-rates-0",
+    "https://tompkinshall.columbia.edu/sites/tompkinshall.columbia.edu/files/content/Tompkins%20Hall%20Nursery%20Tuition%20Rates%20SY%2025-26%20(Finalized)_0.pdf",
+    "https://tompkinshall.columbia.edu/content/admissions",
+    "https://tompkinshall.columbia.edu/content/program-children-under-2-years-age",
+    "https://worklife.columbia.edu/content/early-learning-centers",
+    "https://www.health.columbia.edu/content/insurance-families",
+    "https://www.health.columbia.edu/content/health-and-related-services-fee",
+    "https://www.health.columbia.edu/content/student-insurance-key-information",
+    "https://business.columbia.edu/financial-aid/policies/university-fees",
+    "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-9",
+    "https://www.cbsbetterhalvesclub.com/welcome-letter",
+    "https://www8.gsb.columbia.edu/programs/mba/student-life/events/family-friendly-events",
+    "https://www.apartmentlist.com/ny/new-york/neighborhoods/morningside-heights",
+    "https://daycarecalc.com/city-costs/midtown-manhattan-ny"
   ]
 }

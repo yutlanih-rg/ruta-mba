@@ -115,7 +115,16 @@
       {"name": "Charity Auction Ball", "what": "[doc] Gala benéfica con subasta de objetos donados por profesores y alumnos."},
       {"name": "Mi Gente Week y Bollywood Bash", "what": "[doc] Semana hispana (K-LATAM + HMA: salsa, trivia, boat party con skyline) y fiesta del India Business Club."}
     ],
-    "partners": "[doc] 'Nearly 40% of students bring spouses, partners, or children'. Joint Ventures es la red de parejas (pueden auditar clases y viajar en programas globales) y Kellogg Kids organiza música, excursiones y fiestas. [inferido] Para una pareja, Evanston es amable y caminable pero puede sentirse pueblo; conviene que la pareja tenga plan propio (trabajo remoto, estudio o Chicago)."
+    "partners": "[doc] 'Nearly 40% of students bring spouses, partners, or children'. Joint Ventures es la red de parejas (pueden auditar clases y viajar en programas globales) y Kellogg Kids organiza música, excursiones y fiestas. [inferido] Para una pareja, Evanston es amable y caminable pero puede sentirse pueblo; conviene que la pareja tenga plan propio (trabajo remoto, estudio o Chicago).",
+    "family": {
+      "housing": "Northwestern sí tiene vivienda de posgrado para familias y publica los precios. McManus Center, unidad Two BR Family: $26,491 por el año académico 2026-27 ($7,726 otoño, $6,623 invierno, $6,623 primavera, $5,519 verano). Engelhart Hall, departamento familiar de dos recámaras: $25,208 en 2026-27. Garrett Place, dos recámaras: $22,868. Son unos $1,900 a $2,200 al mes, amueblados y con servicios, wifi, cable y lavandería incluidos [doc]. El mercado privado de Evanston pide entre $2,095 y $2,470 por un dos recámaras, así que la vivienda universitaria compite bien y evita comprar muebles para dos años. La escuela advierte que no ofrece servicio de búsqueda de departamento y que no garantiza asignación. Casi toda la clase vive en Evanston, no en Chicago.",
+      "childcare": "Bright Horizons at Evanston (1629 Orrington Ave.) atiende de 6 semanas a 6 años, de lunes a viernes de 7:00 a 18:30, a pocas cuadras del campus [doc]; los 19 meses no son obstáculo. Bright Horizons no publica tarifas y remite al centro para cotizar. El dato duro y malo es otro: ningún apoyo económico de Northwestern aplica a un MBA. La beca de guardería de TGS ($5,000 por un hijo y hasta $12,000 por tres) es solo para doctorandos y MFA con financiamiento completo, y el Childcare Fee Assistance es para empleados con prestaciones [doc]. Referencia de mercado: el promedio de guardería de tiempo completo en Evanston se reporta en $2,251 al mes, y la franja de lactantes en el North Shore entre $1,700 y $2,300.",
+      "partner_work": "La visa F-2 no permite trabajar en Estados Unidos en ningún caso; solo voluntariado sin compensación [doc, USCIS Policy Manual vol. 2, parte F, cap. 9]. Sí permite estudio a tiempo parcial al adulto acompañante y escuela K-12 de tiempo completo a los hijos. La oficina internacional de Northwestern documenta el trámite de visas para cónyuges e hijos, pero documentar no es patrocinar: la escuela no consigue permiso de trabajo a la pareja [doc]. La salida real es que ella obtenga su propia F-1, con un posgrado o un programa de idiomas de tiempo completo, o una visa laboral independiente. Joint Ventures organiza desarrollo profesional y voluntariado, útil para no perder el hilo de carrera, no para generar ingreso.",
+      "health": "NU-SHIP cuesta $5,996 al año para el estudiante en 2026-27, con cobertura del 1 de septiembre de 2026 al 31 de agosto de 2027 [doc]. Se puede agregar cónyuge, pareja e hijos menores de 26 años, pero la inscripción de dependientes no es automática: hay que contactar a Aetna Student Health antes del cierre del periodo, cada año, y existe la opción de pagar en cuotas trimestrales [doc]. Northwestern no publica en su sitio la prima de dependientes para 2026-27 y remite a Aetna o a la oficina de seguro estudiantil. La prima del estudiante en 2025-26 fue $5,919; si el dependiente paga tarifa equivalente, cubrir a esposa e hija ronda $12,000 anuales adicionales [inferido].",
+      "budget_delta": "Kellogg publica colegiatura de $86,370 para 2026-27 y un costo de asistencia de primer año cercano a $126,852, de los cuales unos $26,442 son gastos de vida. Ese presupuesto está construido para una sola persona y la escuela no publica ningún incremento por cónyuge ni por hijo [doc]. La vía disponible es apelar ante la Oficina de Ayuda Financiera para ampliar el costo de asistencia por gastos de guardería documentados; el tope no está publicado. El delta neto real, ya descontando lo que el presupuesto individual cubre de vivienda, viene sobre todo de guardería (unos $25,000 al año) y del seguro de dos dependientes (unos $12,000): del orden de $37,000 anuales [inferido].",
+      "community": "Es el punto más fuerte de Kellogg. Joint Ventures, los JV, es el club oficial de parejas e hijos, con cerca de 820 miembros activos en Slack y 1,600 en Facebook, comidas, eventos culturales y sociales, voluntariado y apoyo de desarrollo profesional. Dentro de él, Kellogg Kids está dedicado exclusivamente a las familias y promedia tres actividades por semana: grupos de juego, fiestas de cumpleaños, clases de música, excursiones, fiestas de temporada y noches de mamás. Kellogg publica en su propia página Partners & Families que cerca del 40% de sus estudiantes están casados o llegan acompañados de su pareja [doc]. Es el único de los tres que pone ese número por escrito en fuente oficial.",
+      "verdict": "Para una familia de tres con una niña de dos años, Kellogg es la opción diseñada para el caso: vivienda familiar universitaria con tarifa publicada, unos $2,200 al mes con servicios y muebles incluidos; guardería a cuadras que acepta desde las 6 semanas; y dos clubes activos, Joint Ventures y Kellogg Kids, con cerca del 40% de la clase en la misma situación. La advertencia es concreta: ningún subsidio de guardería de Northwestern aplica a estudiantes de MBA, así que unos $25,000 anuales de cuidado infantil salen íntegros del bolsillo, y Evanston es un pueblo universitario tranquilo, no Chicago."
+    }
   },
   "students": {
     "profile": {
@@ -208,7 +217,7 @@
     {"url": "/static/img/kellogg/g2.jpg", "placeholder": "Atrio interior del Global Hub con escaleras abiertas y equipos trabajando en mesas.", "query": "Kellogg Global Hub atrium interior students"},
     {"url": "/static/img/kellogg/g3.jpg", "placeholder": "Aula en herradura del Global Hub durante una clase de core.", "query": "Kellogg School of Management classroom tiered"},
     {"url": "https://www.kellogg.northwestern.edu/-/media/images/web2022/the-experience/global-opportunities/kwest/kwest_img.png", "placeholder": "Grupo KWEST con banderas en un aeropuerto o playa antes de empezar el año.", "query": "Kellogg KWEST trip students group"},
-    {"url": null, "placeholder": "Ski Trip: cientos de estudiantes con chamarras Kellogg en la base de la montaña.", "query": "Kellogg MBA Ski Trip Aspen group photo"},
+    {"url": "https://www.kellogg.northwestern.edu/-/media/sync/blog/2024/01/18/kellogg-school-max-lehman-ski-trip-lake-tahoe.jpg?h=402&hash=A2CB67589CE83728B0300052D6882C75&iar=0&rev=a57b4e52652f4cdf8fc4b7948476cab2&sc_lang=en&w=714", "placeholder": "Ski Trip: cientos de estudiantes con chamarras Kellogg en la base de la montaña.", "query": "Kellogg MBA Ski Trip Aspen group photo"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Davis_Street_Stop.jpg/960px-Davis_Street_Stop.jpg", "placeholder": "Downtown Evanston: calle con cafés y el tren Purple Line; nieve ligera.", "query": "downtown Evanston Illinois street winter"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Chicago_Skyline_from_Lake_Michigan.jpg/1280px-Chicago_Skyline_from_Lake_Michigan.jpg", "placeholder": "Skyline de Chicago desde el lago en la boat party de Mi Gente Week.", "query": "Chicago skyline from Lake Michigan boat party"},
     {"url": "/static/img/kellogg/g8.jpg", "placeholder": "Playa de Northwestern (Lakefill) en otoño con estudiantes sentados frente al lago.", "query": "Northwestern University Lakefill Evanston autumn"}
@@ -251,6 +260,23 @@
     "https://www.youtube.com/kelloggschool",
     "https://www.kellogg.northwestern.edu/the-experience/campuses/evanston/",
     "https://www.veryapt.com/guides/neighborhood/58-chicago-downtown-evanston/",
-    "https://www.reddit.com/r/MBA/comments/1qenlkh/no_one_is_serious_at_kellogg_and_everyone_just/"
+    "https://www.reddit.com/r/MBA/comments/1qenlkh/no_one_is_serious_at_kellogg_and_everyone_just/",
+    "https://www.northwestern.edu/living/graduate-housing/application-procedure/graduate-housing-rent-rates.html",
+    "https://www.northwestern.edu/living/graduate-housing/graduate-residence-hall-information/graduate-housing-rent-rates.html",
+    "https://www.northwestern.edu/living/graduate-housing/graduate-residence-hall-information/the-mcmanus-center/mcmanus-two-bedroom-family.html",
+    "https://www.northwestern.edu/living/graduate-housing/graduate-residence-hall-information/engelhart-hall/",
+    "https://www.brighthorizons.com/daycare-centers/il/evanston/1629-orrington-avenue-60201",
+    "https://hr.northwestern.edu/benefits/caregiving/paying-for-childcare/graduate-student-childcare-grant.html",
+    "https://hr.northwestern.edu/benefits/caregiving/paying-for-childcare/childcare-fee-assistance-faqs.html",
+    "https://www.tgs.northwestern.edu/services-support/community-resources/family-resources/child-and-family-resources.html",
+    "https://www.northwestern.edu/student-insurance/plan-info-reqs/nu-ship-information/",
+    "https://northwestern.edu/student-insurance/plan-info-reqs/nu-ship-information/dependent-coverage.html",
+    "https://www.northwestern.edu/international/international-students/about-student-visas/visas-for-spouses-children.html",
+    "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-9",
+    "https://www.kellogg.northwestern.edu/programs/full-time-mba/student-culture/partners-families.aspx",
+    "https://kellogg.campusgroups.com/jv/kids/",
+    "https://www.kellogg.northwestern.edu/admissions/financial-aid/ft-fin-aid/",
+    "https://www.rentcafe.com/average-rent-market-trends/us/il/evanston/",
+    "https://winnie.com/evanston-il/daycares"
   ]
 }

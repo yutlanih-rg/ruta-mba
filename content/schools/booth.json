@@ -114,7 +114,16 @@
       {"name": "LATAM BBQ", "what": "Comida latinoamericana en Promontory Point con vista al lago."},
       {"name": "Colombia Trek", "what": "500+ Boothies y parejas en Medellín, Bogotá y Cartagena."}
     ],
-    "partners": "[doc] Existe Booth Partners (FT), grupo con co-chairs mixtos (partners y MBAs) y guía de barrios y restaurantes para parejas; las parejas van a treks (el Colombia Trek los incluye). [pendiente] detalle de programas para parejas que trabajan y visas de acompañante."
+    "partners": "[doc] Existe Booth Partners (FT), grupo con co-chairs mixtos (partners y MBAs) y guía de barrios y restaurantes para parejas; las parejas van a treks (el Colombia Trek los incluye). [pendiente] detalle de programas para parejas que trabajan y visas de acompañante.",
+    "family": {
+      "housing": "UChicago no ofrece vivienda familiar de posgrado: Housing & Residence Life atiende solo a pregrado [doc]. La Residential Properties Office administra un puñado de departamentos en Hyde Park, sin garantía y por contacto directo. El mercado privado es la vía real. Un dos recámaras en Hyde Park va de $2,000 a $2,900 al mes [doc]; en el Loop, donde vive alrededor del 75% de la clase de Booth, RentCafe reporta $3,843 promedio y Rentable cerca de $3,574 (mediados de 2026). Con una niña de dos años, Hyde Park cuesta la mitad y está junto al campus y a las guarderías propias; el Loop es donde ocurre la vida social del MBA. No se pueden tener las dos cosas sin pagar la diferencia.",
+      "childcare": "UChicago opera dos centros propios con Bright Horizons: Drexel (5610 S. Drexel Ave.) y Stony Island, ambos de 6 semanas a 5 años, lunes a viernes de 7:00 a 18:00 [doc]. La edad no es problema: a los 19 meses entra en sala de toddlers. El precio sí: Bright Horizons no publica tarifas y remite al centro; los afiliados a UChicago tienen prioridad de admisión y tarifa preferente, pero la cifra no está publicada. Referencia de mercado: los centros del centro de Chicago superan $2,000 al mes y el promedio de lactantes en el área metropolitana ronda $1,450 [doc]. Existe además la Baby PhD Childcare Network del Hyde Park Neighborhood Club para cuidado comunitario de 0 a 3 años. El medio tiempo solo existe desde toddlers, nunca para lactantes.",
+      "partner_work": "La visa F-2 no autoriza empleo en Estados Unidos bajo ninguna circunstancia: ni tiempo parcial, ni remoto, ni prácticas; solo voluntariado sin compensación alguna [doc, USCIS Policy Manual vol. 2, parte F, cap. 9]. Sí permite estudio a tiempo parcial al adulto acompañante, y los hijos F-2 pueden cursar K-12 de tiempo completo. Traducido: dos años con el ingreso de la pareja en cero, salvo que ella obtenga su propia F-1 estudiando tiempo completo o una visa de trabajo independiente. Booth no patrocina ni gestiona visas de pareja. El Chicago Booth Partners' Club funciona como red de contactos para quienes planean trabajar o hacer voluntariado en la ciudad, pero eso no resuelve el estatus migratorio [doc].",
+      "health": "U-SHIP es obligatorio salvo waiver aprobado. La prima anual del estudiante fue de $5,145 en el año 2025-26, y la documentación de U-SHIP menciona además una prima trimestral de $1,715 [doc]. La Universidad permite inscribir a cónyuge e hijos, con trámite en línea anual e independiente por cada persona y sin prorrateo si la alta ocurre a mitad de trimestre [doc], pero no publica el monto de la prima de dependientes: hay que pedirlo a la oficina de seguros estudiantiles. Es decir, la línea de salud para tres personas no se puede cerrar con fuentes públicas. Tomando la prima del estudiante como piso por persona, cubrir a esposa e hija añadiría del orden de $10,000 anuales [inferido].",
+      "budget_delta": "Booth calcula el costo de asistencia solo para el estudiante: colegiatura de $89,976 en 2026-27 y un total de nueve meses de $132,449 que ya incluye vivienda, seguro y libros [doc]. No publica ningún incremento por cónyuge ni por hijo. La vía formal es el ajuste federal de cost of attendance por gastos de cuidado de dependientes, que la ley permite y cada escuela administra con comprobantes; Booth no publica su tope ni su fórmula, así que hay que negociarlo con Financial Aid. En términos prácticos, el salto de un dos recámaras familiar, la guardería de tiempo completo y el seguro de dos dependientes suman del orden de $45,000 a $55,000 anuales sobre el presupuesto individual [inferido].",
+      "community": "Dos grupos reales y activos. El Chicago Booth Partners' Club, para parejas de estudiantes de tiempo completo, reúne a más de 130 miembros entre parejas y estudiantes, con eventos sociales, asesoría de mudanza y red profesional. Y POLO, Parents of Little Ones, el grupo específico de familias con hijos pequeños, con fiestas de Halloween, eventos de Día de las Madres y equipo de co-chairs publicado. Booth no publica qué porcentaje de su clase llega con pareja o hijos, a diferencia de Kellogg, así que el tamaño real de la comunidad familiar no es verificable. Relatos publicados de familias de Booth describen bloques enteros de Hyde Park con varias familias de posgrado que se intercambian niñera entre ellas [doc].",
+      "verdict": "Es la opción operativamente más sencilla de las tres: guarderías propias de la universidad desde las 6 semanas, un grupo de padres real y con nombre (POLO) y una renta de dos recámaras en Hyde Park de $2,000 a $2,900, menos de la mitad de Morningside Heights. El costo escondido es la geografía social: cerca del 75% de la clase vive en el Loop, así que vivir junto a la guardería significa quedar lejos de la vida del MBA, y el Loop con dos recámaras cuesta $3,600 a $3,800. Dos líneas grandes quedan sin cifra publicada: la tarifa de guardería y la prima de dependientes del seguro."
+    }
   },
   "students": {
     "profile": {
@@ -207,7 +216,7 @@
     {"url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harper_Center_by_Matthew_Bisanz.jpg", "placeholder": "Fachada del Harper Center con el campus gótico de UChicago detrás, otoño.", "query": "Charles M. Harper Center exterior University of Chicago"},
     {"url": "/static/img/booth/g3.jpg", "placeholder": "Gleacher Center junto al río Chicago al atardecer.", "query": "Gleacher Center Chicago river"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lakeshore_East_-_Chicago_%2851554996592%29.jpg", "placeholder": "Skyline de Lakeshore East / Millennium Park Plaza donde viven los Boothies.", "query": "Lakeshore East Chicago apartments Millennium Park"},
-    {"url": null, "placeholder": "Tren Metra Electric saliendo de Millennium Station en invierno.", "query": "Metra Electric Millennium Station winter"},
+    {"url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/20160212_20_Last_Run_of_Metra_Electric_Highliners_%2828792378475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "placeholder": "Tren Metra Electric saliendo de Millennium Station en invierno.", "query": "Metra Electric Millennium Station winter"},
     {"url": "https://www.chicagobooth.edu/-/media/project/chicago-booth/why-booth/learn-to-lead-your-way/chicago-booth-outdoor-lead.jpg", "placeholder": "Aula de LEAD o sección con ~60 estudiantes en dinámica de feedback.", "query": "Chicago Booth LEAD program classroom"},
     {"url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Chicago_skyline_from_Promontory_Point.jpg", "placeholder": "LATAM BBQ en Promontory Point con el lago y el skyline.", "query": "Promontory Point Chicago skyline picnic"},
     {"url": "https://i0.wp.com/theboothexp.com/wp-content/uploads/2024/12/file-7.jpg", "placeholder": "Random Walks: grupo de admitidos en un destino internacional.", "query": "Chicago Booth Random Walks trip group"}
@@ -236,6 +245,22 @@
     "https://poetsandquants.com/2025/12/24/booths-class-of-2025-faces-lower-total-pay-as-elite-mba-hiring-remains-uneven/",
     "https://poetsandquants.com/2025/07/02/chicago-booth-joins-the-movement-launches-new-mba-concentration-in-applied-ai/",
     "https://gmatclub.com/reviews/comments/booth-chicago-mba-program-345352308",
-    "https://www.chibus.com/humor/2025/5/27/booth-digs"
+    "https://www.chibus.com/humor/2025/5/27/booth-digs",
+    "https://grad.uchicago.edu/admissions/relocating-to-chicago/finding-an-apartment/apartment-listings/",
+    "https://www.brighthorizons.com/daycare-centers/il/chicago/5610-south-drexel-avenue-60637",
+    "https://child-care-preschool.brighthorizons.com/il/chicago/uchicagostonyisland/our-center",
+    "https://www.hpnclub.org/ccrr",
+    "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-9",
+    "https://studyinthestates.dhs.gov/guide/f-1/f-1-kindergarten-through-grade-12",
+    "https://wellness.uchicago.edu/student-insurance",
+    "https://wellness.uchicago.edu/student-insurance/u-ship/faqs-and-other-resources/",
+    "https://wellness.uchicago.edu/student-insurance/u-ship/mid-year-changes/",
+    "https://chicagobooth.edu/mba/full-time/admissions/cost",
+    "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2025-26/tuition-and-fees-2025-26-chicago-booth",
+    "https://groups.chicagobooth.edu/ftpartners/home/",
+    "https://groups.chicagobooth.edu/polo/leadership-team/",
+    "https://www.chicagobooth.edu/why-booth/stories/celebrating-mothers-day-with-parents-of-little-ones",
+    "https://www.rentcafe.com/average-rent-market-trends/us/il/chicago/chicago-loop/",
+    "https://daycarepath.com/blog/daycare-cost-illinois-2025"
   ]
 }
